@@ -263,11 +263,3 @@ Check the final result of a build in:
 
 ---
 
-## Learning resources
-
-- Zephyr documentation: Getting Started, Devicetree Guide, Kconfig,
-  **Board Porting Guide** (docs.zephyrproject.org)
-- Nordic DevAcademy: *nRF Connect SDK Fundamentals* (free, Zephyr-based)
-- ST: STM32G431CB datasheet and reference manual **RM0440**; STM32CubeMX
-  for exploring the clock tree and pin functions
-- Zephyr samples in `C:\Users\Jeeva\zephyrproject\zephyr\samples`

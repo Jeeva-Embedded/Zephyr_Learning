@@ -1,0 +1,115 @@
+/*
+ * Gen4 inverter REV3 motor board
+ * MCU: STM32G431CBT6 (LQFP48, 128 KB flash, 32 KB SRAM)
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/dts-v1/;
+#include <st/g4/stm32g431Xb.dtsi>
+#include <st/g4/stm32g431c(6-8-b)tx-pinctrl.dtsi>
+
+/ {
+	model = "Gen4 inverter REV3 (STM32G431CBT6)";
+	compatible = "gen4,gen4-inverter-rev3";
+
+	chosen {
+		zephyr,console = &usart3;
+		zephyr,shell-uart = &usart3;
+		zephyr,sram = &sram0;
+		zephyr,flash = &flash0;
+	};
+
+	leds: leds {
+		compatible = "gpio-leds";
+
+		/* PB9 -> LED -> 1k -> GND: lit when the pin is high */
+		heartbeat_led: led_0 {
+			gpios = <&gpiob 9 GPIO_ACTIVE_HIGH>;
+			label = "heartbeat";
+		};
+
+		/* 3V3 -> 1k -> LED D1 -> PC13: lit when the pin is low */
+		d1_led: led_1 {
+			gpios = <&gpioc 13 GPIO_ACTIVE_LOW>;
+			label = "D1";
+		};
+	};
+
+	aliases {
+		led0 = &heartbeat_led;
+		led1 = &d1_led;
+	};
+};
+
+/*
+ * Clock tree: HSE 16 MHz crystal on PF0/PF1.
+ * PLL: 16 MHz / M(4) = 4 MHz VCO input
+ *      4 MHz  * N(85) = 340 MHz VCO
+ *      340 MHz / R(2) = 170 MHz SYSCLK (PLLRCLK)
+ * The STM32 clock driver enables Range 1 boost mode (SYSCLK >= 150 MHz)
+ * and programs 4 flash wait states from the 170 MHz HCLK below.
+ */
+&clk_hse {
+	clock-frequency = <DT_FREQ_M(16)>;
+	status = "okay";
+};
+
+&pll {
+	div-m = <4>;
+	mul-n = <85>;
+	div-r = <2>;
+	clocks = <&clk_hse>;
+	status = "okay";
+};
+
+&rcc {
+	clocks = <&pll>;
+	clock-frequency = <DT_FREQ_M(170)>;
+	ahb-prescaler = <1>;
+	apb1-prescaler = <1>;
+	apb2-prescaler = <1>;
+};
+
+/* Console: USART3, PB10 TX / PB11 RX, 115200 8N1 */
+&usart3 {
+	pinctrl-0 = <&usart3_tx_pb10 &usart3_rx_pb11>;
+	pinctrl-names = "default";
+	current-speed = <115200>;
+	status = "okay";
+};
+
+/* AS5047D magnetic encoder. PB6 has no SPI1 NSS function: CS is a GPIO. */
+&spi1 {
+	pinctrl-0 = <&spi1_sck_pb3 &spi1_miso_pb4 &spi1_mosi_pb5>;
+	pinctrl-names = "default";
+	cs-gpios = <&gpiob 6 GPIO_ACTIVE_LOW>;
+	status = "okay";
+
+	/*
+	 * AS5047D: SPI mode 1, 10 MHz max (driver picks 170 MHz / 32 = 5.3 MHz).
+	 * tL (CSn low to first CLK) >= 350 ns; the delay is rounded up to 1 us.
+	 */
+	encoder: as5047d@0 {
+		compatible = "ams,as5047d";
+		reg = <0>;
+		spi-max-frequency = <DT_FREQ_M(10)>;
+		spi-cpha;
+		spi-cs-setup-delay-ns = <350>;
+	};
+};
+
+/* M24C02 EEPROM */
+&i2c1 {
+	pinctrl-0 = <&i2c1_scl_pa15 &i2c1_sda_pb7>;
+	pinctrl-names = "default";
+	clock-frequency = <I2C_BITRATE_FAST>;
+	status = "disabled";
+};
+
+/* Isolated CAN transceiver */
+&fdcan1 {
+	pinctrl-0 = <&fdcan1_rx_pa11 &fdcan1_tx_pa12>;
+	pinctrl-names = "default";
+	status = "disabled";
+};

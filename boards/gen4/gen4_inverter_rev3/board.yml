@@ -1,0 +1,6 @@
+board:
+  name: gen4_inverter_rev3
+  full_name: Gen4 Inverter REV3
+  vendor: gen4
+  socs:
+    - name: stm32g431xx

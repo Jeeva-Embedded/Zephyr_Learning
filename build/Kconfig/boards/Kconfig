@@ -1,0 +1,2 @@
+# Load Zephyr board Kconfig descriptions.
+osource "C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/Kconfig"

@@ -1,0 +1,51 @@
+cmake:
+  application:
+    configuration-dir: 'C:/Users/Jeeva/Desktop/Zephyr/blinky'
+    source-dir: 'C:/Users/Jeeva/Desktop/Zephyr/blinky'
+  board:
+    name: 'gen4_inverter_rev3'
+    path:
+     - 'C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3'
+    qualifiers: 'stm32g431xx'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - 'C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/dts/bindings'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings'
+    files:
+     - 'C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/gen4_inverter_rev3.dts'
+    include-dirs:
+     - 'C:/Users/Jeeva/zephyrproject/modules/hal/stm32/dts'
+     - 'C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/dts'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/include'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/include/zephyr'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/common'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/vendor'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/tricore'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/rx'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/x86'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/xtensa'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/sparc'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/riscv'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/posix'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/arm64'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/arm'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/arc'
+     - 'C:/Users/Jeeva/zephyrproject/zephyr/dts'
+  kconfig:
+    files:
+     - 'C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/gen4_inverter_rev3_defconfig'
+     - 'C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf'
+    user-files:
+     - 'C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: 'C:/Users/Jeeva/zephyr-sdk-1.0.1'
+  zephyr:
+    version: '4.5.0'
+    zephyr-base: 'C:/Users/Jeeva/zephyrproject/zephyr'
+version: '0.1.0'
+west:
+  command: 'C:\Users\Jeeva\zephyrproject\.venv\Scripts\west build -b gen4_inverter_rev3 blinky -p'
+  topdir: 'C:\Users\Jeeva\zephyrproject'
+  version: '1.5.0'

@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: Apache-2.0
+
+description: |
+  ams AS5047D 14-bit magnetic rotary position sensor (SPI).
+
+  SPI mode 1 (CPOL=0, CPHA=1), 16-bit frames, max 10 MHz.
+  CSn must go high between frames: each response is returned in the
+  frame that follows the command.
+
+compatible: "ams,as5047d"
+
+include: spi-device.yaml

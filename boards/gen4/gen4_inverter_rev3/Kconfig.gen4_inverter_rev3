@@ -1,0 +1,5 @@
+# Gen4 inverter REV3 motor board (STM32G431CBT6, LQFP48)
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_GEN4_INVERTER_REV3
+	select SOC_STM32G431XX

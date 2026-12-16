@@ -545,51 +545,7 @@ wait forever with no other node on the bus).
 
 As in rev8, a start command on the bus runs the motor.
 
-### rev8 features ported in the final audit
 
-| rev8 | Zephyr port |
-|---|---|
-| Boot check of EEPROM settings (`checkEEPROM_*`); invalid values replaced by defaults (ID 2, offset 9199, Kp 0.023, Ki 0.001, FF 60 %, offset 0) | `rev8_boot_check()` in main.c, raises "bad rev8 EEPROM values" (CAN error bit 9) |
-| Encoder setup failure at boot (ERR_MES) | "encoder setup failed" fault (CAN error bit 11) |
-| EEPROM write failure (ERR_EWE) | "EEPROM write failed" fault (CAN error bit 8) |
-| Fault LED PB9 toggling once a second in the error state | main loop: PB9 toggles at 1 Hz while any fault is latched, D1 off |
-| Error frame repeated every second while in error | can_motor.c |
-| CAN change target in any phase of a closed-loop run, restarting the hold time | `sixstep_change_speed(..., any_phase = true)` |
-| Open-loop duty change (`ChangeDuty`, `Recalculate_RampDuty_RampRates`) | `sixstep_change_duty()`, used by CAN 0x0D in open loop |
-| Console menu 2/3/4: CAN ID, encoder offset, direction | `cfg set id`, `cfg set offset`, `cfg set dir` |
-| Console menu 5: PID settings to EEPROM | `motor pid <Kp> <Ki> <FF> <offset>` then `motor pid save` |
-| Console menu 9: restart | `reboot` |
-
-Tested on board 2: clean boot (EEPROM settings valid, nothing written);
-`cfg set` rejects out-of-range values; `motor pid save` and `cfg set offset`
-write and read back; an over-voltage trip blocks `motor speed` and switches
-the LED loop to the fault branch; after `fault clear` a 300 rpm run works;
-`reboot` restarts. Not yet tested: the invalid-EEPROM path (board 1), the
-1 Hz fault blink checked by eye, and the CAN paths (no second node).
-
-Not ported, on purpose: rev8's numbered menu itself (the shell replaces it), the
-DAC debug output, and the unused TIM6/DAC3 setup.
-
----
-
-## Still to verify
-
-- **CAN on a real bus:** every received command and the runtime, error and
-  PID frames need a second node (the motherboard, or a USB-CAN adapter at
-  500 kbit/s / 1 Mbit/s CAN FD with bit-rate switch, 29-bit IDs, address 2).
-- **Over-current trip** and the **thermistor open/short checks:** need real
-  load current and an unplugged sensor.
-- **Vbus and Ibus scaling** against a multimeter and a known load.
-- **Dead time** (600 ns): needs a scope or logic analyzer.
-- **Board 1:** its rev8 settings were overwritten. At its next boot the
-  start-up check writes rev8's defaults (ID 2, offset 9199) and raises
-  "bad rev8 EEPROM values"; then run `enc calibrate` and `enc calibrate save`.
-- **The 1 Hz fault blink,** checked by eye.
-- RT1 values (R25 10 kΩ, B25/85 3434 K ±1%) come from the LCSC listing for
-  C13564, not Murata's datasheet. The motor sensor type on J12 is unknown.
-- The J-Link and OpenOCD runners: not tested (STM32CubeProgrammer is used).
-
----
 
 ## Troubleshooting
 

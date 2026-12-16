@@ -14,6 +14,7 @@ cmake:
      - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings'
     files:
      - 'C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/gen4_inverter_rev3.dts'
+     - 'C:/Users/Jeeva/Desktop/Zephyr/blinky/boards/gen4_inverter_rev3.overlay'
     include-dirs:
      - 'C:/Users/Jeeva/zephyrproject/modules/hal/stm32/dts'
      - 'C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/dts'
@@ -32,6 +33,8 @@ cmake:
      - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/arm'
      - 'C:/Users/Jeeva/zephyrproject/zephyr/dts/arc'
      - 'C:/Users/Jeeva/zephyrproject/zephyr/dts'
+    user-files:
+     - 'C:/Users/Jeeva/Desktop/Zephyr/blinky/boards/gen4_inverter_rev3.overlay'
   kconfig:
     files:
      - 'C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/gen4_inverter_rev3_defconfig'

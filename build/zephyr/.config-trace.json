@@ -44,6 +44,17 @@
     ]
   ],
   [
+    "CONFIG_DT_HAS_ATMEL_AT24_ENABLED",
+    "n",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/Kconfig/Kconfig.dts",
+      1868
+    ]
+  ],
+  [
     "CONFIG_DT_HAS_FIXED_LAYOUT_ENABLED",
     "n",
     "bool",
@@ -99,6 +110,17 @@
     ]
   ],
   [
+    "CONFIG_DT_HAS_ST_STM32_FDCAN_ENABLED",
+    "n",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/Kconfig/Kconfig.dts",
+      15338
+    ]
+  ],
+  [
     "CONFIG_DT_HAS_ST_STM32_FLASH_CONTROLLER_ENABLED",
     "n",
     "bool",
@@ -129,6 +151,17 @@
     [
       "C:/Users/Jeeva/Desktop/Zephyr/build/Kconfig/Kconfig.dts",
       15378
+    ]
+  ],
+  [
+    "CONFIG_DT_HAS_ST_STM32_I2C_V2_ENABLED",
+    "n",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/Kconfig/Kconfig.dts",
+      15398
     ]
   ],
   [
@@ -309,7 +342,7 @@
     "assign",
     [
       "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      35
+      64
     ]
   ],
   [
@@ -332,6 +365,17 @@
     ]
   ],
   [
+    "CONFIG_SHELL_STACK_SIZE",
+    "y",
+    "int",
+    "2048",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      58
+    ]
+  ],
+  [
     "CONFIG_SPI",
     "y",
     "bool",
@@ -346,9 +390,11 @@
     "CONFIG_I2C",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "y",
+    "select",
+    [
+      "EEPROM_AT24 && DT_HAS_ATMEL_AT24_ENABLED && EEPROM"
+    ]
   ],
   [
     "CONFIG_BT",
@@ -362,9 +408,12 @@
     "CONFIG_FPU",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "y",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
+      30
+    ]
   ],
   [
     "CONFIG_GPIO",
@@ -381,10 +430,9 @@
     "y",
     "bool",
     "y",
-    "assign",
+    "select",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/gen4_inverter_rev3_defconfig",
-      7
+      "SHELL_BACKEND_SERIAL && SHELL_BACKENDS && SHELL"
     ]
   ],
   [
@@ -423,9 +471,33 @@
     "CONFIG_UART_INTERRUPT_DRIVEN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "y",
+    "select",
+    [
+      "SHELL_BACKEND_SERIAL_API_INTERRUPT_DRIVEN && SERIAL_SUPPORT_INTERRUPT && <choice SHELL_BACKEND_SERIAL_API>"
+    ]
+  ],
+  [
+    "CONFIG_I2C_TRANSFER_TIMEOUT_MS",
+    "y",
+    "int",
+    "500",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\i2c\\Kconfig",
+      41
+    ]
+  ],
+  [
+    "CONFIG_EEPROM_INIT_PRIORITY",
+    "y",
+    "int",
+    "50",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\eeprom\\Kconfig",
+      19
+    ]
   ],
   [
     "CONFIG_SPI_STM32_INTERRUPT",
@@ -466,7 +538,7 @@
     "CONFIG_SYS_CLOCK_HW_CYCLES_PER_SEC",
     "y",
     "int",
-    "170000000",
+    "150000000",
     "default",
     [
       "C:/Users/Jeeva/zephyrproject/zephyr/soc/st/stm32/Kconfig.defconfig",
@@ -536,7 +608,7 @@
     "assign",
     [
       "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      37
+      66
     ]
   ],
   [
@@ -884,9 +956,12 @@
     "CONFIG_INIT_STACKS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "y",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
+      53
+    ]
   ],
   [
     "CONFIG_TIMESLICE_SIZE",
@@ -1053,6 +1128,17 @@
     ]
   ],
   [
+    "CONFIG_SHELL_BACKEND_SERIAL",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
+      19
+    ]
+  ],
+  [
     "CONFIG_ASSERT",
     "y",
     "bool",
@@ -1161,9 +1247,12 @@
     "CONFIG_REBOOT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "y",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
+      73
+    ]
   ],
   [
     "CONFIG_GEN_IRQ_START_VECTOR",
@@ -1694,11 +1783,11 @@
     "CONFIG_ARM_MPU_REGION_MIN_ALIGN_AND_SIZE",
     "n",
     "int",
-    "32",
+    "128",
     "default",
     [
       "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/mpu/Kconfig",
-      14
+      12
     ]
   ],
   [
@@ -1799,6 +1888,36 @@
       "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/Kconfig",
       244
     ]
+  ],
+  [
+    "CONFIG_ARM_STORE_EXC_RETURN",
+    "n",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/Kconfig",
+      319
+    ]
+  ],
+  [
+    "CONFIG_FP_HARDABI",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/Kconfig",
+      330
+    ]
+  ],
+  [
+    "CONFIG_FP_SOFTABI",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
   ],
   [
     "CONFIG_FP16",
@@ -1988,6 +2107,17 @@
     ]
   ],
   [
+    "CONFIG_MPU_STACK_GUARD_MIN_SIZE_FLOAT",
+    "n",
+    "int",
+    "128",
+    "default",
+    [
+      "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/mpu/Kconfig",
+      33
+    ]
+  ],
+  [
     "CONFIG_MPU_DISABLE_BACKGROUND_MAP",
     "y",
     "bool",
@@ -2072,6 +2202,14 @@
   ],
   [
     "CONFIG_SEMIHOST",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_ISR_TABLE_SHELL",
     "y",
     "bool",
     null,
@@ -2565,6 +2703,16 @@
     ]
   ],
   [
+    "CONFIG_FPU_SHARING",
+    "y",
+    "bool",
+    "y",
+    "select",
+    [
+      "FP_HARDABI && <choice>"
+    ]
+  ],
+  [
     "CONFIG_CACHE_DOUBLEMAP",
     "y",
     "bool",
@@ -2754,17 +2902,34 @@
     "CONFIG_THREAD_MONITOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "y",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
+      50
+    ]
   ],
   [
     "CONFIG_THREAD_NAME",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "y",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
+      51
+    ]
+  ],
+  [
+    "CONFIG_THREAD_MAX_NAME_LEN",
+    "y",
+    "int",
+    "32",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
+      428
+    ]
   ],
   [
     "CONFIG_THREAD_RUNTIME_STATS",
@@ -2915,9 +3080,11 @@
     "CONFIG_EVENTS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "y",
+    "select",
+    [
+      "SHELL_LOCAL && !SHELL_REMOTE_CLI && SHELL"
+    ]
   ],
   [
     "CONFIG_HEAP_MEM_POOL_SIZE",
@@ -2927,7 +3094,7 @@
     "assign",
     [
       "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      33
+      62
     ]
   ],
   [
@@ -3074,9 +3241,11 @@
     "CONFIG_DEVICE_DT_METADATA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "y",
+    "imply",
+    [
+      "SHELL_DEVICE_HELPERS && SHELL"
+    ]
   ],
   [
     "CONFIG_DEVICE_DEINIT_SUPPORT",
@@ -3193,12 +3362,174 @@
     "CONFIG_CAN",
     "y",
     "bool",
+    "y",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
+      69
+    ]
+  ],
+  [
+    "CONFIG_CAN_INIT_PRIORITY",
+    "y",
+    "int",
+    "80",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig",
+      22
+    ]
+  ],
+  [
+    "CONFIG_CAN_DEFAULT_BITRATE",
+    "y",
+    "int",
+    "125000",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig",
+      28
+    ]
+  ],
+  [
+    "CONFIG_CAN_DEFAULT_BITRATE_DATA",
+    "y",
+    "int",
+    "1000000",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig",
+      35
+    ]
+  ],
+  [
+    "CONFIG_CAN_SAMPLE_POINT_MARGIN",
+    "y",
+    "int",
+    "50",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig",
+      43
+    ]
+  ],
+  [
+    "CONFIG_CAN_SHELL",
+    "y",
+    "bool",
     null,
     "unset",
     null
   ],
   [
+    "CONFIG_CAN_ACCEPT_RTR",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_CAN_FD_MODE",
+    "y",
+    "bool",
+    "y",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
+      70
+    ]
+  ],
+  [
+    "CONFIG_CAN_MANUAL_RECOVERY_MODE",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_CAN_RX_TIMESTAMP",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_CAN_TRANSCEIVER_INIT_PRIORITY",
+    "y",
+    "int",
+    "45",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\transceiver\\Kconfig",
+      10
+    ]
+  ],
+  [
+    "CONFIG_CAN_MCAN",
+    "n",
+    "bool",
+    "y",
+    "select",
+    [
+      "CAN_STM32_FDCAN && DT_HAS_ST_STM32_FDCAN_ENABLED && CAN"
+    ]
+  ],
+  [
+    "CONFIG_CAN_MCAN_FIXED_MRAM_LAYOUT",
+    "n",
+    "bool",
+    "y",
+    "select",
+    [
+      "CAN_STM32_FDCAN && DT_HAS_ST_STM32_FDCAN_ENABLED && CAN"
+    ]
+  ],
+  [
+    "CONFIG_CAN_STM32_FDCAN",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig.stm32",
+      53
+    ]
+  ],
+  [
+    "CONFIG_CAN_STM32_FDCAN_MAX_STD_ID_FILTERS",
+    "y",
+    "int",
+    "28",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig.stm32",
+      63
+    ]
+  ],
+  [
+    "CONFIG_CAN_STM32_FDCAN_MAX_EXT_ID_FILTERS",
+    "y",
+    "int",
+    "8",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig.stm32",
+      71
+    ]
+  ],
+  [
     "CONFIG_CHARGER",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_CLOCK_CONTROL_SHELL",
     "y",
     "bool",
     null,
@@ -3469,9 +3800,66 @@
     "CONFIG_EEPROM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "y",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
+      37
+    ]
+  ],
+  [
+    "CONFIG_EEPROM_SHELL",
+    "y",
+    "bool",
+    "y",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
+      39
+    ]
+  ],
+  [
+    "CONFIG_EEPROM_SHELL_BUFFER_SIZE",
+    "y",
+    "int",
+    "256",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\eeprom\\Kconfig",
+      33
+    ]
+  ],
+  [
+    "CONFIG_EEPROM_AT2X",
+    "n",
+    "bool",
+    "y",
+    "select",
+    [
+      "EEPROM_AT24 && DT_HAS_ATMEL_AT24_ENABLED && EEPROM"
+    ]
+  ],
+  [
+    "CONFIG_EEPROM_AT24",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\eeprom\\Kconfig",
+      56
+    ]
+  ],
+  [
+    "CONFIG_EEPROM_AT2X_INIT_PRIORITY",
+    "y",
+    "int",
+    "80",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\eeprom\\Kconfig",
+      88
+    ]
   ],
   [
     "CONFIG_ENTROPY_GENERATOR",
@@ -3526,6 +3914,14 @@
   ],
   [
     "CONFIG_FUEL_GAUGE",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_GPIO_SHELL",
     "y",
     "bool",
     null,
@@ -3590,6 +3986,146 @@
     null,
     "unset",
     null
+  ],
+  [
+    "CONFIG_I2C_SHELL",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_I2C_SHELL_BUFFER_SIZE",
+    "y",
+    "int",
+    "16",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\i2c\\Kconfig",
+      27
+    ]
+  ],
+  [
+    "CONFIG_I2C_TRANSFER_TIMEOUT_SUPPORTED",
+    "n",
+    "bool",
+    "y",
+    "select",
+    [
+      "I2C_STM32 && (DT_HAS_ST_STM32_I2C_V1_ENABLED || DT_HAS_ST_STM32_I2C_V2_ENABLED) && I2C"
+    ]
+  ],
+  [
+    "CONFIG_I2C_CALLBACK",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_I2C_BUS_RECOVERY",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_I2C_RTIO",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_I2C_TARGET",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_I2C_STM32",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\i2c\\Kconfig.stm32",
+      6
+    ]
+  ],
+  [
+    "CONFIG_I2C_STM32_V2",
+    "n",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\i2c\\Kconfig.stm32",
+      25
+    ]
+  ],
+  [
+    "CONFIG_I2C_STM32_INTERRUPT",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\i2c\\Kconfig.stm32",
+      34
+    ]
+  ],
+  [
+    "CONFIG_I2C_STM32_BUS_RECOVERY",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_I2C_STM32_V2_TIMING",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_I2C_STM32_V2_DMA",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_I2C_STM32_WAIT_BUS_IDLE_TIMEOUT_USEC",
+    "y",
+    "int",
+    "2000",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\i2c\\Kconfig.stm32",
+      72
+    ]
+  ],
+  [
+    "CONFIG_I2C_INIT_PRIORITY",
+    "y",
+    "int",
+    "50",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\i2c\\Kconfig",
+      209
+    ]
   ],
   [
     "CONFIG_I2S",
@@ -3767,6 +4303,8 @@
     "y",
     "select",
     [
+      "CAN_STM32_FDCAN && DT_HAS_ST_STM32_FDCAN_ENABLED && CAN",
+      "I2C_STM32 && (DT_HAS_ST_STM32_I2C_V1_ENABLED || DT_HAS_ST_STM32_I2C_V2_ENABLED) && I2C",
       "UART_STM32 && DT_HAS_ST_STM32_UART_ENABLED && SERIAL",
       "SPI_STM32 && DT_HAS_ST_STM32_SPI_ENABLED && SPI"
     ]
@@ -3964,6 +4502,14 @@
     null
   ],
   [
+    "CONFIG_UART_SHELL",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
     "CONFIG_UART_NPCX_FIFO_EX",
     "y",
     "bool",
@@ -3992,6 +4538,14 @@
   ],
   [
     "CONFIG_SMBUS",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SPI_SHELL",
     "y",
     "bool",
     null,
@@ -4525,36 +5079,9 @@
     "CONFIG_PICOLIBC_IO_FLOAT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
-  ],
-  [
-    "CONFIG_PICOLIBC_IO_LONG_LONG",
-    "y",
-    "bool",
-    null,
-    "unset",
-    null
-  ],
-  [
-    "CONFIG_PICOLIBC_IO_INTEGER",
-    "y",
-    "bool",
-    null,
-    "unset",
-    null
-  ],
-  [
-    "CONFIG_PICOLIBC_IO_MINIMAL",
-    "y",
-    "bool",
     "y",
     "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\libc\\picolibc\\Kconfig",
-      34
-    ]
+    null
   ],
   [
     "CONFIG_STDOUT_CONSOLE",
@@ -4904,16 +5431,19 @@
     "CONFIG_CBPRINTF_COMPLETE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\os\\Kconfig.cbprintf",
+      6
+    ]
   ],
   [
     "CONFIG_CBPRINTF_NANO",
     "y",
     "bool",
-    "y",
-    "assign",
+    null,
+    "unset",
     null
   ],
   [
@@ -4934,6 +5464,17 @@
     null,
     "unset",
     null
+  ],
+  [
+    "CONFIG_CBPRINTF_FP_SUPPORT",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\os\\Kconfig.cbprintf",
+      68
+    ]
   ],
   [
     "CONFIG_CBPRINTF_FP_A_SUPPORT",
@@ -5085,7 +5626,8 @@
     "y",
     "select",
     [
-      "POSIX_C_LIB_EXT"
+      "POSIX_C_LIB_EXT",
+      "DEVMEM_SHELL && SHELL"
     ]
   ],
   [
@@ -5148,6 +5690,14 @@
     null
   ],
   [
+    "CONFIG_ISOTP",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
     "CONFIG_CONSOLE_SUBSYS",
     "y",
     "bool",
@@ -5165,6 +5715,25 @@
   ],
   [
     "CONFIG_CRC",
+    "y",
+    "bool",
+    "y",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
+      41
+    ]
+  ],
+  [
+    "CONFIG_CRC32_K_4_2_TABLE_256",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_CRC_SHELL",
     "y",
     "bool",
     null,
@@ -5582,6 +6151,14 @@
     null
   ],
   [
+    "CONFIG_PM_CPU_SHELL",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
     "CONFIG_MCTP",
     "y",
     "bool",
@@ -5683,7 +6260,8 @@
     "y",
     "select",
     [
-      "POSIX_AEP_CHOICE_ZEPHYR && <choice POSIX_AEP_CHOICE>"
+      "POSIX_AEP_CHOICE_ZEPHYR && <choice POSIX_AEP_CHOICE>",
+      "SHELL_WILDCARD && SHELL"
     ]
   ],
   [
@@ -5795,6 +6373,791 @@
   ],
   [
     "CONFIG_SHELL",
+    "y",
+    "bool",
+    "y",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
+      44
+    ]
+  ],
+  [
+    "CONFIG_SHELL_BACKENDS",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
+      8
+    ]
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_INIT_PRIORITY",
+    "y",
+    "int",
+    "90",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
+      28
+    ]
+  ],
+  [
+    "CONFIG_SHELL_PROMPT_UART",
+    "y",
+    "string",
+    "gen4:~$ ",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
+      46
+    ]
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_INTERRUPT_DRIVEN",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
+      43
+    ]
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_API_POLLING",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_API_INTERRUPT_DRIVEN",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
+      56
+    ]
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_FORCE_TX_BLOCKING_MODE",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_TX_RING_BUFFER_SIZE",
+    "y",
+    "int",
+    "8",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
+      82
+    ]
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_RX_RING_BUFFER_SIZE",
+    "y",
+    "int",
+    "64",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
+      92
+    ]
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_LOG_MESSAGE_QUEUE_TIMEOUT",
+    "y",
+    "int",
+    "100",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig.template.shell_log_queue_timeout",
+      5
+    ]
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_LOG_MESSAGE_QUEUE_SIZE",
+    "y",
+    "int",
+    "512",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig.template.shell_log_queue_size",
+      5
+    ]
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_LOG_LEVEL_DEFAULT",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
+      161
+    ]
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_LOG_LEVEL_DBG",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_LOG_LEVEL_INF",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_LOG_LEVEL_WRN",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_LOG_LEVEL_ERR",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_LOG_LEVEL_NONE",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_SERIAL_LOG_LEVEL",
+    "n",
+    "int",
+    "5",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
+      190
+    ]
+  ],
+  [
+    "CONFIG_SHELL_BACKEND_DUMMY",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_LOCAL",
+    "n",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      23
+    ]
+  ],
+  [
+    "CONFIG_SHELL_MINIMAL",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_DEVICE_HELPERS",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      38
+    ]
+  ],
+  [
+    "CONFIG_SHELL_THREAD_PRIORITY_OVERRIDE",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_BACKSPACE_MODE_DELETE",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      65
+    ]
+  ],
+  [
+    "CONFIG_SHELL_PROMPT_CHANGE",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      73
+    ]
+  ],
+  [
+    "CONFIG_SHELL_PROMPT_BUFF_SIZE",
+    "y",
+    "int",
+    "20",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      84
+    ]
+  ],
+  [
+    "CONFIG_SHELL_CMD_BUFF_SIZE",
+    "y",
+    "int",
+    "256",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      92
+    ]
+  ],
+  [
+    "CONFIG_SHELL_PRINTF_BUFF_SIZE",
+    "y",
+    "int",
+    "30",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      99
+    ]
+  ],
+  [
+    "CONFIG_SHELL_PRINTF_AUTOFLUSH",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      107
+    ]
+  ],
+  [
+    "CONFIG_SHELL_DEFAULT_TERMINAL_WIDTH",
+    "y",
+    "int",
+    "80",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      115
+    ]
+  ],
+  [
+    "CONFIG_SHELL_DEFAULT_TERMINAL_HEIGHT",
+    "y",
+    "int",
+    "24",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      121
+    ]
+  ],
+  [
+    "CONFIG_SHELL_ARGC_MAX",
+    "y",
+    "int",
+    "20",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      128
+    ]
+  ],
+  [
+    "CONFIG_SHELL_TAB",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      134
+    ]
+  ],
+  [
+    "CONFIG_SHELL_TAB_AUTOCOMPLETION",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      143
+    ]
+  ],
+  [
+    "CONFIG_SHELL_ASCII_FILTER",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      150
+    ]
+  ],
+  [
+    "CONFIG_SHELL_WILDCARD",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      159
+    ]
+  ],
+  [
+    "CONFIG_SHELL_MSG_CMD_NOT_FOUND",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      165
+    ]
+  ],
+  [
+    "CONFIG_SHELL_MSG_SPECIFY_SUBCOMMAND",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      171
+    ]
+  ],
+  [
+    "CONFIG_SHELL_ECHO_STATUS",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      177
+    ]
+  ],
+  [
+    "CONFIG_SHELL_START_OBSCURED",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_VT100_COMMANDS",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      189
+    ]
+  ],
+  [
+    "CONFIG_SHELL_VT100_COLORS",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      196
+    ]
+  ],
+  [
+    "CONFIG_SHELL_GETOPT",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_METAKEYS",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      211
+    ]
+  ],
+  [
+    "CONFIG_SHELL_HELP",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      219
+    ]
+  ],
+  [
+    "CONFIG_SHELL_HELP_OPT_PARSE",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      227
+    ]
+  ],
+  [
+    "CONFIG_SHELL_HELP_ON_WRONG_ARGUMENT_COUNT",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      236
+    ]
+  ],
+  [
+    "CONFIG_SHELL_HISTORY",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      240
+    ]
+  ],
+  [
+    "CONFIG_SHELL_HISTORY_BUFFER",
+    "y",
+    "int",
+    "512",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      248
+    ]
+  ],
+  [
+    "CONFIG_SHELL_STATS",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      255
+    ]
+  ],
+  [
+    "CONFIG_SHELL_CMDS",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      259
+    ]
+  ],
+  [
+    "CONFIG_SHELL_CMDS_RESIZE",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      268
+    ]
+  ],
+  [
+    "CONFIG_SHELL_CMDS_SELECT",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_CMD_ROOT",
+    "y",
+    "string",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_LOG_BACKEND_CUSTOM",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_AUTOSTART",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      354
+    ]
+  ],
+  [
+    "CONFIG_SHELL_CMDS_RETURN_VALUE",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      367
+    ]
+  ],
+  [
+    "CONFIG_SHELL_CUSTOM_HEADER",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SHELL_TX_TIMEOUT_MS",
+    "y",
+    "int",
+    "50",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      384
+    ]
+  ],
+  [
+    "CONFIG_SHELL_BYPASS_READ_BUF_SIZE",
+    "y",
+    "int",
+    "16",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      395
+    ]
+  ],
+  [
+    "CONFIG_SHELL_REMOTE_TIMEOUT_MS",
+    "y",
+    "int",
+    "5000",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
+      447
+    ]
+  ],
+  [
+    "CONFIG_SHELL_ALIASES",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_DEVICE_SHELL",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\Kconfig",
+      8
+    ]
+  ],
+  [
+    "CONFIG_DEVICE_SHELL_INIT_CMD",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\Kconfig",
+      15
+    ]
+  ],
+  [
+    "CONFIG_DATE_SHELL",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\Kconfig",
+      25
+    ]
+  ],
+  [
+    "CONFIG_DEVMEM_SHELL",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\Kconfig",
+      31
+    ]
+  ],
+  [
+    "CONFIG_ZYCLICTEST_SHELL",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_KERNEL_SHELL",
+    "y",
+    "bool",
+    "y",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
+      48
+    ]
+  ],
+  [
+    "CONFIG_KERNEL_SHELL_REBOOT_DELAY",
+    "y",
+    "int",
+    "0",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\kernel_service\\Kconfig",
+      22
+    ]
+  ],
+  [
+    "CONFIG_KERNEL_THREAD_SHELL",
+    "n",
+    "bool",
+    "y",
+    "select",
+    [
+      "KERNEL_THREAD_SHELL_LIST && INIT_STACKS && THREAD_MONITOR && THREAD_STACK_INFO && KERNEL_SHELL && SHELL",
+      "KERNEL_THREAD_SHELL_STACKS && INIT_STACKS && THREAD_MONITOR && THREAD_STACK_INFO && KERNEL_SHELL && SHELL",
+      "KERNEL_THREAD_SHELL_SUSPEND && THREAD_MONITOR && KERNEL_SHELL && SHELL",
+      "KERNEL_THREAD_SHELL_RESUME && THREAD_MONITOR && KERNEL_SHELL && SHELL",
+      "KERNEL_THREAD_SHELL_KILL && THREAD_MONITOR && KERNEL_SHELL && SHELL"
+    ]
+  ],
+  [
+    "CONFIG_KERNEL_THREAD_SHELL_LIST",
+    "n",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\kernel_service\\thread\\Kconfig",
+      15
+    ]
+  ],
+  [
+    "CONFIG_KERNEL_THREAD_SHELL_STACKS",
+    "n",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\kernel_service\\thread\\Kconfig",
+      25
+    ]
+  ],
+  [
+    "CONFIG_KERNEL_THREAD_SHELL_SUSPEND",
+    "n",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\kernel_service\\thread\\Kconfig",
+      60
+    ]
+  ],
+  [
+    "CONFIG_KERNEL_THREAD_SHELL_RESUME",
+    "n",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\kernel_service\\thread\\Kconfig",
+      68
+    ]
+  ],
+  [
+    "CONFIG_KERNEL_THREAD_SHELL_KILL",
+    "n",
+    "bool",
+    "y",
+    "default",
+    [
+      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\kernel_service\\thread\\Kconfig",
+      76
+    ]
+  ],
+  [
+    "CONFIG_KERNEL_SHELL_PANIC_CMD",
     "y",
     "bool",
     null,

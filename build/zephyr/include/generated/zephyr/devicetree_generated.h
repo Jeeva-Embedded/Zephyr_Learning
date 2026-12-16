@@ -17,126 +17,136 @@
  *   6   /clocks/clk-hse
  *   7   /clocks/pll
  *   8   /soc/rcc@40021000
- *   9   /soc/adc@50000000
- *   10  /soc/adc@50000000/adc@50000000
- *   11  /soc/flash-controller@40022000
- *   12  /soc/flash-controller@40022000/flash@1fff7500
- *   13  /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout
- *   14  /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/ts-cal1@a8
- *   15  /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/ts-cal2@ca
- *   16  /dietemp
- *   17  /memory@20000000
- *   18  /soc/pin-controller@48000000
- *   19  /soc/pin-controller@48000000/i2c1_scl_pa15
- *   20  /soc/pin-controller@48000000/i2c1_sda_pb7
- *   21  /soc/i2c@40005400
- *   22  /smbus1
- *   23  /soc/i2c@40005800
- *   24  /smbus2
- *   25  /soc/i2c@40007800
- *   26  /smbus3
- *   27  /vbat
- *   28  /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/vrefint@aa
- *   29  /vref
- *   30  /clocks/clk-hsi
- *   31  /clocks/clk-hsi48
- *   32  /clocks/clk-lse
- *   33  /clocks/clk-lsi
- *   34  /cpus
- *   35  /cpus/power-states
- *   36  /cpus/power-states/state0
- *   37  /cpus/power-states/state1
- *   38  /cpus/cpu@0
- *   39  /soc/pin-controller@48000000/gpio@48000400
- *   40  /soc/pin-controller@48000000/gpio@48000800
- *   41  /leds
- *   42  /leds/led_0
- *   43  /leds/led_1
- *   44  /soc/pin-controller@48000000/fdcan1_rx_pa11
- *   45  /soc/pin-controller@48000000/fdcan1_tx_pa12
- *   46  /soc/can@40006400
- *   47  /soc/comparator@40010200
- *   48  /soc/comparator@40010204
- *   49  /soc/comparator@40010208
- *   50  /soc/comparator@4001020c
- *   51  /soc/rcc@40021000/reset-controller
- *   52  /soc/crc@40023000
- *   53  /soc/dac@50000800
- *   54  /soc/dac@50001000
- *   55  /soc/dma@40020400
- *   56  /soc/dmamux@40020800
- *   57  /soc/interrupt-controller@40010400
- *   58  /soc/opamp1@40010300
- *   59  /soc/opamp2@40010304
- *   60  /soc/opamp3@40010308
- *   61  /soc/rng@50060800
- *   62  /soc/rtc@40002800
- *   63  /soc/serial@40004400
- *   64  /soc/pin-controller@48000000/usart3_rx_pb11
- *   65  /soc/pin-controller@48000000/usart3_tx_pb10
- *   66  /soc/serial@40004800
- *   67  /soc/serial@40004c00
- *   68  /soc/serial@40008000
- *   69  /soc/serial@40013800
- *   70  /soc/spi@40003800
- *   71  /soc/spi@40003c00
- *   72  /soc/timer@e000e010
- *   73  /soc/timers@40007c00
- *   74  /soc/ucpd@4000a000
- *   75  /usbphy
- *   76  /soc/usb@40005c00
- *   77  /soc/watchdog@40002c00
- *   78  /soc/watchdog@40003000
- *   79  /soc/adc@50000000/adc@50000100
- *   80  /soc/flash-controller@40022000/flash@8000000
- *   81  /soc/flash-controller@40022000/flash@1fff7000
- *   82  /soc/pin-controller@48000000/gpio@48000000
- *   83  /soc/pin-controller@48000000/gpio@48000c00
- *   84  /soc/pin-controller@48000000/gpio@48001000
- *   85  /soc/pin-controller@48000000/gpio@48001400
- *   86  /soc/pin-controller@48000000/gpio@48001800
- *   87  /soc/dma@40020000
- *   88  /soc/sai1@40015400
- *   89  /soc/sai1@40015400/sai1a@40015404
- *   90  /soc/sai1@40015400/sai1b@40015424
- *   91  /soc/pin-controller@48000000/spi1_miso_pb4
- *   92  /soc/pin-controller@48000000/spi1_mosi_pb5
- *   93  /soc/pin-controller@48000000/spi1_sck_pb3
- *   94  /soc/spi@40013000
- *   95  /soc/spi@40013000/as5047d@0
- *   96  /soc/timers@40000000
- *   97  /soc/timers@40000000/counter
- *   98  /soc/timers@40000000/pwm
- *   99  /soc/timers@40000000/qdec
- *   100 /soc/timers@40000400
- *   101 /soc/timers@40000400/counter
- *   102 /soc/timers@40000400/pwm
- *   103 /soc/timers@40000400/qdec
- *   104 /soc/timers@40000800
- *   105 /soc/timers@40000800/counter
- *   106 /soc/timers@40000800/pwm
- *   107 /soc/timers@40000800/qdec
- *   108 /soc/timers@40001000
- *   109 /soc/timers@40001000/counter
- *   110 /soc/timers@40001400
- *   111 /soc/timers@40001400/counter
- *   112 /soc/timers@40012c00
- *   113 /soc/timers@40012c00/counter
- *   114 /soc/timers@40012c00/pwm
- *   115 /soc/timers@40012c00/qdec
- *   116 /soc/timers@40013400
- *   117 /soc/timers@40013400/counter
- *   118 /soc/timers@40013400/pwm
- *   119 /soc/timers@40013400/qdec
- *   120 /soc/timers@40014000
- *   121 /soc/timers@40014000/counter
- *   122 /soc/timers@40014000/pwm
- *   123 /soc/timers@40014400
- *   124 /soc/timers@40014400/counter
- *   125 /soc/timers@40014400/pwm
- *   126 /soc/timers@40014800
- *   127 /soc/timers@40014800/counter
- *   128 /soc/timers@40014800/pwm
+ *   9   /soc/pin-controller@48000000
+ *   10  /soc/pin-controller@48000000/adc1_in11_pb12
+ *   11  /soc/pin-controller@48000000/adc1_in15_pb0
+ *   12  /soc/pin-controller@48000000/adc2_in12_pb2
+ *   13  /soc/pin-controller@48000000/adc2_in4_pa7
+ *   14  /soc/adc@50000000
+ *   15  /soc/adc@50000000/adc@50000000
+ *   16  /soc/flash-controller@40022000
+ *   17  /soc/flash-controller@40022000/flash@1fff7500
+ *   18  /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout
+ *   19  /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/ts-cal1@a8
+ *   20  /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/ts-cal2@ca
+ *   21  /dietemp
+ *   22  /memory@20000000
+ *   23  /soc/pin-controller@48000000/i2c1_scl_pa15
+ *   24  /soc/pin-controller@48000000/i2c1_sda_pb7
+ *   25  /soc/i2c@40005400
+ *   26  /smbus1
+ *   27  /soc/i2c@40005800
+ *   28  /smbus2
+ *   29  /soc/i2c@40007800
+ *   30  /smbus3
+ *   31  /vbat
+ *   32  /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/vrefint@aa
+ *   33  /vref
+ *   34  /soc/pin-controller@48000000/gpio@48000000
+ *   35  /zephyr,user
+ *   36  /clocks/clk-hsi
+ *   37  /clocks/clk-hsi48
+ *   38  /clocks/clk-lse
+ *   39  /clocks/clk-lsi
+ *   40  /cpus
+ *   41  /cpus/power-states
+ *   42  /cpus/power-states/state0
+ *   43  /cpus/power-states/state1
+ *   44  /cpus/cpu@0
+ *   45  /soc/pin-controller@48000000/gpio@48000400
+ *   46  /soc/pin-controller@48000000/gpio@48000800
+ *   47  /leds
+ *   48  /leds/led_0
+ *   49  /leds/led_1
+ *   50  /soc/pin-controller@48000000/fdcan1_rx_pa11
+ *   51  /soc/pin-controller@48000000/fdcan1_tx_pa12
+ *   52  /soc/can@40006400
+ *   53  /soc/comparator@40010200
+ *   54  /soc/comparator@40010204
+ *   55  /soc/comparator@40010208
+ *   56  /soc/comparator@4001020c
+ *   57  /soc/rcc@40021000/reset-controller
+ *   58  /soc/crc@40023000
+ *   59  /soc/dac@50000800
+ *   60  /soc/dac@50001000
+ *   61  /soc/dma@40020400
+ *   62  /soc/dmamux@40020800
+ *   63  /soc/interrupt-controller@40010400
+ *   64  /soc/opamp1@40010300
+ *   65  /soc/opamp2@40010304
+ *   66  /soc/opamp3@40010308
+ *   67  /soc/rng@50060800
+ *   68  /soc/rtc@40002800
+ *   69  /soc/serial@40004400
+ *   70  /soc/pin-controller@48000000/usart3_rx_pb11
+ *   71  /soc/pin-controller@48000000/usart3_tx_pb10
+ *   72  /soc/serial@40004800
+ *   73  /soc/serial@40004c00
+ *   74  /soc/serial@40008000
+ *   75  /soc/serial@40013800
+ *   76  /soc/spi@40003800
+ *   77  /soc/spi@40003c00
+ *   78  /soc/timer@e000e010
+ *   79  /soc/timers@40007c00
+ *   80  /soc/ucpd@4000a000
+ *   81  /usbphy
+ *   82  /soc/usb@40005c00
+ *   83  /soc/watchdog@40002c00
+ *   84  /soc/watchdog@40003000
+ *   85  /soc/adc@50000000/adc@50000000/channel@b
+ *   86  /soc/adc@50000000/adc@50000000/channel@f
+ *   87  /soc/adc@50000000/adc@50000100
+ *   88  /soc/adc@50000000/adc@50000100/channel@4
+ *   89  /soc/adc@50000000/adc@50000100/channel@c
+ *   90  /soc/flash-controller@40022000/flash@8000000
+ *   91  /soc/flash-controller@40022000/flash@1fff7000
+ *   92  /soc/i2c@40005400/eeprom@50
+ *   93  /soc/pin-controller@48000000/gpio@48000c00
+ *   94  /soc/pin-controller@48000000/gpio@48001000
+ *   95  /soc/pin-controller@48000000/gpio@48001400
+ *   96  /soc/pin-controller@48000000/gpio@48001800
+ *   97  /soc/dma@40020000
+ *   98  /soc/sai1@40015400
+ *   99  /soc/sai1@40015400/sai1a@40015404
+ *   100 /soc/sai1@40015400/sai1b@40015424
+ *   101 /soc/pin-controller@48000000/spi1_miso_pb4
+ *   102 /soc/pin-controller@48000000/spi1_mosi_pb5
+ *   103 /soc/pin-controller@48000000/spi1_sck_pb3
+ *   104 /soc/spi@40013000
+ *   105 /soc/spi@40013000/as5047d@0
+ *   106 /soc/timers@40000000
+ *   107 /soc/timers@40000000/counter
+ *   108 /soc/timers@40000000/pwm
+ *   109 /soc/timers@40000000/qdec
+ *   110 /soc/timers@40000400
+ *   111 /soc/timers@40000400/counter
+ *   112 /soc/timers@40000400/pwm
+ *   113 /soc/timers@40000400/qdec
+ *   114 /soc/timers@40000800
+ *   115 /soc/timers@40000800/counter
+ *   116 /soc/timers@40000800/pwm
+ *   117 /soc/timers@40000800/qdec
+ *   118 /soc/timers@40001000
+ *   119 /soc/timers@40001000/counter
+ *   120 /soc/timers@40001400
+ *   121 /soc/timers@40001400/counter
+ *   122 /soc/timers@40012c00
+ *   123 /soc/timers@40012c00/counter
+ *   124 /soc/timers@40012c00/pwm
+ *   125 /soc/timers@40012c00/qdec
+ *   126 /soc/timers@40013400
+ *   127 /soc/timers@40013400/counter
+ *   128 /soc/timers@40013400/pwm
+ *   129 /soc/timers@40013400/qdec
+ *   130 /soc/timers@40014000
+ *   131 /soc/timers@40014000/counter
+ *   132 /soc/timers@40014000/pwm
+ *   133 /soc/timers@40014400
+ *   134 /soc/timers@40014400/counter
+ *   135 /soc/timers@40014400/pwm
+ *   136 /soc/timers@40014800
+ *   137 /soc/timers@40014800/counter
+ *   138 /soc/timers@40014800/pwm
  *
  * Definitions derived from these nodes in dependency order are next,
  * followed by /chosen nodes.
@@ -167,17 +177,17 @@
 #define DT_N_FOREACH_ANCESTOR(fn) 
 
 /* Helper macros for child nodes of this node. */
-#define DT_N_CHILD_NUM 14
-#define DT_N_CHILD_NUM_STATUS_OKAY 8
+#define DT_N_CHILD_NUM 15
+#define DT_N_CHILD_NUM_STATUS_OKAY 9
 #define DT_N_CHILD_UNIT_ADDR_INT_536870912 DT_N_S_memory_20000000
-#define DT_N_FOREACH_CHILD(fn) fn(DT_N_S_chosen) fn(DT_N_S_aliases) fn(DT_N_S_soc) fn(DT_N_S_cpus) fn(DT_N_S_memory_20000000) fn(DT_N_S_clocks) fn(DT_N_S_dietemp) fn(DT_N_S_vref) fn(DT_N_S_vbat) fn(DT_N_S_usbphy) fn(DT_N_S_smbus1) fn(DT_N_S_smbus2) fn(DT_N_S_smbus3) fn(DT_N_S_leds)
-#define DT_N_FOREACH_CHILD_SEP(fn, sep) fn(DT_N_S_chosen) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_aliases) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_cpus) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_memory_20000000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_clocks) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_dietemp) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_vref) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_vbat) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_usbphy) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_smbus1) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_smbus2) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_smbus3) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_leds)
-#define DT_N_FOREACH_CHILD_VARGS(fn, ...) fn(DT_N_S_chosen, __VA_ARGS__) fn(DT_N_S_aliases, __VA_ARGS__) fn(DT_N_S_soc, __VA_ARGS__) fn(DT_N_S_cpus, __VA_ARGS__) fn(DT_N_S_memory_20000000, __VA_ARGS__) fn(DT_N_S_clocks, __VA_ARGS__) fn(DT_N_S_dietemp, __VA_ARGS__) fn(DT_N_S_vref, __VA_ARGS__) fn(DT_N_S_vbat, __VA_ARGS__) fn(DT_N_S_usbphy, __VA_ARGS__) fn(DT_N_S_smbus1, __VA_ARGS__) fn(DT_N_S_smbus2, __VA_ARGS__) fn(DT_N_S_smbus3, __VA_ARGS__) fn(DT_N_S_leds, __VA_ARGS__)
-#define DT_N_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) fn(DT_N_S_chosen, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_aliases, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_cpus, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_memory_20000000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_clocks, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_dietemp, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_vref, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_vbat, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_usbphy, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_smbus1, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_smbus2, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_smbus3, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_leds, __VA_ARGS__)
-#define DT_N_FOREACH_CHILD_STATUS_OKAY(fn) fn(DT_N_S_chosen) fn(DT_N_S_aliases) fn(DT_N_S_soc) fn(DT_N_S_cpus) fn(DT_N_S_memory_20000000) fn(DT_N_S_clocks) fn(DT_N_S_usbphy) fn(DT_N_S_leds)
-#define DT_N_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) fn(DT_N_S_chosen) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_aliases) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_cpus) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_memory_20000000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_clocks) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_usbphy) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_leds)
-#define DT_N_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) fn(DT_N_S_chosen, __VA_ARGS__) fn(DT_N_S_aliases, __VA_ARGS__) fn(DT_N_S_soc, __VA_ARGS__) fn(DT_N_S_cpus, __VA_ARGS__) fn(DT_N_S_memory_20000000, __VA_ARGS__) fn(DT_N_S_clocks, __VA_ARGS__) fn(DT_N_S_usbphy, __VA_ARGS__) fn(DT_N_S_leds, __VA_ARGS__)
-#define DT_N_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) fn(DT_N_S_chosen, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_aliases, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_cpus, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_memory_20000000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_clocks, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_usbphy, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_leds, __VA_ARGS__)
+#define DT_N_FOREACH_CHILD(fn) fn(DT_N_S_chosen) fn(DT_N_S_aliases) fn(DT_N_S_soc) fn(DT_N_S_cpus) fn(DT_N_S_memory_20000000) fn(DT_N_S_clocks) fn(DT_N_S_dietemp) fn(DT_N_S_vref) fn(DT_N_S_vbat) fn(DT_N_S_usbphy) fn(DT_N_S_smbus1) fn(DT_N_S_smbus2) fn(DT_N_S_smbus3) fn(DT_N_S_leds) fn(DT_N_S_zephyr_user)
+#define DT_N_FOREACH_CHILD_SEP(fn, sep) fn(DT_N_S_chosen) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_aliases) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_cpus) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_memory_20000000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_clocks) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_dietemp) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_vref) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_vbat) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_usbphy) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_smbus1) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_smbus2) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_smbus3) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_leds) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_zephyr_user)
+#define DT_N_FOREACH_CHILD_VARGS(fn, ...) fn(DT_N_S_chosen, __VA_ARGS__) fn(DT_N_S_aliases, __VA_ARGS__) fn(DT_N_S_soc, __VA_ARGS__) fn(DT_N_S_cpus, __VA_ARGS__) fn(DT_N_S_memory_20000000, __VA_ARGS__) fn(DT_N_S_clocks, __VA_ARGS__) fn(DT_N_S_dietemp, __VA_ARGS__) fn(DT_N_S_vref, __VA_ARGS__) fn(DT_N_S_vbat, __VA_ARGS__) fn(DT_N_S_usbphy, __VA_ARGS__) fn(DT_N_S_smbus1, __VA_ARGS__) fn(DT_N_S_smbus2, __VA_ARGS__) fn(DT_N_S_smbus3, __VA_ARGS__) fn(DT_N_S_leds, __VA_ARGS__) fn(DT_N_S_zephyr_user, __VA_ARGS__)
+#define DT_N_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) fn(DT_N_S_chosen, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_aliases, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_cpus, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_memory_20000000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_clocks, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_dietemp, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_vref, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_vbat, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_usbphy, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_smbus1, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_smbus2, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_smbus3, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_leds, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_zephyr_user, __VA_ARGS__)
+#define DT_N_FOREACH_CHILD_STATUS_OKAY(fn) fn(DT_N_S_chosen) fn(DT_N_S_aliases) fn(DT_N_S_soc) fn(DT_N_S_cpus) fn(DT_N_S_memory_20000000) fn(DT_N_S_clocks) fn(DT_N_S_usbphy) fn(DT_N_S_leds) fn(DT_N_S_zephyr_user)
+#define DT_N_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) fn(DT_N_S_chosen) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_aliases) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_cpus) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_memory_20000000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_clocks) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_usbphy) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_leds) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_zephyr_user)
+#define DT_N_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) fn(DT_N_S_chosen, __VA_ARGS__) fn(DT_N_S_aliases, __VA_ARGS__) fn(DT_N_S_soc, __VA_ARGS__) fn(DT_N_S_cpus, __VA_ARGS__) fn(DT_N_S_memory_20000000, __VA_ARGS__) fn(DT_N_S_clocks, __VA_ARGS__) fn(DT_N_S_usbphy, __VA_ARGS__) fn(DT_N_S_leds, __VA_ARGS__) fn(DT_N_S_zephyr_user, __VA_ARGS__)
+#define DT_N_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) fn(DT_N_S_chosen, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_aliases, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_cpus, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_memory_20000000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_clocks, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_usbphy, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_leds, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_zephyr_user, __VA_ARGS__)
 
 /* Node's hash: */
 #define DT_N_HASH il7asoJjJEMhngUeSt4tHVu8Zxx4EFG_FDeJfL3_oPE
@@ -195,16 +205,17 @@
 	2, /* /chosen */ \
 	3, /* /soc */ \
 	5, /* /clocks */ \
-	16, /* /dietemp */ \
-	17, /* /memory@20000000 */ \
-	22, /* /smbus1 */ \
-	24, /* /smbus2 */ \
-	26, /* /smbus3 */ \
-	27, /* /vbat */ \
-	29, /* /vref */ \
-	34, /* /cpus */ \
-	41, /* /leds */ \
-	75, /* /usbphy */
+	21, /* /dietemp */ \
+	22, /* /memory@20000000 */ \
+	26, /* /smbus1 */ \
+	28, /* /smbus2 */ \
+	30, /* /smbus3 */ \
+	31, /* /vbat */ \
+	33, /* /vref */ \
+	35, /* /zephyr,user */ \
+	40, /* /cpus */ \
+	47, /* /leds */ \
+	81, /* /usbphy */
 
 /* Existence and alternate IDs: */
 #define DT_N_EXISTS 1
@@ -421,7 +432,7 @@
 
 /* Helper macros for child nodes of this node. */
 #define DT_N_S_soc_CHILD_NUM 50
-#define DT_N_S_soc_CHILD_NUM_STATUS_OKAY 8
+#define DT_N_S_soc_CHILD_NUM_STATUS_OKAY 10
 #define DT_N_S_soc_CHILD_UNIT_ADDR_INT_3758153984 DT_N_S_soc_S_interrupt_controller_e000e100
 #define DT_N_S_soc_CHILD_UNIT_ADDR_INT_3758153744 DT_N_S_soc_S_timer_e000e010
 #define DT_N_S_soc_CHILD_UNIT_ADDR_INT_1342177280 DT_N_S_soc_S_adc_50000000
@@ -476,10 +487,10 @@
 #define DT_N_S_soc_FOREACH_CHILD_SEP(fn, sep) fn(DT_N_S_soc_S_interrupt_controller_e000e100) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timer_e000e010) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_adc_50000000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_dac_50000800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_dac_50001000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_flash_controller_40022000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_rcc_40021000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_interrupt_controller_40010400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40013800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40004400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40004800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40004c00) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40008000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_watchdog_40003000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_watchdog_40002c00) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_i2c_40005400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_i2c_40005800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_i2c_40007800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_spi_40013000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_spi_40003800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_spi_40003c00) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_can_40006400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40007c00) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40012c00) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40000000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40000400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40000800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40001000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40001400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40013400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40014000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40014400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40014800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_rtc_40002800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_rng_50060800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_usb_40005c00) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_dma_40020000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_dma_40020400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_dmamux_40020800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_ucpd_4000a000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_sai1_40015400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_opamp1_40010300) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_opamp2_40010304) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_opamp3_40010308) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_comparator_40010200) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_comparator_40010204) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_comparator_40010208) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_comparator_4001020c) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_crc_40023000)
 #define DT_N_S_soc_FOREACH_CHILD_VARGS(fn, ...) fn(DT_N_S_soc_S_interrupt_controller_e000e100, __VA_ARGS__) fn(DT_N_S_soc_S_timer_e000e010, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000, __VA_ARGS__) fn(DT_N_S_soc_S_dac_50000800, __VA_ARGS__) fn(DT_N_S_soc_S_dac_50001000, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000, __VA_ARGS__) fn(DT_N_S_soc_S_rcc_40021000, __VA_ARGS__) fn(DT_N_S_soc_S_interrupt_controller_40010400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40013800, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40004400, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40004800, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40004c00, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40008000, __VA_ARGS__) fn(DT_N_S_soc_S_watchdog_40003000, __VA_ARGS__) fn(DT_N_S_soc_S_watchdog_40002c00, __VA_ARGS__) fn(DT_N_S_soc_S_i2c_40005400, __VA_ARGS__) fn(DT_N_S_soc_S_i2c_40005800, __VA_ARGS__) fn(DT_N_S_soc_S_i2c_40007800, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40013000, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40003800, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40003c00, __VA_ARGS__) fn(DT_N_S_soc_S_can_40006400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40007c00, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40012c00, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000000, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000800, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40001000, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40001400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40013400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014000, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014800, __VA_ARGS__) fn(DT_N_S_soc_S_rtc_40002800, __VA_ARGS__) fn(DT_N_S_soc_S_rng_50060800, __VA_ARGS__) fn(DT_N_S_soc_S_usb_40005c00, __VA_ARGS__) fn(DT_N_S_soc_S_dma_40020000, __VA_ARGS__) fn(DT_N_S_soc_S_dma_40020400, __VA_ARGS__) fn(DT_N_S_soc_S_dmamux_40020800, __VA_ARGS__) fn(DT_N_S_soc_S_ucpd_4000a000, __VA_ARGS__) fn(DT_N_S_soc_S_sai1_40015400, __VA_ARGS__) fn(DT_N_S_soc_S_opamp1_40010300, __VA_ARGS__) fn(DT_N_S_soc_S_opamp2_40010304, __VA_ARGS__) fn(DT_N_S_soc_S_opamp3_40010308, __VA_ARGS__) fn(DT_N_S_soc_S_comparator_40010200, __VA_ARGS__) fn(DT_N_S_soc_S_comparator_40010204, __VA_ARGS__) fn(DT_N_S_soc_S_comparator_40010208, __VA_ARGS__) fn(DT_N_S_soc_S_comparator_4001020c, __VA_ARGS__) fn(DT_N_S_soc_S_crc_40023000, __VA_ARGS__)
 #define DT_N_S_soc_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_interrupt_controller_e000e100, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timer_e000e010, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_adc_50000000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_dac_50000800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_dac_50001000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_flash_controller_40022000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_rcc_40021000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_interrupt_controller_40010400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40013800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40004400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40004800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40004c00, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40008000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_watchdog_40003000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_watchdog_40002c00, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_i2c_40005400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_i2c_40005800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_i2c_40007800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_spi_40013000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_spi_40003800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_spi_40003c00, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_can_40006400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40007c00, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40012c00, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40000000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40000400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40000800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40001000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40001400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40013400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40014000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40014400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timers_40014800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_rtc_40002800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_rng_50060800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_usb_40005c00, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_dma_40020000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_dma_40020400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_dmamux_40020800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_ucpd_4000a000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_sai1_40015400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_opamp1_40010300, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_opamp2_40010304, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_opamp3_40010308, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_comparator_40010200, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_comparator_40010204, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_comparator_40010208, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_comparator_4001020c, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_crc_40023000, __VA_ARGS__)
-#define DT_N_S_soc_FOREACH_CHILD_STATUS_OKAY(fn) fn(DT_N_S_soc_S_interrupt_controller_e000e100) fn(DT_N_S_soc_S_timer_e000e010) fn(DT_N_S_soc_S_flash_controller_40022000) fn(DT_N_S_soc_S_rcc_40021000) fn(DT_N_S_soc_S_interrupt_controller_40010400) fn(DT_N_S_soc_S_pin_controller_48000000) fn(DT_N_S_soc_S_serial_40004800) fn(DT_N_S_soc_S_spi_40013000)
-#define DT_N_S_soc_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) fn(DT_N_S_soc_S_interrupt_controller_e000e100) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timer_e000e010) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_flash_controller_40022000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_rcc_40021000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_interrupt_controller_40010400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40004800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_spi_40013000)
-#define DT_N_S_soc_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) fn(DT_N_S_soc_S_interrupt_controller_e000e100, __VA_ARGS__) fn(DT_N_S_soc_S_timer_e000e010, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000, __VA_ARGS__) fn(DT_N_S_soc_S_rcc_40021000, __VA_ARGS__) fn(DT_N_S_soc_S_interrupt_controller_40010400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40004800, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40013000, __VA_ARGS__)
-#define DT_N_S_soc_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_interrupt_controller_e000e100, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timer_e000e010, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_flash_controller_40022000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_rcc_40021000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_interrupt_controller_40010400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40004800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_spi_40013000, __VA_ARGS__)
+#define DT_N_S_soc_FOREACH_CHILD_STATUS_OKAY(fn) fn(DT_N_S_soc_S_interrupt_controller_e000e100) fn(DT_N_S_soc_S_timer_e000e010) fn(DT_N_S_soc_S_flash_controller_40022000) fn(DT_N_S_soc_S_rcc_40021000) fn(DT_N_S_soc_S_interrupt_controller_40010400) fn(DT_N_S_soc_S_pin_controller_48000000) fn(DT_N_S_soc_S_serial_40004800) fn(DT_N_S_soc_S_i2c_40005400) fn(DT_N_S_soc_S_spi_40013000) fn(DT_N_S_soc_S_can_40006400)
+#define DT_N_S_soc_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) fn(DT_N_S_soc_S_interrupt_controller_e000e100) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timer_e000e010) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_flash_controller_40022000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_rcc_40021000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_interrupt_controller_40010400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40004800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_i2c_40005400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_spi_40013000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_can_40006400)
+#define DT_N_S_soc_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) fn(DT_N_S_soc_S_interrupt_controller_e000e100, __VA_ARGS__) fn(DT_N_S_soc_S_timer_e000e010, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000, __VA_ARGS__) fn(DT_N_S_soc_S_rcc_40021000, __VA_ARGS__) fn(DT_N_S_soc_S_interrupt_controller_40010400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40004800, __VA_ARGS__) fn(DT_N_S_soc_S_i2c_40005400, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40013000, __VA_ARGS__) fn(DT_N_S_soc_S_can_40006400, __VA_ARGS__)
+#define DT_N_S_soc_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_interrupt_controller_e000e100, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_timer_e000e010, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_flash_controller_40022000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_rcc_40021000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_interrupt_controller_40010400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_serial_40004800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_i2c_40005400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_spi_40013000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_can_40006400, __VA_ARGS__)
 
 /* Node's hash: */
 #define DT_N_S_soc_HASH DcVqqq9YzG86l3_Hk7pNncUh2rnHG8USjbVY6wBdFts
@@ -496,54 +507,54 @@
 #define DT_N_S_soc_SUPPORTS_ORDS \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	9, /* /soc/adc@50000000 */ \
-	11, /* /soc/flash-controller@40022000 */ \
-	18, /* /soc/pin-controller@48000000 */ \
-	21, /* /soc/i2c@40005400 */ \
-	23, /* /soc/i2c@40005800 */ \
-	25, /* /soc/i2c@40007800 */ \
-	46, /* /soc/can@40006400 */ \
-	47, /* /soc/comparator@40010200 */ \
-	48, /* /soc/comparator@40010204 */ \
-	49, /* /soc/comparator@40010208 */ \
-	50, /* /soc/comparator@4001020c */ \
-	52, /* /soc/crc@40023000 */ \
-	53, /* /soc/dac@50000800 */ \
-	54, /* /soc/dac@50001000 */ \
-	55, /* /soc/dma@40020400 */ \
-	56, /* /soc/dmamux@40020800 */ \
-	57, /* /soc/interrupt-controller@40010400 */ \
-	58, /* /soc/opamp1@40010300 */ \
-	59, /* /soc/opamp2@40010304 */ \
-	60, /* /soc/opamp3@40010308 */ \
-	61, /* /soc/rng@50060800 */ \
-	62, /* /soc/rtc@40002800 */ \
-	63, /* /soc/serial@40004400 */ \
-	66, /* /soc/serial@40004800 */ \
-	67, /* /soc/serial@40004c00 */ \
-	68, /* /soc/serial@40008000 */ \
-	69, /* /soc/serial@40013800 */ \
-	70, /* /soc/spi@40003800 */ \
-	71, /* /soc/spi@40003c00 */ \
-	72, /* /soc/timer@e000e010 */ \
-	73, /* /soc/timers@40007c00 */ \
-	74, /* /soc/ucpd@4000a000 */ \
-	76, /* /soc/usb@40005c00 */ \
-	77, /* /soc/watchdog@40002c00 */ \
-	78, /* /soc/watchdog@40003000 */ \
-	87, /* /soc/dma@40020000 */ \
-	88, /* /soc/sai1@40015400 */ \
-	94, /* /soc/spi@40013000 */ \
-	96, /* /soc/timers@40000000 */ \
-	100, /* /soc/timers@40000400 */ \
-	104, /* /soc/timers@40000800 */ \
-	108, /* /soc/timers@40001000 */ \
-	110, /* /soc/timers@40001400 */ \
-	112, /* /soc/timers@40012c00 */ \
-	116, /* /soc/timers@40013400 */ \
-	120, /* /soc/timers@40014000 */ \
-	123, /* /soc/timers@40014400 */ \
-	126, /* /soc/timers@40014800 */
+	9, /* /soc/pin-controller@48000000 */ \
+	14, /* /soc/adc@50000000 */ \
+	16, /* /soc/flash-controller@40022000 */ \
+	25, /* /soc/i2c@40005400 */ \
+	27, /* /soc/i2c@40005800 */ \
+	29, /* /soc/i2c@40007800 */ \
+	52, /* /soc/can@40006400 */ \
+	53, /* /soc/comparator@40010200 */ \
+	54, /* /soc/comparator@40010204 */ \
+	55, /* /soc/comparator@40010208 */ \
+	56, /* /soc/comparator@4001020c */ \
+	58, /* /soc/crc@40023000 */ \
+	59, /* /soc/dac@50000800 */ \
+	60, /* /soc/dac@50001000 */ \
+	61, /* /soc/dma@40020400 */ \
+	62, /* /soc/dmamux@40020800 */ \
+	63, /* /soc/interrupt-controller@40010400 */ \
+	64, /* /soc/opamp1@40010300 */ \
+	65, /* /soc/opamp2@40010304 */ \
+	66, /* /soc/opamp3@40010308 */ \
+	67, /* /soc/rng@50060800 */ \
+	68, /* /soc/rtc@40002800 */ \
+	69, /* /soc/serial@40004400 */ \
+	72, /* /soc/serial@40004800 */ \
+	73, /* /soc/serial@40004c00 */ \
+	74, /* /soc/serial@40008000 */ \
+	75, /* /soc/serial@40013800 */ \
+	76, /* /soc/spi@40003800 */ \
+	77, /* /soc/spi@40003c00 */ \
+	78, /* /soc/timer@e000e010 */ \
+	79, /* /soc/timers@40007c00 */ \
+	80, /* /soc/ucpd@4000a000 */ \
+	82, /* /soc/usb@40005c00 */ \
+	83, /* /soc/watchdog@40002c00 */ \
+	84, /* /soc/watchdog@40003000 */ \
+	97, /* /soc/dma@40020000 */ \
+	98, /* /soc/sai1@40015400 */ \
+	104, /* /soc/spi@40013000 */ \
+	106, /* /soc/timers@40000000 */ \
+	110, /* /soc/timers@40000400 */ \
+	114, /* /soc/timers@40000800 */ \
+	118, /* /soc/timers@40001000 */ \
+	120, /* /soc/timers@40001400 */ \
+	122, /* /soc/timers@40012c00 */ \
+	126, /* /soc/timers@40013400 */ \
+	130, /* /soc/timers@40014000 */ \
+	133, /* /soc/timers@40014400 */ \
+	136, /* /soc/timers@40014800 */
 
 /* Existence and alternate IDs: */
 #define DT_N_S_soc_EXISTS 1
@@ -670,46 +681,46 @@
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_interrupt_controller_e000e100_SUPPORTS_ORDS \
-	9, /* /soc/adc@50000000 */ \
-	10, /* /soc/adc@50000000/adc@50000000 */ \
-	11, /* /soc/flash-controller@40022000 */ \
-	21, /* /soc/i2c@40005400 */ \
-	23, /* /soc/i2c@40005800 */ \
-	25, /* /soc/i2c@40007800 */ \
-	46, /* /soc/can@40006400 */ \
-	47, /* /soc/comparator@40010200 */ \
-	48, /* /soc/comparator@40010204 */ \
-	49, /* /soc/comparator@40010208 */ \
-	50, /* /soc/comparator@4001020c */ \
-	55, /* /soc/dma@40020400 */ \
-	56, /* /soc/dmamux@40020800 */ \
-	57, /* /soc/interrupt-controller@40010400 */ \
-	61, /* /soc/rng@50060800 */ \
-	62, /* /soc/rtc@40002800 */ \
-	63, /* /soc/serial@40004400 */ \
-	66, /* /soc/serial@40004800 */ \
-	67, /* /soc/serial@40004c00 */ \
-	68, /* /soc/serial@40008000 */ \
-	69, /* /soc/serial@40013800 */ \
-	70, /* /soc/spi@40003800 */ \
-	71, /* /soc/spi@40003c00 */ \
-	73, /* /soc/timers@40007c00 */ \
-	74, /* /soc/ucpd@4000a000 */ \
-	76, /* /soc/usb@40005c00 */ \
-	77, /* /soc/watchdog@40002c00 */ \
-	79, /* /soc/adc@50000000/adc@50000100 */ \
-	87, /* /soc/dma@40020000 */ \
-	94, /* /soc/spi@40013000 */ \
-	96, /* /soc/timers@40000000 */ \
-	100, /* /soc/timers@40000400 */ \
-	104, /* /soc/timers@40000800 */ \
-	108, /* /soc/timers@40001000 */ \
-	110, /* /soc/timers@40001400 */ \
-	112, /* /soc/timers@40012c00 */ \
-	116, /* /soc/timers@40013400 */ \
-	120, /* /soc/timers@40014000 */ \
-	123, /* /soc/timers@40014400 */ \
-	126, /* /soc/timers@40014800 */
+	14, /* /soc/adc@50000000 */ \
+	15, /* /soc/adc@50000000/adc@50000000 */ \
+	16, /* /soc/flash-controller@40022000 */ \
+	25, /* /soc/i2c@40005400 */ \
+	27, /* /soc/i2c@40005800 */ \
+	29, /* /soc/i2c@40007800 */ \
+	52, /* /soc/can@40006400 */ \
+	53, /* /soc/comparator@40010200 */ \
+	54, /* /soc/comparator@40010204 */ \
+	55, /* /soc/comparator@40010208 */ \
+	56, /* /soc/comparator@4001020c */ \
+	61, /* /soc/dma@40020400 */ \
+	62, /* /soc/dmamux@40020800 */ \
+	63, /* /soc/interrupt-controller@40010400 */ \
+	67, /* /soc/rng@50060800 */ \
+	68, /* /soc/rtc@40002800 */ \
+	69, /* /soc/serial@40004400 */ \
+	72, /* /soc/serial@40004800 */ \
+	73, /* /soc/serial@40004c00 */ \
+	74, /* /soc/serial@40008000 */ \
+	75, /* /soc/serial@40013800 */ \
+	76, /* /soc/spi@40003800 */ \
+	77, /* /soc/spi@40003c00 */ \
+	79, /* /soc/timers@40007c00 */ \
+	80, /* /soc/ucpd@4000a000 */ \
+	82, /* /soc/usb@40005c00 */ \
+	83, /* /soc/watchdog@40002c00 */ \
+	87, /* /soc/adc@50000000/adc@50000100 */ \
+	97, /* /soc/dma@40020000 */ \
+	104, /* /soc/spi@40013000 */ \
+	106, /* /soc/timers@40000000 */ \
+	110, /* /soc/timers@40000400 */ \
+	114, /* /soc/timers@40000800 */ \
+	118, /* /soc/timers@40001000 */ \
+	120, /* /soc/timers@40001400 */ \
+	122, /* /soc/timers@40012c00 */ \
+	126, /* /soc/timers@40013400 */ \
+	130, /* /soc/timers@40014000 */ \
+	133, /* /soc/timers@40014400 */ \
+	136, /* /soc/timers@40014800 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_interrupt_controller_e000e100_IDX_0_C_TOKEN nvic
 
 /* Existence and alternate IDs: */
@@ -831,10 +842,10 @@
 #define DT_N_S_clocks_SUPPORTS_ORDS \
 	6, /* /clocks/clk-hse */ \
 	7, /* /clocks/pll */ \
-	30, /* /clocks/clk-hsi */ \
-	31, /* /clocks/clk-hsi48 */ \
-	32, /* /clocks/clk-lse */ \
-	33, /* /clocks/clk-lsi */
+	36, /* /clocks/clk-hsi */ \
+	37, /* /clocks/clk-hsi48 */ \
+	38, /* /clocks/clk-lse */ \
+	39, /* /clocks/clk-lsi */
 
 /* Existence and alternate IDs: */
 #define DT_N_S_clocks_EXISTS 1
@@ -1087,7 +1098,7 @@
 /* Generic property macros: */
 #define DT_N_S_clocks_S_pll_P_div_m 4
 #define DT_N_S_clocks_S_pll_P_div_m_EXISTS 1
-#define DT_N_S_clocks_S_pll_P_mul_n 85
+#define DT_N_S_clocks_S_pll_P_mul_n 75
 #define DT_N_S_clocks_S_pll_P_mul_n_EXISTS 1
 #define DT_N_S_clocks_S_pll_P_clocks_IDX_0_EXISTS 1
 #define DT_N_S_clocks_S_pll_P_clocks_IDX_0_PH DT_N_S_clocks_S_clk_hse
@@ -1201,59 +1212,59 @@
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_rcc_40021000_SUPPORTS_ORDS \
-	9, /* /soc/adc@50000000 */ \
-	11, /* /soc/flash-controller@40022000 */ \
-	21, /* /soc/i2c@40005400 */ \
-	23, /* /soc/i2c@40005800 */ \
-	25, /* /soc/i2c@40007800 */ \
-	39, /* /soc/pin-controller@48000000/gpio@48000400 */ \
-	40, /* /soc/pin-controller@48000000/gpio@48000800 */ \
-	46, /* /soc/can@40006400 */ \
-	47, /* /soc/comparator@40010200 */ \
-	48, /* /soc/comparator@40010204 */ \
-	49, /* /soc/comparator@40010208 */ \
-	50, /* /soc/comparator@4001020c */ \
-	51, /* /soc/rcc@40021000/reset-controller */ \
-	52, /* /soc/crc@40023000 */ \
-	53, /* /soc/dac@50000800 */ \
-	54, /* /soc/dac@50001000 */ \
-	55, /* /soc/dma@40020400 */ \
-	56, /* /soc/dmamux@40020800 */ \
-	57, /* /soc/interrupt-controller@40010400 */ \
-	58, /* /soc/opamp1@40010300 */ \
-	59, /* /soc/opamp2@40010304 */ \
-	60, /* /soc/opamp3@40010308 */ \
-	61, /* /soc/rng@50060800 */ \
-	62, /* /soc/rtc@40002800 */ \
-	63, /* /soc/serial@40004400 */ \
-	66, /* /soc/serial@40004800 */ \
-	67, /* /soc/serial@40004c00 */ \
-	68, /* /soc/serial@40008000 */ \
-	69, /* /soc/serial@40013800 */ \
-	70, /* /soc/spi@40003800 */ \
-	71, /* /soc/spi@40003c00 */ \
-	73, /* /soc/timers@40007c00 */ \
-	74, /* /soc/ucpd@4000a000 */ \
-	76, /* /soc/usb@40005c00 */ \
-	77, /* /soc/watchdog@40002c00 */ \
-	82, /* /soc/pin-controller@48000000/gpio@48000000 */ \
-	83, /* /soc/pin-controller@48000000/gpio@48000c00 */ \
-	84, /* /soc/pin-controller@48000000/gpio@48001000 */ \
-	85, /* /soc/pin-controller@48000000/gpio@48001400 */ \
-	86, /* /soc/pin-controller@48000000/gpio@48001800 */ \
-	87, /* /soc/dma@40020000 */ \
-	88, /* /soc/sai1@40015400 */ \
-	94, /* /soc/spi@40013000 */ \
-	96, /* /soc/timers@40000000 */ \
-	100, /* /soc/timers@40000400 */ \
-	104, /* /soc/timers@40000800 */ \
-	108, /* /soc/timers@40001000 */ \
-	110, /* /soc/timers@40001400 */ \
-	112, /* /soc/timers@40012c00 */ \
-	116, /* /soc/timers@40013400 */ \
-	120, /* /soc/timers@40014000 */ \
-	123, /* /soc/timers@40014400 */ \
-	126, /* /soc/timers@40014800 */
+	14, /* /soc/adc@50000000 */ \
+	16, /* /soc/flash-controller@40022000 */ \
+	25, /* /soc/i2c@40005400 */ \
+	27, /* /soc/i2c@40005800 */ \
+	29, /* /soc/i2c@40007800 */ \
+	34, /* /soc/pin-controller@48000000/gpio@48000000 */ \
+	45, /* /soc/pin-controller@48000000/gpio@48000400 */ \
+	46, /* /soc/pin-controller@48000000/gpio@48000800 */ \
+	52, /* /soc/can@40006400 */ \
+	53, /* /soc/comparator@40010200 */ \
+	54, /* /soc/comparator@40010204 */ \
+	55, /* /soc/comparator@40010208 */ \
+	56, /* /soc/comparator@4001020c */ \
+	57, /* /soc/rcc@40021000/reset-controller */ \
+	58, /* /soc/crc@40023000 */ \
+	59, /* /soc/dac@50000800 */ \
+	60, /* /soc/dac@50001000 */ \
+	61, /* /soc/dma@40020400 */ \
+	62, /* /soc/dmamux@40020800 */ \
+	63, /* /soc/interrupt-controller@40010400 */ \
+	64, /* /soc/opamp1@40010300 */ \
+	65, /* /soc/opamp2@40010304 */ \
+	66, /* /soc/opamp3@40010308 */ \
+	67, /* /soc/rng@50060800 */ \
+	68, /* /soc/rtc@40002800 */ \
+	69, /* /soc/serial@40004400 */ \
+	72, /* /soc/serial@40004800 */ \
+	73, /* /soc/serial@40004c00 */ \
+	74, /* /soc/serial@40008000 */ \
+	75, /* /soc/serial@40013800 */ \
+	76, /* /soc/spi@40003800 */ \
+	77, /* /soc/spi@40003c00 */ \
+	79, /* /soc/timers@40007c00 */ \
+	80, /* /soc/ucpd@4000a000 */ \
+	82, /* /soc/usb@40005c00 */ \
+	83, /* /soc/watchdog@40002c00 */ \
+	93, /* /soc/pin-controller@48000000/gpio@48000c00 */ \
+	94, /* /soc/pin-controller@48000000/gpio@48001000 */ \
+	95, /* /soc/pin-controller@48000000/gpio@48001400 */ \
+	96, /* /soc/pin-controller@48000000/gpio@48001800 */ \
+	97, /* /soc/dma@40020000 */ \
+	98, /* /soc/sai1@40015400 */ \
+	104, /* /soc/spi@40013000 */ \
+	106, /* /soc/timers@40000000 */ \
+	110, /* /soc/timers@40000400 */ \
+	114, /* /soc/timers@40000800 */ \
+	118, /* /soc/timers@40001000 */ \
+	120, /* /soc/timers@40001400 */ \
+	122, /* /soc/timers@40012c00 */ \
+	126, /* /soc/timers@40013400 */ \
+	130, /* /soc/timers@40014000 */ \
+	133, /* /soc/timers@40014400 */ \
+	136, /* /soc/timers@40014800 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_rcc_40021000_IDX_0_C_TOKEN rcc
 
 /* Existence and alternate IDs: */
@@ -1296,7 +1307,7 @@
 #define DT_N_S_soc_S_rcc_40021000_P_reg_IDX_1_EXISTS 1
 #define DT_N_S_soc_S_rcc_40021000_P_reg_IDX_1 1024
 #define DT_N_S_soc_S_rcc_40021000_P_reg_EXISTS 1
-#define DT_N_S_soc_S_rcc_40021000_P_clock_frequency 170000000
+#define DT_N_S_soc_S_rcc_40021000_P_clock_frequency 150000000
 #define DT_N_S_soc_S_rcc_40021000_P_clock_frequency_EXISTS 1
 #define DT_N_S_soc_S_rcc_40021000_P_ahb_prescaler 1
 #define DT_N_S_soc_S_rcc_40021000_P_ahb_prescaler_IDX_0_ENUM_IDX 0
@@ -1351,6 +1362,612 @@
 #define DT_N_S_soc_S_rcc_40021000_P_zephyr_pm_device_runtime_auto_EXISTS 1
 
 /*
+ * Devicetree node: /soc/pin-controller@48000000
+ *
+ * Node identifier: DT_N_S_soc_S_pin_controller_48000000
+ *
+ * Binding (compatible = st,stm32-pinctrl):
+ *   $ZEPHYR_BASE\dts\bindings\pinctrl\st,stm32-pinctrl.yaml
+ *
+ * (Descriptions have moved to the Devicetree Bindings Index
+ * in the documentation.)
+ */
+
+/* Node's full path: */
+#define DT_N_S_soc_S_pin_controller_48000000_PATH "/soc/pin-controller@48000000"
+
+/* Node's name with unit-address: */
+#define DT_N_S_soc_S_pin_controller_48000000_FULL_NAME "pin-controller@48000000"
+#define DT_N_S_soc_S_pin_controller_48000000_FULL_NAME_UNQUOTED pin-controller@48000000
+#define DT_N_S_soc_S_pin_controller_48000000_FULL_NAME_TOKEN pin_controller_48000000
+#define DT_N_S_soc_S_pin_controller_48000000_FULL_NAME_UPPER_TOKEN PIN_CONTROLLER_48000000
+
+/* Node parent (/soc) identifier: */
+#define DT_N_S_soc_S_pin_controller_48000000_PARENT DT_N_S_soc
+
+/* Node's index in its parent's list of children: */
+#define DT_N_S_soc_S_pin_controller_48000000_CHILD_IDX 8
+
+/* Helpers for dealing with node labels: */
+#define DT_N_S_soc_S_pin_controller_48000000_NODELABEL_NUM 1
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_NODELABEL(fn) fn(pinctrl)
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_NODELABEL_VARGS(fn, ...) fn(pinctrl, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc) fn(DT_N)
+
+/* Helper macros for child nodes of this node. */
+#define DT_N_S_soc_S_pin_controller_48000000_CHILD_NUM 20
+#define DT_N_S_soc_S_pin_controller_48000000_CHILD_NUM_STATUS_OKAY 20
+#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207959552 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000
+#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207960576 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400
+#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207961600 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800
+#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207962624 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00
+#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207963648 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000
+#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207964672 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400
+#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207965696 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10)
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10)
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_STATUS_OKAY(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10)
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10)
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10, __VA_ARGS__)
+
+/* Node's hash: */
+#define DT_N_S_soc_S_pin_controller_48000000_HASH t9nOZVnIU1TMOZorPnXPYV59gij_PefzrEfm0_7N_5g
+
+/* Node's dependency ordinal: */
+#define DT_N_S_soc_S_pin_controller_48000000_ORD 9
+#define DT_N_S_soc_S_pin_controller_48000000_ORD_STR_SORTABLE 00009
+
+/* Ordinals for what this node depends on directly: */
+#define DT_N_S_soc_S_pin_controller_48000000_REQUIRES_ORDS \
+	3, /* /soc */
+
+/* Ordinals for what depends directly on this node: */
+#define DT_N_S_soc_S_pin_controller_48000000_SUPPORTS_ORDS \
+	10, /* /soc/pin-controller@48000000/adc1_in11_pb12 */ \
+	11, /* /soc/pin-controller@48000000/adc1_in15_pb0 */ \
+	12, /* /soc/pin-controller@48000000/adc2_in12_pb2 */ \
+	13, /* /soc/pin-controller@48000000/adc2_in4_pa7 */ \
+	23, /* /soc/pin-controller@48000000/i2c1_scl_pa15 */ \
+	24, /* /soc/pin-controller@48000000/i2c1_sda_pb7 */ \
+	34, /* /soc/pin-controller@48000000/gpio@48000000 */ \
+	45, /* /soc/pin-controller@48000000/gpio@48000400 */ \
+	46, /* /soc/pin-controller@48000000/gpio@48000800 */ \
+	50, /* /soc/pin-controller@48000000/fdcan1_rx_pa11 */ \
+	51, /* /soc/pin-controller@48000000/fdcan1_tx_pa12 */ \
+	70, /* /soc/pin-controller@48000000/usart3_rx_pb11 */ \
+	71, /* /soc/pin-controller@48000000/usart3_tx_pb10 */ \
+	93, /* /soc/pin-controller@48000000/gpio@48000c00 */ \
+	94, /* /soc/pin-controller@48000000/gpio@48001000 */ \
+	95, /* /soc/pin-controller@48000000/gpio@48001400 */ \
+	96, /* /soc/pin-controller@48000000/gpio@48001800 */ \
+	101, /* /soc/pin-controller@48000000/spi1_miso_pb4 */ \
+	102, /* /soc/pin-controller@48000000/spi1_mosi_pb5 */ \
+	103, /* /soc/pin-controller@48000000/spi1_sck_pb3 */
+#define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_IDX_0_C_TOKEN pinctrl
+
+/* Existence and alternate IDs: */
+#define DT_N_S_soc_S_pin_controller_48000000_EXISTS 1
+#define DT_N_INST_0_st_stm32_pinctrl DT_N_S_soc_S_pin_controller_48000000
+#define DT_N_NODELABEL_pinctrl       DT_N_S_soc_S_pin_controller_48000000
+
+/* Macros for properties that are special in the specification: */
+#define DT_N_S_soc_S_pin_controller_48000000_REG_NUM 1
+#define DT_N_S_soc_S_pin_controller_48000000_REG_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_REG_IDX_0_VAL_ADDRESS 1207959552 /* 0x48000000 */
+#define DT_N_S_soc_S_pin_controller_48000000_REG_IDX_0_VAL_SIZE 8192 /* 0x2000 */
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_REG(fn) fn(DT_N_S_soc_S_pin_controller_48000000, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_REG_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_REG_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_REG_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_RANGES_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_RANGE(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_NUM_DMA_RANGES 0
+#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_DMA_RANGE(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_IRQ_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_IRQ_LEVEL 0
+#define DT_N_S_soc_S_pin_controller_48000000_BINDING_COMPAT_TOKEN st_stm32_pinctrl
+#define DT_N_S_soc_S_pin_controller_48000000_BINDING_COMPAT_UPPER_TOKEN ST_STM32_PINCTRL
+#define DT_N_S_soc_S_pin_controller_48000000_BINDING_COMPAT_UNQUOTED st,stm32-pinctrl
+#define DT_N_S_soc_S_pin_controller_48000000_COMPAT_MATCHES_st_stm32_pinctrl 1
+#define DT_N_S_soc_S_pin_controller_48000000_COMPAT_VENDOR_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_COMPAT_VENDOR_IDX_0 "STMicroelectronics"
+#define DT_N_S_soc_S_pin_controller_48000000_COMPAT_MODEL_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_COMPAT_MODEL_IDX_0 "stm32-pinctrl"
+#define DT_N_S_soc_S_pin_controller_48000000_STATUS_okay 1
+
+/* Pin control (pinctrl-<i>, pinctrl-names) properties: */
+#define DT_N_S_soc_S_pin_controller_48000000_PINCTRL_NUM 0
+
+/* Generic property macros: */
+#define DT_N_S_soc_S_pin_controller_48000000_P_reg {1207959552 /* 0x48000000 */, 8192 /* 0x2000 */}
+#define DT_N_S_soc_S_pin_controller_48000000_P_reg_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_P_reg_IDX_0 1207959552
+#define DT_N_S_soc_S_pin_controller_48000000_P_reg_IDX_1_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_P_reg_IDX_1 8192
+#define DT_N_S_soc_S_pin_controller_48000000_P_reg_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_P_remap_pa11 0
+#define DT_N_S_soc_S_pin_controller_48000000_P_remap_pa11_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_P_remap_pa12 0
+#define DT_N_S_soc_S_pin_controller_48000000_P_remap_pa12_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_P_remap_pa11_pa12 0
+#define DT_N_S_soc_S_pin_controller_48000000_P_remap_pa11_pa12_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_P_compatible {"st,stm32-pinctrl"}
+#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_IDX_0 "st,stm32-pinctrl"
+#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_IDX_0_STRING_UNQUOTED st,stm32-pinctrl
+#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_IDX_0_STRING_TOKEN st_stm32_pinctrl
+#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_IDX_0_STRING_UPPER_TOKEN ST_STM32_PINCTRL
+#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_pin_controller_48000000, compatible, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000, compatible, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000, compatible, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000, compatible, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_LEN 1
+#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_P_dma_coherent 0
+#define DT_N_S_soc_S_pin_controller_48000000_P_dma_coherent_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_P_zephyr_deferred_init 0
+#define DT_N_S_soc_S_pin_controller_48000000_P_zephyr_deferred_init_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_P_wakeup_source 0
+#define DT_N_S_soc_S_pin_controller_48000000_P_wakeup_source_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_P_zephyr_pm_device_runtime_auto 0
+#define DT_N_S_soc_S_pin_controller_48000000_P_zephyr_pm_device_runtime_auto_EXISTS 1
+
+/*
+ * Devicetree node: /soc/pin-controller@48000000/adc1_in11_pb12
+ *
+ * Node identifier: DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12
+ *
+ * (Descriptions have moved to the Devicetree Bindings Index
+ * in the documentation.)
+ */
+
+/* Node's full path: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_PATH "/soc/pin-controller@48000000/adc1_in11_pb12"
+
+/* Node's name with unit-address: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FULL_NAME "adc1_in11_pb12"
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FULL_NAME_UNQUOTED adc1_in11_pb12
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FULL_NAME_TOKEN adc1_in11_pb12
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FULL_NAME_UPPER_TOKEN ADC1_IN11_PB12
+
+/* Node parent (/soc/pin-controller@48000000) identifier: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_PARENT DT_N_S_soc_S_pin_controller_48000000
+
+/* Node's index in its parent's list of children: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_CHILD_IDX 8
+
+/* Helpers for dealing with node labels: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_NODELABEL_NUM 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_NODELABEL(fn) fn(adc1_in11_pb12)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_NODELABEL_VARGS(fn, ...) fn(adc1_in11_pb12, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc_S_pin_controller_48000000) fn(DT_N_S_soc) fn(DT_N)
+
+/* Helper macros for child nodes of this node. */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_CHILD_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_CHILD_NUM_STATUS_OKAY 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_CHILD(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_CHILD_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_CHILD_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_CHILD_STATUS_OKAY(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+
+/* Node's hash: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_HASH XCgOCGQ5odKMoEQvQ_gJ_p_vKF9BxBmqjj6fiuLZe1s
+
+/* Node's dependency ordinal: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_ORD 10
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_ORD_STR_SORTABLE 00010
+
+/* Ordinals for what this node depends on directly: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_REQUIRES_ORDS \
+	9, /* /soc/pin-controller@48000000 */
+
+/* Ordinals for what depends directly on this node: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_SUPPORTS_ORDS \
+	14, /* /soc/adc@50000000 */ \
+	15, /* /soc/adc@50000000/adc@50000000 */
+#define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_IDX_0_C_TOKEN adc1_in11_pb12
+
+/* Existence and alternate IDs: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_EXISTS 1
+#define DT_N_NODELABEL_adc1_in11_pb12 DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12
+
+/* Macros for properties that are special in the specification: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_REG_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_REG(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_REG_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_REG_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_REG_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_RANGES_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_RANGE(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_NUM_DMA_RANGES 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_FOREACH_DMA_RANGE(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_IRQ_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_IRQ_LEVEL 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_STATUS_okay 1
+
+/* Pin control (pinctrl-<i>, pinctrl-names) properties: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_PINCTRL_NUM 0
+
+/* Generic property macros: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_pinmux 912
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_pinmux_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate "low-speed"
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_STRING_UNQUOTED low-speed
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_STRING_TOKEN low_speed
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_STRING_UPPER_TOKEN LOW_SPEED
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_IDX_0 "low-speed"
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_IDX_0_ENUM_IDX 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_IDX_0_ENUM_VAL_low_speed_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_ENUM_VAL_low_speed_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12, slew_rate, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12, slew_rate, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12, slew_rate, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12, slew_rate, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_LEN 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_slew_rate_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_bias_disable 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_bias_disable_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_bias_pull_up 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_bias_pull_up_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_bias_pull_down 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_bias_pull_down_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_drive_push_pull 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_drive_push_pull_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_drive_open_drain 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_drive_open_drain_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_output_low 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_output_low_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_output_high 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12_P_output_high_EXISTS 1
+
+/*
+ * Devicetree node: /soc/pin-controller@48000000/adc1_in15_pb0
+ *
+ * Node identifier: DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0
+ *
+ * (Descriptions have moved to the Devicetree Bindings Index
+ * in the documentation.)
+ */
+
+/* Node's full path: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_PATH "/soc/pin-controller@48000000/adc1_in15_pb0"
+
+/* Node's name with unit-address: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FULL_NAME "adc1_in15_pb0"
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FULL_NAME_UNQUOTED adc1_in15_pb0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FULL_NAME_TOKEN adc1_in15_pb0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FULL_NAME_UPPER_TOKEN ADC1_IN15_PB0
+
+/* Node parent (/soc/pin-controller@48000000) identifier: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_PARENT DT_N_S_soc_S_pin_controller_48000000
+
+/* Node's index in its parent's list of children: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_CHILD_IDX 7
+
+/* Helpers for dealing with node labels: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_NODELABEL_NUM 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_NODELABEL(fn) fn(adc1_in15_pb0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_NODELABEL_VARGS(fn, ...) fn(adc1_in15_pb0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc_S_pin_controller_48000000) fn(DT_N_S_soc) fn(DT_N)
+
+/* Helper macros for child nodes of this node. */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_CHILD_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_CHILD_NUM_STATUS_OKAY 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_CHILD(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_CHILD_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_CHILD_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_CHILD_STATUS_OKAY(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+
+/* Node's hash: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_HASH oaLtKXApyQQtPb160DQ6AMak5eMmuKPYvhwuZNXZXHM
+
+/* Node's dependency ordinal: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_ORD 11
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_ORD_STR_SORTABLE 00011
+
+/* Ordinals for what this node depends on directly: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_REQUIRES_ORDS \
+	9, /* /soc/pin-controller@48000000 */
+
+/* Ordinals for what depends directly on this node: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_SUPPORTS_ORDS \
+	14, /* /soc/adc@50000000 */ \
+	15, /* /soc/adc@50000000/adc@50000000 */
+#define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_IDX_0_C_TOKEN adc1_in15_pb0
+
+/* Existence and alternate IDs: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_EXISTS 1
+#define DT_N_NODELABEL_adc1_in15_pb0 DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0
+
+/* Macros for properties that are special in the specification: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_REG_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_REG(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_REG_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_REG_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_REG_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_RANGES_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_RANGE(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_NUM_DMA_RANGES 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_FOREACH_DMA_RANGE(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_IRQ_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_IRQ_LEVEL 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_STATUS_okay 1
+
+/* Pin control (pinctrl-<i>, pinctrl-names) properties: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_PINCTRL_NUM 0
+
+/* Generic property macros: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_pinmux 528
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_pinmux_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate "low-speed"
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_STRING_UNQUOTED low-speed
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_STRING_TOKEN low_speed
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_STRING_UPPER_TOKEN LOW_SPEED
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_IDX_0 "low-speed"
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_IDX_0_ENUM_IDX 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_IDX_0_ENUM_VAL_low_speed_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_ENUM_VAL_low_speed_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0, slew_rate, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0, slew_rate, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0, slew_rate, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0, slew_rate, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_LEN 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_slew_rate_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_bias_disable 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_bias_disable_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_bias_pull_up 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_bias_pull_up_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_bias_pull_down 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_bias_pull_down_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_drive_push_pull 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_drive_push_pull_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_drive_open_drain 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_drive_open_drain_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_output_low 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_output_low_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_output_high 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0_P_output_high_EXISTS 1
+
+/*
+ * Devicetree node: /soc/pin-controller@48000000/adc2_in12_pb2
+ *
+ * Node identifier: DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2
+ *
+ * (Descriptions have moved to the Devicetree Bindings Index
+ * in the documentation.)
+ */
+
+/* Node's full path: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_PATH "/soc/pin-controller@48000000/adc2_in12_pb2"
+
+/* Node's name with unit-address: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FULL_NAME "adc2_in12_pb2"
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FULL_NAME_UNQUOTED adc2_in12_pb2
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FULL_NAME_TOKEN adc2_in12_pb2
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FULL_NAME_UPPER_TOKEN ADC2_IN12_PB2
+
+/* Node parent (/soc/pin-controller@48000000) identifier: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_PARENT DT_N_S_soc_S_pin_controller_48000000
+
+/* Node's index in its parent's list of children: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_CHILD_IDX 10
+
+/* Helpers for dealing with node labels: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_NODELABEL_NUM 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_NODELABEL(fn) fn(adc2_in12_pb2)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_NODELABEL_VARGS(fn, ...) fn(adc2_in12_pb2, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc_S_pin_controller_48000000) fn(DT_N_S_soc) fn(DT_N)
+
+/* Helper macros for child nodes of this node. */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_CHILD_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_CHILD_NUM_STATUS_OKAY 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_CHILD(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_CHILD_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_CHILD_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_CHILD_STATUS_OKAY(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+
+/* Node's hash: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_HASH _AxQxPhYWWmhEFNdYOErsn6hF_5Y01Jjpo4BA1yC4Vk
+
+/* Node's dependency ordinal: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_ORD 12
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_ORD_STR_SORTABLE 00012
+
+/* Ordinals for what this node depends on directly: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_REQUIRES_ORDS \
+	9, /* /soc/pin-controller@48000000 */
+
+/* Ordinals for what depends directly on this node: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_SUPPORTS_ORDS \
+	14, /* /soc/adc@50000000 */ \
+	87, /* /soc/adc@50000000/adc@50000100 */
+#define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_IDX_0_C_TOKEN adc2_in12_pb2
+
+/* Existence and alternate IDs: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_EXISTS 1
+#define DT_N_NODELABEL_adc2_in12_pb2 DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2
+
+/* Macros for properties that are special in the specification: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_REG_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_REG(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_REG_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_REG_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_REG_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_RANGES_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_RANGE(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_NUM_DMA_RANGES 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_FOREACH_DMA_RANGE(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_IRQ_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_IRQ_LEVEL 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_STATUS_okay 1
+
+/* Pin control (pinctrl-<i>, pinctrl-names) properties: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_PINCTRL_NUM 0
+
+/* Generic property macros: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_pinmux 592
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_pinmux_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate "low-speed"
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_STRING_UNQUOTED low-speed
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_STRING_TOKEN low_speed
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_STRING_UPPER_TOKEN LOW_SPEED
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_IDX_0 "low-speed"
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_IDX_0_ENUM_IDX 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_IDX_0_ENUM_VAL_low_speed_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_ENUM_VAL_low_speed_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2, slew_rate, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2, slew_rate, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2, slew_rate, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2, slew_rate, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_LEN 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_slew_rate_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_bias_disable 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_bias_disable_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_bias_pull_up 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_bias_pull_up_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_bias_pull_down 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_bias_pull_down_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_drive_push_pull 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_drive_push_pull_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_drive_open_drain 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_drive_open_drain_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_output_low 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_output_low_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_output_high 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2_P_output_high_EXISTS 1
+
+/*
+ * Devicetree node: /soc/pin-controller@48000000/adc2_in4_pa7
+ *
+ * Node identifier: DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7
+ *
+ * (Descriptions have moved to the Devicetree Bindings Index
+ * in the documentation.)
+ */
+
+/* Node's full path: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_PATH "/soc/pin-controller@48000000/adc2_in4_pa7"
+
+/* Node's name with unit-address: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FULL_NAME "adc2_in4_pa7"
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FULL_NAME_UNQUOTED adc2_in4_pa7
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FULL_NAME_TOKEN adc2_in4_pa7
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FULL_NAME_UPPER_TOKEN ADC2_IN4_PA7
+
+/* Node parent (/soc/pin-controller@48000000) identifier: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_PARENT DT_N_S_soc_S_pin_controller_48000000
+
+/* Node's index in its parent's list of children: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_CHILD_IDX 9
+
+/* Helpers for dealing with node labels: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_NODELABEL_NUM 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_NODELABEL(fn) fn(adc2_in4_pa7)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_NODELABEL_VARGS(fn, ...) fn(adc2_in4_pa7, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc_S_pin_controller_48000000) fn(DT_N_S_soc) fn(DT_N)
+
+/* Helper macros for child nodes of this node. */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_CHILD_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_CHILD_NUM_STATUS_OKAY 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_CHILD(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_CHILD_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_CHILD_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_CHILD_STATUS_OKAY(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+
+/* Node's hash: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_HASH qTRxVp7AMSo5R7YZWGwXLV0EO_UNF0ZtFGRBip3z7Fc
+
+/* Node's dependency ordinal: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_ORD 13
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_ORD_STR_SORTABLE 00013
+
+/* Ordinals for what this node depends on directly: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_REQUIRES_ORDS \
+	9, /* /soc/pin-controller@48000000 */
+
+/* Ordinals for what depends directly on this node: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_SUPPORTS_ORDS \
+	14, /* /soc/adc@50000000 */ \
+	87, /* /soc/adc@50000000/adc@50000100 */
+#define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_IDX_0_C_TOKEN adc2_in4_pa7
+
+/* Existence and alternate IDs: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_EXISTS 1
+#define DT_N_NODELABEL_adc2_in4_pa7 DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7
+
+/* Macros for properties that are special in the specification: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_REG_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_REG(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_REG_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_REG_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_REG_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_RANGES_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_RANGE(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_NUM_DMA_RANGES 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_FOREACH_DMA_RANGE(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_IRQ_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_IRQ_LEVEL 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_STATUS_okay 1
+
+/* Pin control (pinctrl-<i>, pinctrl-names) properties: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_PINCTRL_NUM 0
+
+/* Generic property macros: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_pinmux 240
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_pinmux_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate "low-speed"
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_STRING_UNQUOTED low-speed
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_STRING_TOKEN low_speed
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_STRING_UPPER_TOKEN LOW_SPEED
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_IDX_0 "low-speed"
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_IDX_0_ENUM_IDX 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_IDX_0_ENUM_VAL_low_speed_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_ENUM_VAL_low_speed_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7, slew_rate, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7, slew_rate, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7, slew_rate, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7, slew_rate, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_LEN 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_slew_rate_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_bias_disable 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_bias_disable_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_bias_pull_up 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_bias_pull_up_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_bias_pull_down 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_bias_pull_down_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_drive_push_pull 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_drive_push_pull_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_drive_open_drain 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_drive_open_drain_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_output_low 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_output_low_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_output_high 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7_P_output_high_EXISTS 1
+
+/*
  * Devicetree node: /soc/adc@50000000
  *
  * Node identifier: DT_N_S_soc_S_adc_50000000
@@ -1401,19 +2018,23 @@
 #define DT_N_S_soc_S_adc_50000000_HASH sG6HR49ljr8TIUKEqdvb5cF7Fn342vIm_9put_XU4Bw
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_adc_50000000_ORD 9
-#define DT_N_S_soc_S_adc_50000000_ORD_STR_SORTABLE 00009
+#define DT_N_S_soc_S_adc_50000000_ORD 14
+#define DT_N_S_soc_S_adc_50000000_ORD_STR_SORTABLE 00014
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_adc_50000000_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
-	8, /* /soc/rcc@40021000 */
+	8, /* /soc/rcc@40021000 */ \
+	10, /* /soc/pin-controller@48000000/adc1_in11_pb12 */ \
+	11, /* /soc/pin-controller@48000000/adc1_in15_pb0 */ \
+	12, /* /soc/pin-controller@48000000/adc2_in12_pb2 */ \
+	13, /* /soc/pin-controller@48000000/adc2_in4_pa7 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_adc_50000000_SUPPORTS_ORDS \
-	10, /* /soc/adc@50000000/adc@50000000 */ \
-	79, /* /soc/adc@50000000/adc@50000100 */
+	15, /* /soc/adc@50000000/adc@50000000 */ \
+	87, /* /soc/adc@50000000/adc@50000100 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_adc_50000000_IDX_0_C_TOKEN adc12_common
 
 /* Existence and alternate IDs: */
@@ -1501,6 +2122,27 @@
 #define DT_N_S_soc_S_adc_50000000_P_clock_names_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000, clock_names, 0, __VA_ARGS__)
 #define DT_N_S_soc_S_adc_50000000_P_clock_names_LEN 1
 #define DT_N_S_soc_S_adc_50000000_P_clock_names_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source "SYNC"
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_STRING_UNQUOTED SYNC
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_STRING_TOKEN SYNC
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_STRING_UPPER_TOKEN SYNC
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_IDX_0 "SYNC"
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_IDX_0_ENUM_IDX 0
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_IDX_0_ENUM_VAL_sync_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_ENUM_VAL_sync_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_adc_50000000, st_adc_clock_source, 0)
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000, st_adc_clock_source, 0)
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000, st_adc_clock_source, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000, st_adc_clock_source, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_LEN 1
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_clock_source_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_prescaler 4
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_prescaler_IDX_0_ENUM_IDX 2
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_prescaler_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_prescaler_IDX_0_ENUM_VAL_4_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_prescaler_ENUM_VAL_4_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_P_st_adc_prescaler_EXISTS 1
 #define DT_N_S_soc_S_adc_50000000_P_vref_mv 3300
 #define DT_N_S_soc_S_adc_50000000_P_vref_mv_EXISTS 1
 #define DT_N_S_soc_S_adc_50000000_P_st_adc_resolutions {12 /* 0xc */, 10 /* 0xa */, 8 /* 0x8 */, 6 /* 0x6 */}
@@ -1701,34 +2343,40 @@
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc_S_adc_50000000) fn(DT_N_S_soc) fn(DT_N)
 
 /* Helper macros for child nodes of this node. */
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_CHILD_NUM 0
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_CHILD_NUM_STATUS_OKAY 0
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD(fn) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_SEP(fn, sep) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_VARGS(fn, ...) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_STATUS_OKAY(fn) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_CHILD_NUM 2
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_CHILD_NUM_STATUS_OKAY 2
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_CHILD_UNIT_ADDR_INT_11 DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_CHILD_UNIT_ADDR_INT_15 DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_STATUS_OKAY(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, __VA_ARGS__)
 
 /* Node's hash: */
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000000_HASH qu0IrVySPOois5HZ7hTv9FIQP5Ye7VMeY7AeuirocoI
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_ORD 10
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_ORD_STR_SORTABLE 00010
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_ORD 15
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_ORD_STR_SORTABLE 00015
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000000_REQUIRES_ORDS \
 	4, /* /soc/interrupt-controller@e000e100 */ \
-	9, /* /soc/adc@50000000 */
+	10, /* /soc/pin-controller@48000000/adc1_in11_pb12 */ \
+	11, /* /soc/pin-controller@48000000/adc1_in15_pb0 */ \
+	14, /* /soc/adc@50000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000000_SUPPORTS_ORDS \
-	16, /* /dietemp */ \
-	27, /* /vbat */ \
-	29, /* /vref */
+	21, /* /dietemp */ \
+	31, /* /vbat */ \
+	33, /* /vref */ \
+	85, /* /soc/adc@50000000/adc@50000000/channel@b */ \
+	86, /* /soc/adc@50000000/adc@50000000/channel@f */
 #define DT_N_NODELABEL_DT_N_S_soc_S_adc_50000000_S_adc_50000000_IDX_0_C_TOKEN adc1
 
 /* Existence and alternate IDs: */
@@ -1763,7 +2411,14 @@
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000000_STATUS_disabled 1
 
 /* Pin control (pinctrl-<i>, pinctrl-names) properties: */
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_PINCTRL_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_PINCTRL_NUM 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_PINCTRL_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_PINCTRL_IDX_0_TOKEN default
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_PINCTRL_IDX_0_UPPER_TOKEN DEFAULT
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_PINCTRL_NAME_default_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_PINCTRL_NAME_default_IDX 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_PINCTRL_NAME_default_IDX_0_PH DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_PINCTRL_NAME_default_IDX_1_PH DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0
 
 /* Generic property macros: */
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_reg {1342177280 /* 0x50000000 */, 256 /* 0x100 */}
@@ -1778,6 +2433,34 @@
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_interrupts_IDX_1_EXISTS 1
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_interrupts_IDX_1 0
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_interrupts_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_0_IDX_0 DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_0_IDX_0_PH DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_0_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_0_IDX_1 DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_0_IDX_1_PH DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_0_IDX_1_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_0_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, pinctrl_0, 0) \
+	fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, pinctrl_0, 1)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_0_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, pinctrl_0, 0) DT_DEBRACKET_INTERNAL sep \
+	fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, pinctrl_0, 1)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_0_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, pinctrl_0, 0, __VA_ARGS__) \
+	fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, pinctrl_0, 1, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_0_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, pinctrl_0, 0, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep \
+	fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, pinctrl_0, 1, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_0_LEN 2
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_names {"default"}
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_names_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_names_IDX_0 "default"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_names_IDX_0_STRING_UNQUOTED default
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_names_IDX_0_STRING_TOKEN default
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_names_IDX_0_STRING_UPPER_TOKEN DEFAULT
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_names_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, pinctrl_names, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_names_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, pinctrl_names, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_names_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, pinctrl_names, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_names_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, pinctrl_names, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_names_LEN 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_pinctrl_names_EXISTS 1
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_status "disabled"
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_status_STRING_UNQUOTED disabled
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000000_P_status_STRING_TOKEN disabled
@@ -1854,8 +2537,8 @@
 #define DT_N_S_soc_S_flash_controller_40022000_HASH zbmvNSGM4VOJM0v0g9IYHqSKWvouTrb8IP0EW85xJrs
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_flash_controller_40022000_ORD 11
-#define DT_N_S_soc_S_flash_controller_40022000_ORD_STR_SORTABLE 00011
+#define DT_N_S_soc_S_flash_controller_40022000_ORD 16
+#define DT_N_S_soc_S_flash_controller_40022000_ORD_STR_SORTABLE 00016
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_flash_controller_40022000_REQUIRES_ORDS \
@@ -1865,9 +2548,9 @@
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_flash_controller_40022000_SUPPORTS_ORDS \
-	12, /* /soc/flash-controller@40022000/flash@1fff7500 */ \
-	80, /* /soc/flash-controller@40022000/flash@8000000 */ \
-	81, /* /soc/flash-controller@40022000/flash@1fff7000 */
+	17, /* /soc/flash-controller@40022000/flash@1fff7500 */ \
+	90, /* /soc/flash-controller@40022000/flash@8000000 */ \
+	91, /* /soc/flash-controller@40022000/flash@1fff7000 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_flash_controller_40022000_IDX_0_C_TOKEN flash
 
 /* Existence and alternate IDs: */
@@ -2027,16 +2710,16 @@
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_HASH yP8msK3Icm6hp_oROIPFyvpacEBcgNz1h7OlgsvRmfA
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_ORD 12
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_ORD_STR_SORTABLE 00012
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_ORD 17
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_ORD_STR_SORTABLE 00017
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_REQUIRES_ORDS \
-	11, /* /soc/flash-controller@40022000 */
+	16, /* /soc/flash-controller@40022000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_SUPPORTS_ORDS \
-	13, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout */
+	18, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout */
 
 /* Existence and alternate IDs: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_EXISTS 1
@@ -2150,18 +2833,18 @@
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_HASH d1P5penkKk2AjpB_MM7SstkYtJQgU_bilAjk8Xpdchs
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_ORD 13
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_ORD_STR_SORTABLE 00013
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_ORD 18
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_ORD_STR_SORTABLE 00018
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_REQUIRES_ORDS \
-	12, /* /soc/flash-controller@40022000/flash@1fff7500 */
+	17, /* /soc/flash-controller@40022000/flash@1fff7500 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_SUPPORTS_ORDS \
-	14, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/ts-cal1@a8 */ \
-	15, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/ts-cal2@ca */ \
-	28, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/vrefint@aa */
+	19, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/ts-cal1@a8 */ \
+	20, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/ts-cal2@ca */ \
+	32, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/vrefint@aa */
 
 /* Existence and alternate IDs: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_EXISTS 1
@@ -2236,16 +2919,16 @@
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8_HASH IKf3UX_kp_ZY4j43xdbgTdgq6ftv7iEZ_U_qkaGAj_c
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8_ORD 14
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8_ORD_STR_SORTABLE 00014
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8_ORD 19
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8_ORD_STR_SORTABLE 00019
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8_REQUIRES_ORDS \
-	13, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout */
+	18, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8_SUPPORTS_ORDS \
-	16, /* /dietemp */
+	21, /* /dietemp */
 #define DT_N_NODELABEL_DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8_IDX_0_C_TOKEN ts_cal1_otp
 
 /* Existence and alternate IDs: */
@@ -2328,16 +3011,16 @@
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca_HASH MfhVDbSyzL_psu19u8q667uA_vvrq_DGXdK_gFm4F4s
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca_ORD 15
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca_ORD_STR_SORTABLE 00015
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca_ORD 20
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca_ORD_STR_SORTABLE 00020
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca_REQUIRES_ORDS \
-	13, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout */
+	18, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca_SUPPORTS_ORDS \
-	16, /* /dietemp */
+	21, /* /dietemp */
 #define DT_N_NODELABEL_DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca_IDX_0_C_TOKEN ts_cal2_otp
 
 /* Existence and alternate IDs: */
@@ -2423,15 +3106,15 @@
 #define DT_N_S_dietemp_HASH 1P3ft3QMjkFq1eBnbB6dz9pZsoSMwhVrPGe82Fpxz6c
 
 /* Node's dependency ordinal: */
-#define DT_N_S_dietemp_ORD 16
-#define DT_N_S_dietemp_ORD_STR_SORTABLE 00016
+#define DT_N_S_dietemp_ORD 21
+#define DT_N_S_dietemp_ORD_STR_SORTABLE 00021
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_dietemp_REQUIRES_ORDS \
 	0, /* / */ \
-	10, /* /soc/adc@50000000/adc@50000000 */ \
-	14, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/ts-cal1@a8 */ \
-	15, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/ts-cal2@ca */
+	15, /* /soc/adc@50000000/adc@50000000 */ \
+	19, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/ts-cal1@a8 */ \
+	20, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/ts-cal2@ca */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_dietemp_SUPPORTS_ORDS /* nothing */
@@ -2642,8 +3325,8 @@
 #define DT_N_S_memory_20000000_HASH Ppv28MrjF0V_ocFctWWy62TJJRdbnlSCTerwKpAvZ6U
 
 /* Node's dependency ordinal: */
-#define DT_N_S_memory_20000000_ORD 17
-#define DT_N_S_memory_20000000_ORD_STR_SORTABLE 00017
+#define DT_N_S_memory_20000000_ORD 22
+#define DT_N_S_memory_20000000_ORD_STR_SORTABLE 00022
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_memory_20000000_REQUIRES_ORDS \
@@ -2738,156 +3421,6 @@
 #define DT_N_S_memory_20000000_P_zephyr_pm_device_runtime_auto_EXISTS 1
 
 /*
- * Devicetree node: /soc/pin-controller@48000000
- *
- * Node identifier: DT_N_S_soc_S_pin_controller_48000000
- *
- * Binding (compatible = st,stm32-pinctrl):
- *   $ZEPHYR_BASE\dts\bindings\pinctrl\st,stm32-pinctrl.yaml
- *
- * (Descriptions have moved to the Devicetree Bindings Index
- * in the documentation.)
- */
-
-/* Node's full path: */
-#define DT_N_S_soc_S_pin_controller_48000000_PATH "/soc/pin-controller@48000000"
-
-/* Node's name with unit-address: */
-#define DT_N_S_soc_S_pin_controller_48000000_FULL_NAME "pin-controller@48000000"
-#define DT_N_S_soc_S_pin_controller_48000000_FULL_NAME_UNQUOTED pin-controller@48000000
-#define DT_N_S_soc_S_pin_controller_48000000_FULL_NAME_TOKEN pin_controller_48000000
-#define DT_N_S_soc_S_pin_controller_48000000_FULL_NAME_UPPER_TOKEN PIN_CONTROLLER_48000000
-
-/* Node parent (/soc) identifier: */
-#define DT_N_S_soc_S_pin_controller_48000000_PARENT DT_N_S_soc
-
-/* Node's index in its parent's list of children: */
-#define DT_N_S_soc_S_pin_controller_48000000_CHILD_IDX 8
-
-/* Helpers for dealing with node labels: */
-#define DT_N_S_soc_S_pin_controller_48000000_NODELABEL_NUM 1
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_NODELABEL(fn) fn(pinctrl)
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_NODELABEL_VARGS(fn, ...) fn(pinctrl, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc) fn(DT_N)
-
-/* Helper macros for child nodes of this node. */
-#define DT_N_S_soc_S_pin_controller_48000000_CHILD_NUM 16
-#define DT_N_S_soc_S_pin_controller_48000000_CHILD_NUM_STATUS_OKAY 16
-#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207959552 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000
-#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207960576 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400
-#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207961600 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800
-#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207962624 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00
-#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207963648 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000
-#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207964672 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400
-#define DT_N_S_soc_S_pin_controller_48000000_CHILD_UNIT_ADDR_INT_1207965696 DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10)
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10)
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_STATUS_OKAY(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10)
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10)
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10, __VA_ARGS__)
-
-/* Node's hash: */
-#define DT_N_S_soc_S_pin_controller_48000000_HASH t9nOZVnIU1TMOZorPnXPYV59gij_PefzrEfm0_7N_5g
-
-/* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_ORD 18
-#define DT_N_S_soc_S_pin_controller_48000000_ORD_STR_SORTABLE 00018
-
-/* Ordinals for what this node depends on directly: */
-#define DT_N_S_soc_S_pin_controller_48000000_REQUIRES_ORDS \
-	3, /* /soc */
-
-/* Ordinals for what depends directly on this node: */
-#define DT_N_S_soc_S_pin_controller_48000000_SUPPORTS_ORDS \
-	19, /* /soc/pin-controller@48000000/i2c1_scl_pa15 */ \
-	20, /* /soc/pin-controller@48000000/i2c1_sda_pb7 */ \
-	39, /* /soc/pin-controller@48000000/gpio@48000400 */ \
-	40, /* /soc/pin-controller@48000000/gpio@48000800 */ \
-	44, /* /soc/pin-controller@48000000/fdcan1_rx_pa11 */ \
-	45, /* /soc/pin-controller@48000000/fdcan1_tx_pa12 */ \
-	64, /* /soc/pin-controller@48000000/usart3_rx_pb11 */ \
-	65, /* /soc/pin-controller@48000000/usart3_tx_pb10 */ \
-	82, /* /soc/pin-controller@48000000/gpio@48000000 */ \
-	83, /* /soc/pin-controller@48000000/gpio@48000c00 */ \
-	84, /* /soc/pin-controller@48000000/gpio@48001000 */ \
-	85, /* /soc/pin-controller@48000000/gpio@48001400 */ \
-	86, /* /soc/pin-controller@48000000/gpio@48001800 */ \
-	91, /* /soc/pin-controller@48000000/spi1_miso_pb4 */ \
-	92, /* /soc/pin-controller@48000000/spi1_mosi_pb5 */ \
-	93, /* /soc/pin-controller@48000000/spi1_sck_pb3 */
-#define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_IDX_0_C_TOKEN pinctrl
-
-/* Existence and alternate IDs: */
-#define DT_N_S_soc_S_pin_controller_48000000_EXISTS 1
-#define DT_N_INST_0_st_stm32_pinctrl DT_N_S_soc_S_pin_controller_48000000
-#define DT_N_NODELABEL_pinctrl       DT_N_S_soc_S_pin_controller_48000000
-
-/* Macros for properties that are special in the specification: */
-#define DT_N_S_soc_S_pin_controller_48000000_REG_NUM 1
-#define DT_N_S_soc_S_pin_controller_48000000_REG_IDX_0_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_REG_IDX_0_VAL_ADDRESS 1207959552 /* 0x48000000 */
-#define DT_N_S_soc_S_pin_controller_48000000_REG_IDX_0_VAL_SIZE 8192 /* 0x2000 */
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_REG(fn) fn(DT_N_S_soc_S_pin_controller_48000000, 0)
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_REG_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000, 0)
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_REG_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000, 0, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_REG_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000, 0, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_RANGES_NUM 0
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_RANGE(fn) 
-#define DT_N_S_soc_S_pin_controller_48000000_NUM_DMA_RANGES 0
-#define DT_N_S_soc_S_pin_controller_48000000_FOREACH_DMA_RANGE(fn) 
-#define DT_N_S_soc_S_pin_controller_48000000_IRQ_NUM 0
-#define DT_N_S_soc_S_pin_controller_48000000_IRQ_LEVEL 0
-#define DT_N_S_soc_S_pin_controller_48000000_BINDING_COMPAT_TOKEN st_stm32_pinctrl
-#define DT_N_S_soc_S_pin_controller_48000000_BINDING_COMPAT_UPPER_TOKEN ST_STM32_PINCTRL
-#define DT_N_S_soc_S_pin_controller_48000000_BINDING_COMPAT_UNQUOTED st,stm32-pinctrl
-#define DT_N_S_soc_S_pin_controller_48000000_COMPAT_MATCHES_st_stm32_pinctrl 1
-#define DT_N_S_soc_S_pin_controller_48000000_COMPAT_VENDOR_IDX_0_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_COMPAT_VENDOR_IDX_0 "STMicroelectronics"
-#define DT_N_S_soc_S_pin_controller_48000000_COMPAT_MODEL_IDX_0_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_COMPAT_MODEL_IDX_0 "stm32-pinctrl"
-#define DT_N_S_soc_S_pin_controller_48000000_STATUS_okay 1
-
-/* Pin control (pinctrl-<i>, pinctrl-names) properties: */
-#define DT_N_S_soc_S_pin_controller_48000000_PINCTRL_NUM 0
-
-/* Generic property macros: */
-#define DT_N_S_soc_S_pin_controller_48000000_P_reg {1207959552 /* 0x48000000 */, 8192 /* 0x2000 */}
-#define DT_N_S_soc_S_pin_controller_48000000_P_reg_IDX_0_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_P_reg_IDX_0 1207959552
-#define DT_N_S_soc_S_pin_controller_48000000_P_reg_IDX_1_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_P_reg_IDX_1 8192
-#define DT_N_S_soc_S_pin_controller_48000000_P_reg_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_P_remap_pa11 0
-#define DT_N_S_soc_S_pin_controller_48000000_P_remap_pa11_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_P_remap_pa12 0
-#define DT_N_S_soc_S_pin_controller_48000000_P_remap_pa12_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_P_remap_pa11_pa12 0
-#define DT_N_S_soc_S_pin_controller_48000000_P_remap_pa11_pa12_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_P_compatible {"st,stm32-pinctrl"}
-#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_IDX_0_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_IDX_0 "st,stm32-pinctrl"
-#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_IDX_0_STRING_UNQUOTED st,stm32-pinctrl
-#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_IDX_0_STRING_TOKEN st_stm32_pinctrl
-#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_IDX_0_STRING_UPPER_TOKEN ST_STM32_PINCTRL
-#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_pin_controller_48000000, compatible, 0)
-#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000, compatible, 0)
-#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000, compatible, 0, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000, compatible, 0, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_LEN 1
-#define DT_N_S_soc_S_pin_controller_48000000_P_compatible_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_P_dma_coherent 0
-#define DT_N_S_soc_S_pin_controller_48000000_P_dma_coherent_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_P_zephyr_deferred_init 0
-#define DT_N_S_soc_S_pin_controller_48000000_P_zephyr_deferred_init_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_P_wakeup_source 0
-#define DT_N_S_soc_S_pin_controller_48000000_P_wakeup_source_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_P_zephyr_pm_device_runtime_auto 0
-#define DT_N_S_soc_S_pin_controller_48000000_P_zephyr_pm_device_runtime_auto_EXISTS 1
-
-/*
  * Devicetree node: /soc/pin-controller@48000000/i2c1_scl_pa15
  *
  * Node identifier: DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15
@@ -2909,7 +3442,7 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15_PARENT DT_N_S_soc_S_pin_controller_48000000
 
 /* Node's index in its parent's list of children: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15_CHILD_IDX 9
+#define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15_CHILD_IDX 13
 
 /* Helpers for dealing with node labels: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15_NODELABEL_NUM 1
@@ -2933,16 +3466,16 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15_HASH 7_tZlFMWLU0aICJraxQTC1O36H4E7K98Rkilt5YHMio
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15_ORD 19
-#define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15_ORD_STR_SORTABLE 00019
+#define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15_ORD 23
+#define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15_ORD_STR_SORTABLE 00023
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15_REQUIRES_ORDS \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15_SUPPORTS_ORDS \
-	21, /* /soc/i2c@40005400 */
+	25, /* /soc/i2c@40005400 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15_IDX_0_C_TOKEN i2c1_scl_pa15
 
 /* Existence and alternate IDs: */
@@ -3021,7 +3554,7 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7_PARENT DT_N_S_soc_S_pin_controller_48000000
 
 /* Node's index in its parent's list of children: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7_CHILD_IDX 10
+#define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7_CHILD_IDX 14
 
 /* Helpers for dealing with node labels: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7_NODELABEL_NUM 1
@@ -3045,16 +3578,16 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7_HASH ndpTPyWq_K7Q8siTWEEWxzPe7_5OqoI46FU7iIhA27Y
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7_ORD 20
-#define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7_ORD_STR_SORTABLE 00020
+#define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7_ORD 24
+#define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7_ORD_STR_SORTABLE 00024
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7_REQUIRES_ORDS \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7_SUPPORTS_ORDS \
-	21, /* /soc/i2c@40005400 */
+	25, /* /soc/i2c@40005400 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7_IDX_0_C_TOKEN i2c1_sda_pb7
 
 /* Existence and alternate IDs: */
@@ -3145,35 +3678,37 @@
 #define DT_N_S_soc_S_i2c_40005400_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc) fn(DT_N)
 
 /* Helper macros for child nodes of this node. */
-#define DT_N_S_soc_S_i2c_40005400_CHILD_NUM 0
-#define DT_N_S_soc_S_i2c_40005400_CHILD_NUM_STATUS_OKAY 0
-#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD(fn) 
-#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_SEP(fn, sep) 
-#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_VARGS(fn, ...) 
-#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
-#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_STATUS_OKAY(fn) 
-#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
-#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
-#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_i2c_40005400_CHILD_NUM 1
+#define DT_N_S_soc_S_i2c_40005400_CHILD_NUM_STATUS_OKAY 1
+#define DT_N_S_soc_S_i2c_40005400_CHILD_UNIT_ADDR_INT_80 DT_N_S_soc_S_i2c_40005400_S_eeprom_50
+#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD(fn) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50)
+#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_SEP(fn, sep) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50)
+#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_VARGS(fn, ...) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, __VA_ARGS__)
+#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, __VA_ARGS__)
+#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_STATUS_OKAY(fn) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50)
+#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50)
+#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, __VA_ARGS__)
+#define DT_N_S_soc_S_i2c_40005400_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, __VA_ARGS__)
 
 /* Node's hash: */
 #define DT_N_S_soc_S_i2c_40005400_HASH qdcoGqslkp_qGZ59SAaN4H47YRea2PU_8MI_v34YdEo
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_i2c_40005400_ORD 21
-#define DT_N_S_soc_S_i2c_40005400_ORD_STR_SORTABLE 00021
+#define DT_N_S_soc_S_i2c_40005400_ORD 25
+#define DT_N_S_soc_S_i2c_40005400_ORD_STR_SORTABLE 00025
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_i2c_40005400_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	19, /* /soc/pin-controller@48000000/i2c1_scl_pa15 */ \
-	20, /* /soc/pin-controller@48000000/i2c1_sda_pb7 */
+	23, /* /soc/pin-controller@48000000/i2c1_scl_pa15 */ \
+	24, /* /soc/pin-controller@48000000/i2c1_sda_pb7 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_i2c_40005400_SUPPORTS_ORDS \
-	22, /* /smbus1 */
+	26, /* /smbus1 */ \
+	92, /* /soc/i2c@40005400/eeprom@50 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_i2c_40005400_IDX_0_C_TOKEN i2c1
 
 /* Existence and alternate IDs: */
@@ -3231,7 +3766,7 @@
 #define DT_N_S_soc_S_i2c_40005400_COMPAT_VENDOR_IDX_0 "STMicroelectronics"
 #define DT_N_S_soc_S_i2c_40005400_COMPAT_MODEL_IDX_0_EXISTS 1
 #define DT_N_S_soc_S_i2c_40005400_COMPAT_MODEL_IDX_0 "stm32-i2c-v2"
-#define DT_N_S_soc_S_i2c_40005400_STATUS_disabled 1
+#define DT_N_S_soc_S_i2c_40005400_STATUS_okay 1
 
 /* Pin control (pinctrl-<i>, pinctrl-names) properties: */
 #define DT_N_S_soc_S_i2c_40005400_PINCTRL_NUM 1
@@ -3294,15 +3829,15 @@
 #define DT_N_S_soc_S_i2c_40005400_P_sq_size_EXISTS 1
 #define DT_N_S_soc_S_i2c_40005400_P_cq_size 4
 #define DT_N_S_soc_S_i2c_40005400_P_cq_size_EXISTS 1
-#define DT_N_S_soc_S_i2c_40005400_P_status "disabled"
-#define DT_N_S_soc_S_i2c_40005400_P_status_STRING_UNQUOTED disabled
-#define DT_N_S_soc_S_i2c_40005400_P_status_STRING_TOKEN disabled
-#define DT_N_S_soc_S_i2c_40005400_P_status_STRING_UPPER_TOKEN DISABLED
-#define DT_N_S_soc_S_i2c_40005400_P_status_IDX_0 "disabled"
+#define DT_N_S_soc_S_i2c_40005400_P_status "okay"
+#define DT_N_S_soc_S_i2c_40005400_P_status_STRING_UNQUOTED okay
+#define DT_N_S_soc_S_i2c_40005400_P_status_STRING_TOKEN okay
+#define DT_N_S_soc_S_i2c_40005400_P_status_STRING_UPPER_TOKEN OKAY
+#define DT_N_S_soc_S_i2c_40005400_P_status_IDX_0 "okay"
 #define DT_N_S_soc_S_i2c_40005400_P_status_IDX_0_EXISTS 1
-#define DT_N_S_soc_S_i2c_40005400_P_status_IDX_0_ENUM_IDX 1
-#define DT_N_S_soc_S_i2c_40005400_P_status_IDX_0_ENUM_VAL_disabled_EXISTS 1
-#define DT_N_S_soc_S_i2c_40005400_P_status_ENUM_VAL_disabled_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_P_status_IDX_0_ENUM_IDX 0
+#define DT_N_S_soc_S_i2c_40005400_P_status_IDX_0_ENUM_VAL_okay_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_P_status_ENUM_VAL_okay_EXISTS 1
 #define DT_N_S_soc_S_i2c_40005400_P_status_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_i2c_40005400, status, 0)
 #define DT_N_S_soc_S_i2c_40005400_P_status_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_i2c_40005400, status, 0)
 #define DT_N_S_soc_S_i2c_40005400_P_status_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_i2c_40005400, status, 0, __VA_ARGS__)
@@ -3417,13 +3952,13 @@
 #define DT_N_S_smbus1_HASH RRjxCtQo8vEaNES3pUGCHfX2Mp6H0kS5wnsZuRpKBrY
 
 /* Node's dependency ordinal: */
-#define DT_N_S_smbus1_ORD 22
-#define DT_N_S_smbus1_ORD_STR_SORTABLE 00022
+#define DT_N_S_smbus1_ORD 26
+#define DT_N_S_smbus1_ORD_STR_SORTABLE 00026
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_smbus1_REQUIRES_ORDS \
 	0, /* / */ \
-	21, /* /soc/i2c@40005400 */
+	25, /* /soc/i2c@40005400 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_smbus1_SUPPORTS_ORDS /* nothing */
@@ -3555,8 +4090,8 @@
 #define DT_N_S_soc_S_i2c_40005800_HASH eB73TQqq_PUOgKTcnvcwzuS4tWCFU0fUXyPb0bwWGkQ
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_i2c_40005800_ORD 23
-#define DT_N_S_soc_S_i2c_40005800_ORD_STR_SORTABLE 00023
+#define DT_N_S_soc_S_i2c_40005800_ORD 27
+#define DT_N_S_soc_S_i2c_40005800_ORD_STR_SORTABLE 00027
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_i2c_40005800_REQUIRES_ORDS \
@@ -3566,7 +4101,7 @@
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_i2c_40005800_SUPPORTS_ORDS \
-	24, /* /smbus2 */
+	28, /* /smbus2 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_i2c_40005800_IDX_0_C_TOKEN i2c2
 
 /* Existence and alternate IDs: */
@@ -3775,13 +4310,13 @@
 #define DT_N_S_smbus2_HASH CeKsUeBLVHACPFrmleKnxYHTPUYQ02SrNC2w1a_Vmm4
 
 /* Node's dependency ordinal: */
-#define DT_N_S_smbus2_ORD 24
-#define DT_N_S_smbus2_ORD_STR_SORTABLE 00024
+#define DT_N_S_smbus2_ORD 28
+#define DT_N_S_smbus2_ORD_STR_SORTABLE 00028
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_smbus2_REQUIRES_ORDS \
 	0, /* / */ \
-	23, /* /soc/i2c@40005800 */
+	27, /* /soc/i2c@40005800 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_smbus2_SUPPORTS_ORDS /* nothing */
@@ -3913,8 +4448,8 @@
 #define DT_N_S_soc_S_i2c_40007800_HASH GbbgBa6P3TV3qThPSZ3To0sobtbjrvg8BOI2phizbh4
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_i2c_40007800_ORD 25
-#define DT_N_S_soc_S_i2c_40007800_ORD_STR_SORTABLE 00025
+#define DT_N_S_soc_S_i2c_40007800_ORD 29
+#define DT_N_S_soc_S_i2c_40007800_ORD_STR_SORTABLE 00029
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_i2c_40007800_REQUIRES_ORDS \
@@ -3924,7 +4459,7 @@
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_i2c_40007800_SUPPORTS_ORDS \
-	26, /* /smbus3 */
+	30, /* /smbus3 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_i2c_40007800_IDX_0_C_TOKEN i2c3
 
 /* Existence and alternate IDs: */
@@ -4133,13 +4668,13 @@
 #define DT_N_S_smbus3_HASH ZeVI1g__orT_bhXDEMbeNx9PIwW74xB8lEqisMROKVc
 
 /* Node's dependency ordinal: */
-#define DT_N_S_smbus3_ORD 26
-#define DT_N_S_smbus3_ORD_STR_SORTABLE 00026
+#define DT_N_S_smbus3_ORD 30
+#define DT_N_S_smbus3_ORD_STR_SORTABLE 00030
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_smbus3_REQUIRES_ORDS \
 	0, /* / */ \
-	25, /* /soc/i2c@40007800 */
+	29, /* /soc/i2c@40007800 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_smbus3_SUPPORTS_ORDS /* nothing */
@@ -4271,13 +4806,13 @@
 #define DT_N_S_vbat_HASH 6jTjjWCiokAcWwHDg9DIiUBaK7_R_tkCJ6unpENFBIY
 
 /* Node's dependency ordinal: */
-#define DT_N_S_vbat_ORD 27
-#define DT_N_S_vbat_ORD_STR_SORTABLE 00027
+#define DT_N_S_vbat_ORD 31
+#define DT_N_S_vbat_ORD_STR_SORTABLE 00031
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_vbat_REQUIRES_ORDS \
 	0, /* / */ \
-	10, /* /soc/adc@50000000/adc@50000000 */
+	15, /* /soc/adc@50000000/adc@50000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_vbat_SUPPORTS_ORDS /* nothing */
@@ -4414,16 +4949,16 @@
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa_HASH 15kzbjjp0xPhu39T9qirILipraivWl7Fqkx42ZFtMwU
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa_ORD 28
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa_ORD_STR_SORTABLE 00028
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa_ORD 32
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa_ORD_STR_SORTABLE 00032
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa_REQUIRES_ORDS \
-	13, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout */
+	18, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa_SUPPORTS_ORDS \
-	29, /* /vref */
+	33, /* /vref */
 #define DT_N_NODELABEL_DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa_IDX_0_C_TOKEN vrefint_otp
 
 /* Existence and alternate IDs: */
@@ -4509,14 +5044,14 @@
 #define DT_N_S_vref_HASH _KQ_hQT8vlL_HGgSo8B0PN_M_dmG5lMZ2C1aGmWYFog
 
 /* Node's dependency ordinal: */
-#define DT_N_S_vref_ORD 29
-#define DT_N_S_vref_ORD_STR_SORTABLE 00029
+#define DT_N_S_vref_ORD 33
+#define DT_N_S_vref_ORD_STR_SORTABLE 00033
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_vref_REQUIRES_ORDS \
 	0, /* / */ \
-	10, /* /soc/adc@50000000/adc@50000000 */ \
-	28, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/vrefint@aa */
+	15, /* /soc/adc@50000000/adc@50000000 */ \
+	32, /* /soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/vrefint@aa */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_vref_SUPPORTS_ORDS /* nothing */
@@ -4627,6 +5162,246 @@
 #define DT_N_S_vref_P_zephyr_pm_device_runtime_auto_EXISTS 1
 
 /*
+ * Devicetree node: /soc/pin-controller@48000000/gpio@48000000
+ *
+ * Node identifier: DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000
+ *
+ * Binding (compatible = st,stm32-gpio):
+ *   $ZEPHYR_BASE\dts\bindings\gpio\st,stm32-gpio.yaml
+ *
+ * (Descriptions have moved to the Devicetree Bindings Index
+ * in the documentation.)
+ */
+
+/* Node's full path: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_PATH "/soc/pin-controller@48000000/gpio@48000000"
+
+/* Node's name with unit-address: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FULL_NAME "gpio@48000000"
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FULL_NAME_UNQUOTED gpio@48000000
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FULL_NAME_TOKEN gpio_48000000
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FULL_NAME_UPPER_TOKEN GPIO_48000000
+
+/* Node parent (/soc/pin-controller@48000000) identifier: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_PARENT DT_N_S_soc_S_pin_controller_48000000
+
+/* Node's index in its parent's list of children: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_CHILD_IDX 0
+
+/* Helpers for dealing with node labels: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_NODELABEL_NUM 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_NODELABEL(fn) fn(gpioa)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_NODELABEL_VARGS(fn, ...) fn(gpioa, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc_S_pin_controller_48000000) fn(DT_N_S_soc) fn(DT_N)
+
+/* Helper macros for child nodes of this node. */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_CHILD_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_CHILD_NUM_STATUS_OKAY 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_STATUS_OKAY(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+
+/* Node's hash: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_HASH ktVyE2z0pcWLY1c5JP3x222NkMrJWrY5pPGg8ffd9nE
+
+/* Node's dependency ordinal: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_ORD 34
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_ORD_STR_SORTABLE 00034
+
+/* Ordinals for what this node depends on directly: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_REQUIRES_ORDS \
+	8, /* /soc/rcc@40021000 */ \
+	9, /* /soc/pin-controller@48000000 */
+
+/* Ordinals for what depends directly on this node: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_SUPPORTS_ORDS \
+	35, /* /zephyr,user */
+#define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_IDX_0_C_TOKEN gpioa
+
+/* Existence and alternate IDs: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_EXISTS 1
+#define DT_N_INST_0_st_stm32_gpio DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000
+#define DT_N_NODELABEL_gpioa      DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000
+
+/* Macros for properties that are special in the specification: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_REG_NUM 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_REG_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_REG_IDX_0_VAL_ADDRESS 1207959552 /* 0x48000000 */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_REG_IDX_0_VAL_SIZE 1024 /* 0x400 */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_REG(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_REG_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_REG_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_REG_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_RANGES_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_RANGE(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_NUM_DMA_RANGES 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_DMA_RANGE(fn) 
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_IRQ_NUM 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_IRQ_LEVEL 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_BINDING_COMPAT_TOKEN st_stm32_gpio
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_BINDING_COMPAT_UPPER_TOKEN ST_STM32_GPIO
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_BINDING_COMPAT_UNQUOTED st,stm32-gpio
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_COMPAT_MATCHES_st_stm32_gpio 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_COMPAT_VENDOR_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_COMPAT_VENDOR_IDX_0 "STMicroelectronics"
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_COMPAT_MODEL_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_COMPAT_MODEL_IDX_0 "stm32-gpio"
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_STATUS_okay 1
+
+/* Pin control (pinctrl-<i>, pinctrl-names) properties: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_PINCTRL_NUM 0
+
+/* Generic property macros: */
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_reg {1207959552 /* 0x48000000 */, 1024 /* 0x400 */}
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_reg_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_reg_IDX_0 1207959552
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_reg_IDX_1_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_reg_IDX_1 1024
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_reg_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_PH DT_N_S_soc_S_rcc_40021000
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_VAL_bus 76
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_VAL_bus_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_VAL_bits 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_VAL_bits_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_FOREACH_CELL(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0, bus) \
+	fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0, bits)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_FOREACH_CELL_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0, bus) DT_DEBRACKET_INTERNAL sep \
+	fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0, bits)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_NUM_CELLS 2
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_LEN 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_ngpios 16
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_ngpios_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_gpio_controller 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_gpio_controller_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible {"st,stm32-gpio"}
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_IDX_0 "st,stm32-gpio"
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_IDX_0_STRING_UNQUOTED st,stm32-gpio
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_IDX_0_STRING_TOKEN st_stm32_gpio
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_IDX_0_STRING_UPPER_TOKEN ST_STM32_GPIO
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, compatible, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, compatible, 0)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, compatible, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, compatible, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_LEN 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_dma_coherent 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_dma_coherent_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_zephyr_deferred_init 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_zephyr_deferred_init_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_wakeup_source 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_wakeup_source_EXISTS 1
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_zephyr_pm_device_runtime_auto 0
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_zephyr_pm_device_runtime_auto_EXISTS 1
+
+/*
+ * Devicetree node: /zephyr,user
+ *
+ * Node identifier: DT_N_S_zephyr_user
+ *
+ * (Descriptions have moved to the Devicetree Bindings Index
+ * in the documentation.)
+ */
+
+/* Node's full path: */
+#define DT_N_S_zephyr_user_PATH "/zephyr,user"
+
+/* Node's name with unit-address: */
+#define DT_N_S_zephyr_user_FULL_NAME "zephyr,user"
+#define DT_N_S_zephyr_user_FULL_NAME_UNQUOTED zephyr,user
+#define DT_N_S_zephyr_user_FULL_NAME_TOKEN zephyr_user
+#define DT_N_S_zephyr_user_FULL_NAME_UPPER_TOKEN ZEPHYR_USER
+
+/* Node parent (/) identifier: */
+#define DT_N_S_zephyr_user_PARENT DT_N
+
+/* Node's index in its parent's list of children: */
+#define DT_N_S_zephyr_user_CHILD_IDX 14
+
+/* Helpers for dealing with node labels: */
+#define DT_N_S_zephyr_user_NODELABEL_NUM 0
+#define DT_N_S_zephyr_user_FOREACH_NODELABEL(fn) 
+#define DT_N_S_zephyr_user_FOREACH_NODELABEL_VARGS(fn, ...) 
+#define DT_N_S_zephyr_user_FOREACH_ANCESTOR(fn) fn(DT_N)
+
+/* Helper macros for child nodes of this node. */
+#define DT_N_S_zephyr_user_CHILD_NUM 0
+#define DT_N_S_zephyr_user_CHILD_NUM_STATUS_OKAY 0
+#define DT_N_S_zephyr_user_FOREACH_CHILD(fn) 
+#define DT_N_S_zephyr_user_FOREACH_CHILD_SEP(fn, sep) 
+#define DT_N_S_zephyr_user_FOREACH_CHILD_VARGS(fn, ...) 
+#define DT_N_S_zephyr_user_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_zephyr_user_FOREACH_CHILD_STATUS_OKAY(fn) 
+#define DT_N_S_zephyr_user_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
+#define DT_N_S_zephyr_user_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
+#define DT_N_S_zephyr_user_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+
+/* Node's hash: */
+#define DT_N_S_zephyr_user_HASH yvQw9UuQMLRblNbUC3yeUHnjbtsQjI3bWwAx_c_vELI
+
+/* Node's dependency ordinal: */
+#define DT_N_S_zephyr_user_ORD 35
+#define DT_N_S_zephyr_user_ORD_STR_SORTABLE 00035
+
+/* Ordinals for what this node depends on directly: */
+#define DT_N_S_zephyr_user_REQUIRES_ORDS \
+	0, /* / */ \
+	34, /* /soc/pin-controller@48000000/gpio@48000000 */
+
+/* Ordinals for what depends directly on this node: */
+#define DT_N_S_zephyr_user_SUPPORTS_ORDS /* nothing */
+
+/* Existence and alternate IDs: */
+#define DT_N_S_zephyr_user_EXISTS 1
+
+/* Macros for properties that are special in the specification: */
+#define DT_N_S_zephyr_user_REG_NUM 0
+#define DT_N_S_zephyr_user_FOREACH_REG(fn) 
+#define DT_N_S_zephyr_user_FOREACH_REG_SEP(fn, sep) 
+#define DT_N_S_zephyr_user_FOREACH_REG_VARGS(fn, ...) 
+#define DT_N_S_zephyr_user_FOREACH_REG_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_zephyr_user_RANGES_NUM 0
+#define DT_N_S_zephyr_user_FOREACH_RANGE(fn) 
+#define DT_N_S_zephyr_user_NUM_DMA_RANGES 0
+#define DT_N_S_zephyr_user_FOREACH_DMA_RANGE(fn) 
+#define DT_N_S_zephyr_user_IRQ_NUM 0
+#define DT_N_S_zephyr_user_IRQ_LEVEL 0
+#define DT_N_S_zephyr_user_STATUS_okay 1
+
+/* Pin control (pinctrl-<i>, pinctrl-names) properties: */
+#define DT_N_S_zephyr_user_PINCTRL_NUM 0
+
+/* Generic property macros: */
+#define DT_N_S_zephyr_user_P_enc_index_gpios_IDX_0_EXISTS 1
+#define DT_N_S_zephyr_user_P_enc_index_gpios_IDX_0_PH DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000
+#define DT_N_S_zephyr_user_P_enc_index_gpios_IDX_0_VAL_pin 2
+#define DT_N_S_zephyr_user_P_enc_index_gpios_IDX_0_VAL_pin_EXISTS 1
+#define DT_N_S_zephyr_user_P_enc_index_gpios_IDX_0_VAL_flags 0
+#define DT_N_S_zephyr_user_P_enc_index_gpios_IDX_0_VAL_flags_EXISTS 1
+#define DT_N_S_zephyr_user_P_enc_index_gpios_IDX_0_FOREACH_CELL(fn) fn(DT_N_S_zephyr_user, enc_index_gpios, 0, pin) \
+	fn(DT_N_S_zephyr_user, enc_index_gpios, 0, flags)
+#define DT_N_S_zephyr_user_P_enc_index_gpios_IDX_0_FOREACH_CELL_SEP(fn, sep) fn(DT_N_S_zephyr_user, enc_index_gpios, 0, pin) DT_DEBRACKET_INTERNAL sep \
+	fn(DT_N_S_zephyr_user, enc_index_gpios, 0, flags)
+#define DT_N_S_zephyr_user_P_enc_index_gpios_IDX_0_NUM_CELLS 2
+#define DT_N_S_zephyr_user_P_enc_index_gpios_FOREACH_PROP_ELEM(fn) fn(DT_N_S_zephyr_user, enc_index_gpios, 0)
+#define DT_N_S_zephyr_user_P_enc_index_gpios_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_zephyr_user, enc_index_gpios, 0)
+#define DT_N_S_zephyr_user_P_enc_index_gpios_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_zephyr_user, enc_index_gpios, 0, __VA_ARGS__)
+#define DT_N_S_zephyr_user_P_enc_index_gpios_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_zephyr_user, enc_index_gpios, 0, __VA_ARGS__)
+#define DT_N_S_zephyr_user_P_enc_index_gpios_LEN 1
+#define DT_N_S_zephyr_user_P_enc_index_gpios_EXISTS 1
+
+/*
  * Devicetree node: /clocks/clk-hsi
  *
  * Node identifier: DT_N_S_clocks_S_clk_hsi
@@ -4675,8 +5450,8 @@
 #define DT_N_S_clocks_S_clk_hsi_HASH kE6dGnI__HuixEc_o2mPIojHDSoRqqYmExJJycW6WDM
 
 /* Node's dependency ordinal: */
-#define DT_N_S_clocks_S_clk_hsi_ORD 30
-#define DT_N_S_clocks_S_clk_hsi_ORD_STR_SORTABLE 00030
+#define DT_N_S_clocks_S_clk_hsi_ORD 36
+#define DT_N_S_clocks_S_clk_hsi_ORD_STR_SORTABLE 00036
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_clocks_S_clk_hsi_REQUIRES_ORDS \
@@ -4800,8 +5575,8 @@
 #define DT_N_S_clocks_S_clk_hsi48_HASH m4q2NUiXYm_f1RVl9VGtz8iGJxJSrtVw_lCXFQUVjsw
 
 /* Node's dependency ordinal: */
-#define DT_N_S_clocks_S_clk_hsi48_ORD 31
-#define DT_N_S_clocks_S_clk_hsi48_ORD_STR_SORTABLE 00031
+#define DT_N_S_clocks_S_clk_hsi48_ORD 37
+#define DT_N_S_clocks_S_clk_hsi48_ORD_STR_SORTABLE 00037
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_clocks_S_clk_hsi48_REQUIRES_ORDS \
@@ -4925,8 +5700,8 @@
 #define DT_N_S_clocks_S_clk_lse_HASH RRqOX2XdydrKvwOwHO0Kh3mPfPtUsDJrDySCwF316Ek
 
 /* Node's dependency ordinal: */
-#define DT_N_S_clocks_S_clk_lse_ORD 32
-#define DT_N_S_clocks_S_clk_lse_ORD_STR_SORTABLE 00032
+#define DT_N_S_clocks_S_clk_lse_ORD 38
+#define DT_N_S_clocks_S_clk_lse_ORD_STR_SORTABLE 00038
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_clocks_S_clk_lse_REQUIRES_ORDS \
@@ -5058,8 +5833,8 @@
 #define DT_N_S_clocks_S_clk_lsi_HASH y39tlAqwOoFHfznEDn2ZnvWSfYGNtJJvOJBnTUmFguY
 
 /* Node's dependency ordinal: */
-#define DT_N_S_clocks_S_clk_lsi_ORD 33
-#define DT_N_S_clocks_S_clk_lsi_ORD_STR_SORTABLE 00033
+#define DT_N_S_clocks_S_clk_lsi_ORD 39
+#define DT_N_S_clocks_S_clk_lsi_ORD_STR_SORTABLE 00039
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_clocks_S_clk_lsi_REQUIRES_ORDS \
@@ -5181,8 +5956,8 @@
 #define DT_N_S_cpus_HASH iL3XRGZVvvtpNJqKV0_jvtuXF7m6kgky4nI2ifizwdg
 
 /* Node's dependency ordinal: */
-#define DT_N_S_cpus_ORD 34
-#define DT_N_S_cpus_ORD_STR_SORTABLE 00034
+#define DT_N_S_cpus_ORD 40
+#define DT_N_S_cpus_ORD_STR_SORTABLE 00040
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_cpus_REQUIRES_ORDS \
@@ -5190,8 +5965,8 @@
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_cpus_SUPPORTS_ORDS \
-	35, /* /cpus/power-states */ \
-	38, /* /cpus/cpu@0 */
+	41, /* /cpus/power-states */ \
+	44, /* /cpus/cpu@0 */
 
 /* Existence and alternate IDs: */
 #define DT_N_S_cpus_EXISTS 1
@@ -5258,17 +6033,17 @@
 #define DT_N_S_cpus_S_power_states_HASH qMexuiO6C_SHOSQQCC_3by3odasm1z5VRx723zYLVgY
 
 /* Node's dependency ordinal: */
-#define DT_N_S_cpus_S_power_states_ORD 35
-#define DT_N_S_cpus_S_power_states_ORD_STR_SORTABLE 00035
+#define DT_N_S_cpus_S_power_states_ORD 41
+#define DT_N_S_cpus_S_power_states_ORD_STR_SORTABLE 00041
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_cpus_S_power_states_REQUIRES_ORDS \
-	34, /* /cpus */
+	40, /* /cpus */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_cpus_S_power_states_SUPPORTS_ORDS \
-	36, /* /cpus/power-states/state0 */ \
-	37, /* /cpus/power-states/state1 */
+	42, /* /cpus/power-states/state0 */ \
+	43, /* /cpus/power-states/state1 */
 
 /* Existence and alternate IDs: */
 #define DT_N_S_cpus_S_power_states_EXISTS 1
@@ -5341,16 +6116,16 @@
 #define DT_N_S_cpus_S_power_states_S_state0_HASH 7gm1YoDC64qAH_XbCVglhJihgirY8BmBcJS3HmCqr7E
 
 /* Node's dependency ordinal: */
-#define DT_N_S_cpus_S_power_states_S_state0_ORD 36
-#define DT_N_S_cpus_S_power_states_S_state0_ORD_STR_SORTABLE 00036
+#define DT_N_S_cpus_S_power_states_S_state0_ORD 42
+#define DT_N_S_cpus_S_power_states_S_state0_ORD_STR_SORTABLE 00042
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_cpus_S_power_states_S_state0_REQUIRES_ORDS \
-	35, /* /cpus/power-states */
+	41, /* /cpus/power-states */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_cpus_S_power_states_S_state0_SUPPORTS_ORDS \
-	38, /* /cpus/cpu@0 */
+	44, /* /cpus/cpu@0 */
 #define DT_N_NODELABEL_DT_N_S_cpus_S_power_states_S_state0_IDX_0_C_TOKEN stop0
 
 /* Existence and alternate IDs: */
@@ -5455,16 +6230,16 @@
 #define DT_N_S_cpus_S_power_states_S_state1_HASH HNV4Y3tkieq567WGGXTiZXOQ_iS0j5zVpLHTSMEzQPc
 
 /* Node's dependency ordinal: */
-#define DT_N_S_cpus_S_power_states_S_state1_ORD 37
-#define DT_N_S_cpus_S_power_states_S_state1_ORD_STR_SORTABLE 00037
+#define DT_N_S_cpus_S_power_states_S_state1_ORD 43
+#define DT_N_S_cpus_S_power_states_S_state1_ORD_STR_SORTABLE 00043
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_cpus_S_power_states_S_state1_REQUIRES_ORDS \
-	35, /* /cpus/power-states */
+	41, /* /cpus/power-states */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_cpus_S_power_states_S_state1_SUPPORTS_ORDS \
-	38, /* /cpus/cpu@0 */
+	44, /* /cpus/cpu@0 */
 #define DT_N_NODELABEL_DT_N_S_cpus_S_power_states_S_state1_IDX_0_C_TOKEN stop1
 
 /* Existence and alternate IDs: */
@@ -5569,14 +6344,14 @@
 #define DT_N_S_cpus_S_cpu_0_HASH Su0JBbOtM0QIxe_1ka2Xvgw4rk1QaIlMIj8Rp_v4yVQ
 
 /* Node's dependency ordinal: */
-#define DT_N_S_cpus_S_cpu_0_ORD 38
-#define DT_N_S_cpus_S_cpu_0_ORD_STR_SORTABLE 00038
+#define DT_N_S_cpus_S_cpu_0_ORD 44
+#define DT_N_S_cpus_S_cpu_0_ORD_STR_SORTABLE 00044
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_cpus_S_cpu_0_REQUIRES_ORDS \
-	34, /* /cpus */ \
-	36, /* /cpus/power-states/state0 */ \
-	37, /* /cpus/power-states/state1 */
+	40, /* /cpus */ \
+	42, /* /cpus/power-states/state0 */ \
+	43, /* /cpus/power-states/state1 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_cpus_S_cpu_0_SUPPORTS_ORDS /* nothing */
@@ -5719,19 +6494,19 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400_HASH _ITOixrnsdulY77mYPcfDq4R1DIXVligCgZL7jMBzZg
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400_ORD 39
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400_ORD_STR_SORTABLE 00039
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400_ORD 45
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400_ORD_STR_SORTABLE 00045
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400_REQUIRES_ORDS \
 	8, /* /soc/rcc@40021000 */ \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400_SUPPORTS_ORDS \
-	41, /* /leds */ \
-	42, /* /leds/led_0 */ \
-	94, /* /soc/spi@40013000 */
+	47, /* /leds */ \
+	48, /* /leds/led_0 */ \
+	104, /* /soc/spi@40013000 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400_IDX_0_C_TOKEN gpiob
 
 /* Existence and alternate IDs: */
@@ -5865,18 +6640,18 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800_HASH n93nuZdYqflv0mYVUTrRbgKodqnVfp68rXG3AhQJioc
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800_ORD 40
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800_ORD_STR_SORTABLE 00040
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800_ORD 46
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800_ORD_STR_SORTABLE 00046
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800_REQUIRES_ORDS \
 	8, /* /soc/rcc@40021000 */ \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800_SUPPORTS_ORDS \
-	41, /* /leds */ \
-	43, /* /leds/led_1 */
+	47, /* /leds */ \
+	49, /* /leds/led_1 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800_IDX_0_C_TOKEN gpioc
 
 /* Existence and alternate IDs: */
@@ -6010,19 +6785,19 @@
 #define DT_N_S_leds_HASH bMroFUocDdjE3kJ38dK18mDvlCOPoyya5kIIs76irj8
 
 /* Node's dependency ordinal: */
-#define DT_N_S_leds_ORD 41
-#define DT_N_S_leds_ORD_STR_SORTABLE 00041
+#define DT_N_S_leds_ORD 47
+#define DT_N_S_leds_ORD_STR_SORTABLE 00047
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_leds_REQUIRES_ORDS \
 	0, /* / */ \
-	39, /* /soc/pin-controller@48000000/gpio@48000400 */ \
-	40, /* /soc/pin-controller@48000000/gpio@48000800 */
+	45, /* /soc/pin-controller@48000000/gpio@48000400 */ \
+	46, /* /soc/pin-controller@48000000/gpio@48000800 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_leds_SUPPORTS_ORDS \
-	42, /* /leds/led_0 */ \
-	43, /* /leds/led_1 */
+	48, /* /leds/led_0 */ \
+	49, /* /leds/led_1 */
 #define DT_N_NODELABEL_DT_N_S_leds_IDX_0_C_TOKEN leds
 
 /* Existence and alternate IDs: */
@@ -6111,13 +6886,13 @@
 #define DT_N_S_leds_S_led_0_HASH kqSZv01Dnr_1hPdmxPVlr9u8kLMk_UWHIyVHG3GknSY
 
 /* Node's dependency ordinal: */
-#define DT_N_S_leds_S_led_0_ORD 42
-#define DT_N_S_leds_S_led_0_ORD_STR_SORTABLE 00042
+#define DT_N_S_leds_S_led_0_ORD 48
+#define DT_N_S_leds_S_led_0_ORD_STR_SORTABLE 00048
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_leds_S_led_0_REQUIRES_ORDS \
-	39, /* /soc/pin-controller@48000000/gpio@48000400 */ \
-	41, /* /leds */
+	45, /* /soc/pin-controller@48000000/gpio@48000400 */ \
+	47, /* /leds */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_leds_S_led_0_SUPPORTS_ORDS /* nothing */
@@ -6222,13 +6997,13 @@
 #define DT_N_S_leds_S_led_1_HASH iXGpSU4KdWdLNkNXyuDlz5Q9aavHPvjTPItAJ_Q0T5c
 
 /* Node's dependency ordinal: */
-#define DT_N_S_leds_S_led_1_ORD 43
-#define DT_N_S_leds_S_led_1_ORD_STR_SORTABLE 00043
+#define DT_N_S_leds_S_led_1_ORD 49
+#define DT_N_S_leds_S_led_1_ORD_STR_SORTABLE 00049
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_leds_S_led_1_REQUIRES_ORDS \
-	40, /* /soc/pin-controller@48000000/gpio@48000800 */ \
-	41, /* /leds */
+	46, /* /soc/pin-controller@48000000/gpio@48000800 */ \
+	47, /* /leds */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_leds_S_led_1_SUPPORTS_ORDS /* nothing */
@@ -6309,7 +7084,7 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11_PARENT DT_N_S_soc_S_pin_controller_48000000
 
 /* Node's index in its parent's list of children: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11_CHILD_IDX 7
+#define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11_CHILD_IDX 11
 
 /* Helpers for dealing with node labels: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11_NODELABEL_NUM 1
@@ -6333,16 +7108,16 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11_HASH 6ojKUQmTTcswjlgak7cXpEa7CUc_ss7hEW_Vlo9vWd8
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11_ORD 44
-#define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11_ORD_STR_SORTABLE 00044
+#define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11_ORD 50
+#define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11_ORD_STR_SORTABLE 00050
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11_REQUIRES_ORDS \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11_SUPPORTS_ORDS \
-	46, /* /soc/can@40006400 */
+	52, /* /soc/can@40006400 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11_IDX_0_C_TOKEN fdcan1_rx_pa11
 
 /* Existence and alternate IDs: */
@@ -6421,7 +7196,7 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12_PARENT DT_N_S_soc_S_pin_controller_48000000
 
 /* Node's index in its parent's list of children: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12_CHILD_IDX 8
+#define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12_CHILD_IDX 12
 
 /* Helpers for dealing with node labels: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12_NODELABEL_NUM 1
@@ -6445,16 +7220,16 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12_HASH oea2oYLpjzsUNS56LQ3_K1Cv0e_QPhlUF16BzAQO9Hk
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12_ORD 45
-#define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12_ORD_STR_SORTABLE 00045
+#define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12_ORD 51
+#define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12_ORD_STR_SORTABLE 00051
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12_REQUIRES_ORDS \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12_SUPPORTS_ORDS \
-	46, /* /soc/can@40006400 */
+	52, /* /soc/can@40006400 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12_IDX_0_C_TOKEN fdcan1_tx_pa12
 
 /* Existence and alternate IDs: */
@@ -6560,16 +7335,16 @@
 #define DT_N_S_soc_S_can_40006400_HASH val_iOcNyNmh6jx1XoeAlpOC9DwQRToiiXS2PS43mJQ
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_can_40006400_ORD 46
-#define DT_N_S_soc_S_can_40006400_ORD_STR_SORTABLE 00046
+#define DT_N_S_soc_S_can_40006400_ORD 52
+#define DT_N_S_soc_S_can_40006400_ORD_STR_SORTABLE 00052
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_can_40006400_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	44, /* /soc/pin-controller@48000000/fdcan1_rx_pa11 */ \
-	45, /* /soc/pin-controller@48000000/fdcan1_tx_pa12 */
+	50, /* /soc/pin-controller@48000000/fdcan1_rx_pa11 */ \
+	51, /* /soc/pin-controller@48000000/fdcan1_tx_pa12 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_can_40006400_SUPPORTS_ORDS /* nothing */
@@ -6639,7 +7414,7 @@
 #define DT_N_S_soc_S_can_40006400_COMPAT_VENDOR_IDX_0 "STMicroelectronics"
 #define DT_N_S_soc_S_can_40006400_COMPAT_MODEL_IDX_0_EXISTS 1
 #define DT_N_S_soc_S_can_40006400_COMPAT_MODEL_IDX_0 "stm32-fdcan"
-#define DT_N_S_soc_S_can_40006400_STATUS_disabled 1
+#define DT_N_S_soc_S_can_40006400_STATUS_okay 1
 
 /* Pin control (pinctrl-<i>, pinctrl-names) properties: */
 #define DT_N_S_soc_S_can_40006400_PINCTRL_NUM 1
@@ -6663,11 +7438,26 @@
 #define DT_N_S_soc_S_can_40006400_P_clocks_IDX_0_FOREACH_CELL_SEP(fn, sep) fn(DT_N_S_soc_S_can_40006400, clocks, 0, bus) DT_DEBRACKET_INTERNAL sep \
 	fn(DT_N_S_soc_S_can_40006400, clocks, 0, bits)
 #define DT_N_S_soc_S_can_40006400_P_clocks_IDX_0_NUM_CELLS 2
-#define DT_N_S_soc_S_can_40006400_P_clocks_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_can_40006400, clocks, 0)
-#define DT_N_S_soc_S_can_40006400_P_clocks_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_can_40006400, clocks, 0)
-#define DT_N_S_soc_S_can_40006400_P_clocks_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_can_40006400, clocks, 0, __VA_ARGS__)
-#define DT_N_S_soc_S_can_40006400_P_clocks_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_can_40006400, clocks, 0, __VA_ARGS__)
-#define DT_N_S_soc_S_can_40006400_P_clocks_LEN 1
+#define DT_N_S_soc_S_can_40006400_P_clocks_IDX_1_EXISTS 1
+#define DT_N_S_soc_S_can_40006400_P_clocks_IDX_1_PH DT_N_S_soc_S_rcc_40021000
+#define DT_N_S_soc_S_can_40006400_P_clocks_IDX_1_VAL_bus 8
+#define DT_N_S_soc_S_can_40006400_P_clocks_IDX_1_VAL_bus_EXISTS 1
+#define DT_N_S_soc_S_can_40006400_P_clocks_IDX_1_VAL_bits 37224584
+#define DT_N_S_soc_S_can_40006400_P_clocks_IDX_1_VAL_bits_EXISTS 1
+#define DT_N_S_soc_S_can_40006400_P_clocks_IDX_1_FOREACH_CELL(fn) fn(DT_N_S_soc_S_can_40006400, clocks, 1, bus) \
+	fn(DT_N_S_soc_S_can_40006400, clocks, 1, bits)
+#define DT_N_S_soc_S_can_40006400_P_clocks_IDX_1_FOREACH_CELL_SEP(fn, sep) fn(DT_N_S_soc_S_can_40006400, clocks, 1, bus) DT_DEBRACKET_INTERNAL sep \
+	fn(DT_N_S_soc_S_can_40006400, clocks, 1, bits)
+#define DT_N_S_soc_S_can_40006400_P_clocks_IDX_1_NUM_CELLS 2
+#define DT_N_S_soc_S_can_40006400_P_clocks_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_can_40006400, clocks, 0) \
+	fn(DT_N_S_soc_S_can_40006400, clocks, 1)
+#define DT_N_S_soc_S_can_40006400_P_clocks_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_can_40006400, clocks, 0) DT_DEBRACKET_INTERNAL sep \
+	fn(DT_N_S_soc_S_can_40006400, clocks, 1)
+#define DT_N_S_soc_S_can_40006400_P_clocks_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_can_40006400, clocks, 0, __VA_ARGS__) \
+	fn(DT_N_S_soc_S_can_40006400, clocks, 1, __VA_ARGS__)
+#define DT_N_S_soc_S_can_40006400_P_clocks_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_can_40006400, clocks, 0, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep \
+	fn(DT_N_S_soc_S_can_40006400, clocks, 1, __VA_ARGS__)
+#define DT_N_S_soc_S_can_40006400_P_clocks_LEN 2
 #define DT_N_S_soc_S_can_40006400_P_clocks_EXISTS 1
 #define DT_N_S_soc_S_can_40006400_P_reg {1073767424 /* 0x40006400 */, 1024 /* 0x400 */, 1073783808 /* 0x4000a400 */, 848 /* 0x350 */}
 #define DT_N_S_soc_S_can_40006400_P_reg_IDX_0_EXISTS 1
@@ -6710,6 +7500,12 @@
 	fn(DT_N_S_soc_S_can_40006400, interrupt_names, 1, __VA_ARGS__)
 #define DT_N_S_soc_S_can_40006400_P_interrupt_names_LEN 2
 #define DT_N_S_soc_S_can_40006400_P_interrupt_names_EXISTS 1
+#define DT_N_S_soc_S_can_40006400_P_clk_divider 10
+#define DT_N_S_soc_S_can_40006400_P_clk_divider_IDX_0_ENUM_IDX 5
+#define DT_N_S_soc_S_can_40006400_P_clk_divider_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_can_40006400_P_clk_divider_IDX_0_ENUM_VAL_10_EXISTS 1
+#define DT_N_S_soc_S_can_40006400_P_clk_divider_ENUM_VAL_10_EXISTS 1
+#define DT_N_S_soc_S_can_40006400_P_clk_divider_EXISTS 1
 #define DT_N_S_soc_S_can_40006400_P_bosch_mram_cfg {0 /* 0x0 */, 28 /* 0x1c */, 8 /* 0x8 */, 3 /* 0x3 */, 3 /* 0x3 */, 0 /* 0x0 */, 3 /* 0x3 */, 3 /* 0x3 */}
 #define DT_N_S_soc_S_can_40006400_P_bosch_mram_cfg_IDX_0_EXISTS 1
 #define DT_N_S_soc_S_can_40006400_P_bosch_mram_cfg_IDX_0 0
@@ -6763,15 +7559,23 @@
 #define DT_N_S_soc_S_can_40006400_P_bosch_mram_cfg_EXISTS 1
 #define DT_N_S_soc_S_can_40006400_P_bosch_timestamp_counter_prescaler 1
 #define DT_N_S_soc_S_can_40006400_P_bosch_timestamp_counter_prescaler_EXISTS 1
-#define DT_N_S_soc_S_can_40006400_P_status "disabled"
-#define DT_N_S_soc_S_can_40006400_P_status_STRING_UNQUOTED disabled
-#define DT_N_S_soc_S_can_40006400_P_status_STRING_TOKEN disabled
-#define DT_N_S_soc_S_can_40006400_P_status_STRING_UPPER_TOKEN DISABLED
-#define DT_N_S_soc_S_can_40006400_P_status_IDX_0 "disabled"
+#define DT_N_S_soc_S_can_40006400_P_bitrate_data 1000000
+#define DT_N_S_soc_S_can_40006400_P_bitrate_data_EXISTS 1
+#define DT_N_S_soc_S_can_40006400_P_sample_point_data 800
+#define DT_N_S_soc_S_can_40006400_P_sample_point_data_EXISTS 1
+#define DT_N_S_soc_S_can_40006400_P_bitrate 500000
+#define DT_N_S_soc_S_can_40006400_P_bitrate_EXISTS 1
+#define DT_N_S_soc_S_can_40006400_P_sample_point 800
+#define DT_N_S_soc_S_can_40006400_P_sample_point_EXISTS 1
+#define DT_N_S_soc_S_can_40006400_P_status "okay"
+#define DT_N_S_soc_S_can_40006400_P_status_STRING_UNQUOTED okay
+#define DT_N_S_soc_S_can_40006400_P_status_STRING_TOKEN okay
+#define DT_N_S_soc_S_can_40006400_P_status_STRING_UPPER_TOKEN OKAY
+#define DT_N_S_soc_S_can_40006400_P_status_IDX_0 "okay"
 #define DT_N_S_soc_S_can_40006400_P_status_IDX_0_EXISTS 1
-#define DT_N_S_soc_S_can_40006400_P_status_IDX_0_ENUM_IDX 1
-#define DT_N_S_soc_S_can_40006400_P_status_IDX_0_ENUM_VAL_disabled_EXISTS 1
-#define DT_N_S_soc_S_can_40006400_P_status_ENUM_VAL_disabled_EXISTS 1
+#define DT_N_S_soc_S_can_40006400_P_status_IDX_0_ENUM_IDX 0
+#define DT_N_S_soc_S_can_40006400_P_status_IDX_0_ENUM_VAL_okay_EXISTS 1
+#define DT_N_S_soc_S_can_40006400_P_status_ENUM_VAL_okay_EXISTS 1
 #define DT_N_S_soc_S_can_40006400_P_status_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_can_40006400, status, 0)
 #define DT_N_S_soc_S_can_40006400_P_status_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_can_40006400, status, 0)
 #define DT_N_S_soc_S_can_40006400_P_status_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_can_40006400, status, 0, __VA_ARGS__)
@@ -6897,8 +7701,8 @@
 #define DT_N_S_soc_S_comparator_40010200_HASH QQlS8U1q4k2cc_mxFE9mS2KdQ3JbSk9gb6s_zOtqCi8
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_comparator_40010200_ORD 47
-#define DT_N_S_soc_S_comparator_40010200_ORD_STR_SORTABLE 00047
+#define DT_N_S_soc_S_comparator_40010200_ORD 53
+#define DT_N_S_soc_S_comparator_40010200_ORD_STR_SORTABLE 00053
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_comparator_40010200_REQUIRES_ORDS \
@@ -7131,8 +7935,8 @@
 #define DT_N_S_soc_S_comparator_40010204_HASH XCEWs4kKtzCfz4hpYp1eSp7j4PMbqXMmBFYzyVJU9ko
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_comparator_40010204_ORD 48
-#define DT_N_S_soc_S_comparator_40010204_ORD_STR_SORTABLE 00048
+#define DT_N_S_soc_S_comparator_40010204_ORD 54
+#define DT_N_S_soc_S_comparator_40010204_ORD_STR_SORTABLE 00054
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_comparator_40010204_REQUIRES_ORDS \
@@ -7365,8 +8169,8 @@
 #define DT_N_S_soc_S_comparator_40010208_HASH 9GtBjjTochSbu1AgPYFa6m_djI0QR_VDXXuKVS_Z_IQ
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_comparator_40010208_ORD 49
-#define DT_N_S_soc_S_comparator_40010208_ORD_STR_SORTABLE 00049
+#define DT_N_S_soc_S_comparator_40010208_ORD 55
+#define DT_N_S_soc_S_comparator_40010208_ORD_STR_SORTABLE 00055
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_comparator_40010208_REQUIRES_ORDS \
@@ -7599,8 +8403,8 @@
 #define DT_N_S_soc_S_comparator_4001020c_HASH 2_e3A2xEAO4C9k9dM11fAPQMejxR7xJQrDC_H6jao8w
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_comparator_4001020c_ORD 50
-#define DT_N_S_soc_S_comparator_4001020c_ORD_STR_SORTABLE 00050
+#define DT_N_S_soc_S_comparator_4001020c_ORD 56
+#define DT_N_S_soc_S_comparator_4001020c_ORD_STR_SORTABLE 00056
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_comparator_4001020c_REQUIRES_ORDS \
@@ -7833,8 +8637,8 @@
 #define DT_N_S_soc_S_rcc_40021000_S_reset_controller_HASH IG1ObzgWVlEiYIYYv8tGMqRz03UFbMoci7_3L65c4dQ
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_rcc_40021000_S_reset_controller_ORD 51
-#define DT_N_S_soc_S_rcc_40021000_S_reset_controller_ORD_STR_SORTABLE 00051
+#define DT_N_S_soc_S_rcc_40021000_S_reset_controller_ORD 57
+#define DT_N_S_soc_S_rcc_40021000_S_reset_controller_ORD_STR_SORTABLE 00057
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_rcc_40021000_S_reset_controller_REQUIRES_ORDS \
@@ -7842,23 +8646,23 @@
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_rcc_40021000_S_reset_controller_SUPPORTS_ORDS \
-	52, /* /soc/crc@40023000 */ \
-	63, /* /soc/serial@40004400 */ \
-	66, /* /soc/serial@40004800 */ \
-	67, /* /soc/serial@40004c00 */ \
-	68, /* /soc/serial@40008000 */ \
-	69, /* /soc/serial@40013800 */ \
-	73, /* /soc/timers@40007c00 */ \
-	96, /* /soc/timers@40000000 */ \
-	100, /* /soc/timers@40000400 */ \
-	104, /* /soc/timers@40000800 */ \
-	108, /* /soc/timers@40001000 */ \
-	110, /* /soc/timers@40001400 */ \
-	112, /* /soc/timers@40012c00 */ \
-	116, /* /soc/timers@40013400 */ \
-	120, /* /soc/timers@40014000 */ \
-	123, /* /soc/timers@40014400 */ \
-	126, /* /soc/timers@40014800 */
+	58, /* /soc/crc@40023000 */ \
+	69, /* /soc/serial@40004400 */ \
+	72, /* /soc/serial@40004800 */ \
+	73, /* /soc/serial@40004c00 */ \
+	74, /* /soc/serial@40008000 */ \
+	75, /* /soc/serial@40013800 */ \
+	79, /* /soc/timers@40007c00 */ \
+	106, /* /soc/timers@40000000 */ \
+	110, /* /soc/timers@40000400 */ \
+	114, /* /soc/timers@40000800 */ \
+	118, /* /soc/timers@40001000 */ \
+	120, /* /soc/timers@40001400 */ \
+	122, /* /soc/timers@40012c00 */ \
+	126, /* /soc/timers@40013400 */ \
+	130, /* /soc/timers@40014000 */ \
+	133, /* /soc/timers@40014400 */ \
+	136, /* /soc/timers@40014800 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_rcc_40021000_S_reset_controller_IDX_0_C_TOKEN rctl
 
 /* Existence and alternate IDs: */
@@ -7964,14 +8768,14 @@
 #define DT_N_S_soc_S_crc_40023000_HASH AHAfoacZs4JRE8pA4wgH8Dgc30qQVb4epHOyLB_o7Aw
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_crc_40023000_ORD 52
-#define DT_N_S_soc_S_crc_40023000_ORD_STR_SORTABLE 00052
+#define DT_N_S_soc_S_crc_40023000_ORD 58
+#define DT_N_S_soc_S_crc_40023000_ORD_STR_SORTABLE 00058
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_crc_40023000_REQUIRES_ORDS \
 	3, /* /soc */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_crc_40023000_SUPPORTS_ORDS /* nothing */
@@ -8132,8 +8936,8 @@
 #define DT_N_S_soc_S_dac_50000800_HASH 9VsAq9JmFP9e7AffHjoM1_sIKPrSz_IklcHnWvAZYrk
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_dac_50000800_ORD 53
-#define DT_N_S_soc_S_dac_50000800_ORD_STR_SORTABLE 00053
+#define DT_N_S_soc_S_dac_50000800_ORD 59
+#define DT_N_S_soc_S_dac_50000800_ORD_STR_SORTABLE 00059
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_dac_50000800_REQUIRES_ORDS \
@@ -8286,8 +9090,8 @@
 #define DT_N_S_soc_S_dac_50001000_HASH txQsX3nA2GYV7oL_iUQuKB4FDJj1OgdbcKTIQR2tHFs
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_dac_50001000_ORD 54
-#define DT_N_S_soc_S_dac_50001000_ORD_STR_SORTABLE 00054
+#define DT_N_S_soc_S_dac_50001000_ORD 60
+#define DT_N_S_soc_S_dac_50001000_ORD_STR_SORTABLE 00060
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_dac_50001000_REQUIRES_ORDS \
@@ -8440,8 +9244,8 @@
 #define DT_N_S_soc_S_dma_40020400_HASH 6M2mn87tCKiqdKtfbifYbjloijPkEmcQ0zczmKi97Y8
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_dma_40020400_ORD 55
-#define DT_N_S_soc_S_dma_40020400_ORD_STR_SORTABLE 00055
+#define DT_N_S_soc_S_dma_40020400_ORD 61
+#define DT_N_S_soc_S_dma_40020400_ORD_STR_SORTABLE 00061
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_dma_40020400_REQUIRES_ORDS \
@@ -8669,8 +9473,8 @@
 #define DT_N_S_soc_S_dmamux_40020800_HASH jGulMrGrDMjffC0jOcX9YAYtoaIaoNYHlAm2EvPJs_w
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_dmamux_40020800_ORD 56
-#define DT_N_S_soc_S_dmamux_40020800_ORD_STR_SORTABLE 00056
+#define DT_N_S_soc_S_dmamux_40020800_ORD 62
+#define DT_N_S_soc_S_dmamux_40020800_ORD_STR_SORTABLE 00062
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_dmamux_40020800_REQUIRES_ORDS \
@@ -8843,8 +9647,8 @@
 #define DT_N_S_soc_S_interrupt_controller_40010400_HASH e_jpSkD_2HRRVwDpnnAQSjqS4ZdVHIcY8woRSWkf10Q
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_interrupt_controller_40010400_ORD 57
-#define DT_N_S_soc_S_interrupt_controller_40010400_ORD_STR_SORTABLE 00057
+#define DT_N_S_soc_S_interrupt_controller_40010400_ORD 63
+#define DT_N_S_soc_S_interrupt_controller_40010400_ORD_STR_SORTABLE 00063
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_interrupt_controller_40010400_REQUIRES_ORDS \
@@ -9256,8 +10060,8 @@
 #define DT_N_S_soc_S_opamp1_40010300_HASH aCXNiTfhFhJfAbkt6Jfx73W2ZbtZ_qCtU9RdWmSBUHU
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_opamp1_40010300_ORD 58
-#define DT_N_S_soc_S_opamp1_40010300_ORD_STR_SORTABLE 00058
+#define DT_N_S_soc_S_opamp1_40010300_ORD 64
+#define DT_N_S_soc_S_opamp1_40010300_ORD_STR_SORTABLE 00064
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_opamp1_40010300_REQUIRES_ORDS \
@@ -9649,8 +10453,8 @@
 #define DT_N_S_soc_S_opamp2_40010304_HASH ckim8RZj5_Q3nSyk6mDYnK5krFNwlh6M5jrnAEWaPiw
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_opamp2_40010304_ORD 59
-#define DT_N_S_soc_S_opamp2_40010304_ORD_STR_SORTABLE 00059
+#define DT_N_S_soc_S_opamp2_40010304_ORD 65
+#define DT_N_S_soc_S_opamp2_40010304_ORD_STR_SORTABLE 00065
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_opamp2_40010304_REQUIRES_ORDS \
@@ -10042,8 +10846,8 @@
 #define DT_N_S_soc_S_opamp3_40010308_HASH ipHNN3tjmXTPhEKG4Q1KM0oSK0qlxT8pZq_uY3Ty_3o
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_opamp3_40010308_ORD 60
-#define DT_N_S_soc_S_opamp3_40010308_ORD_STR_SORTABLE 00060
+#define DT_N_S_soc_S_opamp3_40010308_ORD 66
+#define DT_N_S_soc_S_opamp3_40010308_ORD_STR_SORTABLE 00066
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_opamp3_40010308_REQUIRES_ORDS \
@@ -10435,8 +11239,8 @@
 #define DT_N_S_soc_S_rng_50060800_HASH 8eafQpG6YwQpjan2edsqJHU8l7DaDSiLzDM6EGAP_Uc
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_rng_50060800_ORD 61
-#define DT_N_S_soc_S_rng_50060800_ORD_STR_SORTABLE 00061
+#define DT_N_S_soc_S_rng_50060800_ORD 67
+#define DT_N_S_soc_S_rng_50060800_ORD_STR_SORTABLE 00067
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_rng_50060800_REQUIRES_ORDS \
@@ -10603,8 +11407,8 @@
 #define DT_N_S_soc_S_rtc_40002800_HASH gMDUpS7Ndbl4XKI6XlHTk7n7PIqWK98QhTUf_xffseI
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_rtc_40002800_ORD 62
-#define DT_N_S_soc_S_rtc_40002800_ORD_STR_SORTABLE 00062
+#define DT_N_S_soc_S_rtc_40002800_ORD 68
+#define DT_N_S_soc_S_rtc_40002800_ORD_STR_SORTABLE 00068
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_rtc_40002800_REQUIRES_ORDS \
@@ -10777,15 +11581,15 @@
 #define DT_N_S_soc_S_serial_40004400_HASH w0whRjCvTBPyVty9dxjB3Bsl1nzzH1xRQTJifgUAAKQ
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_serial_40004400_ORD 63
-#define DT_N_S_soc_S_serial_40004400_ORD_STR_SORTABLE 00063
+#define DT_N_S_soc_S_serial_40004400_ORD 69
+#define DT_N_S_soc_S_serial_40004400_ORD_STR_SORTABLE 00069
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_serial_40004400_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_serial_40004400_SUPPORTS_ORDS /* nothing */
@@ -11005,7 +11809,7 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11_PARENT DT_N_S_soc_S_pin_controller_48000000
 
 /* Node's index in its parent's list of children: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11_CHILD_IDX 14
+#define DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11_CHILD_IDX 18
 
 /* Helpers for dealing with node labels: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11_NODELABEL_NUM 1
@@ -11029,16 +11833,16 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11_HASH NOBvAm_7_N0PU1QqAv1nPpsdziUNhN5LhwOSD9St5ig
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11_ORD 64
-#define DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11_ORD_STR_SORTABLE 00064
+#define DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11_ORD 70
+#define DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11_ORD_STR_SORTABLE 00070
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11_REQUIRES_ORDS \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11_SUPPORTS_ORDS \
-	66, /* /soc/serial@40004800 */
+	72, /* /soc/serial@40004800 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11_IDX_0_C_TOKEN usart3_rx_pb11
 
 /* Existence and alternate IDs: */
@@ -11117,7 +11921,7 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10_PARENT DT_N_S_soc_S_pin_controller_48000000
 
 /* Node's index in its parent's list of children: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10_CHILD_IDX 15
+#define DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10_CHILD_IDX 19
 
 /* Helpers for dealing with node labels: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10_NODELABEL_NUM 1
@@ -11141,16 +11945,16 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10_HASH WSPDDcRmjK9ECjcF50if8Ni4zKPXnR4xK3CRTauCxKw
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10_ORD 65
-#define DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10_ORD_STR_SORTABLE 00065
+#define DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10_ORD 71
+#define DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10_ORD_STR_SORTABLE 00071
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10_REQUIRES_ORDS \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10_SUPPORTS_ORDS \
-	66, /* /soc/serial@40004800 */
+	72, /* /soc/serial@40004800 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10_IDX_0_C_TOKEN usart3_tx_pb10
 
 /* Existence and alternate IDs: */
@@ -11256,17 +12060,17 @@
 #define DT_N_S_soc_S_serial_40004800_HASH zEiuovs75QHyumn1pL5rvTd5x6H1bdnak278L4bYuj0
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_serial_40004800_ORD 66
-#define DT_N_S_soc_S_serial_40004800_ORD_STR_SORTABLE 00066
+#define DT_N_S_soc_S_serial_40004800_ORD 72
+#define DT_N_S_soc_S_serial_40004800_ORD_STR_SORTABLE 00072
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_serial_40004800_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */ \
-	64, /* /soc/pin-controller@48000000/usart3_rx_pb11 */ \
-	65, /* /soc/pin-controller@48000000/usart3_tx_pb10 */
+	57, /* /soc/rcc@40021000/reset-controller */ \
+	70, /* /soc/pin-controller@48000000/usart3_rx_pb11 */ \
+	71, /* /soc/pin-controller@48000000/usart3_tx_pb10 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_serial_40004800_SUPPORTS_ORDS /* nothing */
@@ -11548,15 +12352,15 @@
 #define DT_N_S_soc_S_serial_40004c00_HASH qw6sySCqGO4wCPwXm_EFlFNv1NqVYdGrZFXhKaRqK7U
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_serial_40004c00_ORD 67
-#define DT_N_S_soc_S_serial_40004c00_ORD_STR_SORTABLE 00067
+#define DT_N_S_soc_S_serial_40004c00_ORD 73
+#define DT_N_S_soc_S_serial_40004c00_ORD_STR_SORTABLE 00073
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_serial_40004c00_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_serial_40004c00_SUPPORTS_ORDS /* nothing */
@@ -11788,15 +12592,15 @@
 #define DT_N_S_soc_S_serial_40008000_HASH m3LA5ahuvua6JbY3wkM444Ci5dNOInJTrqWFcetRNbo
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_serial_40008000_ORD 68
-#define DT_N_S_soc_S_serial_40008000_ORD_STR_SORTABLE 00068
+#define DT_N_S_soc_S_serial_40008000_ORD 74
+#define DT_N_S_soc_S_serial_40008000_ORD_STR_SORTABLE 00074
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_serial_40008000_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_serial_40008000_SUPPORTS_ORDS /* nothing */
@@ -12043,15 +12847,15 @@
 #define DT_N_S_soc_S_serial_40013800_HASH Ekd_nQjwNx1R3lqiZl1FuXwHyvPZFcfnjksadzf44zc
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_serial_40013800_ORD 69
-#define DT_N_S_soc_S_serial_40013800_ORD_STR_SORTABLE 00069
+#define DT_N_S_soc_S_serial_40013800_ORD 75
+#define DT_N_S_soc_S_serial_40013800_ORD_STR_SORTABLE 00075
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_serial_40013800_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_serial_40013800_SUPPORTS_ORDS /* nothing */
@@ -12298,8 +13102,8 @@
 #define DT_N_S_soc_S_spi_40003800_HASH XKwnj_54XNd9o8CRTIG33G9j_T58zD9aWx_JOqtlec4
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_spi_40003800_ORD 70
-#define DT_N_S_soc_S_spi_40003800_ORD_STR_SORTABLE 00070
+#define DT_N_S_soc_S_spi_40003800_ORD 76
+#define DT_N_S_soc_S_spi_40003800_ORD_STR_SORTABLE 00076
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_spi_40003800_REQUIRES_ORDS \
@@ -12500,8 +13304,8 @@
 #define DT_N_S_soc_S_spi_40003c00_HASH 2ZRlHGHWIr4tSgRVkDzDHSiC22m9C4PVNAuFo8LU_0A
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_spi_40003c00_ORD 71
-#define DT_N_S_soc_S_spi_40003c00_ORD_STR_SORTABLE 00071
+#define DT_N_S_soc_S_spi_40003c00_ORD 77
+#define DT_N_S_soc_S_spi_40003c00_ORD_STR_SORTABLE 00077
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_spi_40003c00_REQUIRES_ORDS \
@@ -12702,8 +13506,8 @@
 #define DT_N_S_soc_S_timer_e000e010_HASH aZrzPLAIRgEwRZJIvTCzJONA6gPgc4QlhkiU5oWGArA
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timer_e000e010_ORD 72
-#define DT_N_S_soc_S_timer_e000e010_ORD_STR_SORTABLE 00072
+#define DT_N_S_soc_S_timer_e000e010_ORD 78
+#define DT_N_S_soc_S_timer_e000e010_ORD_STR_SORTABLE 00078
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timer_e000e010_REQUIRES_ORDS \
@@ -12825,15 +13629,15 @@
 #define DT_N_S_soc_S_timers_40007c00_HASH 0ZbuCp5mjhw6Ls5w9wnMv4hCgy9r4pkUnOw3zpBV8fk
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40007c00_ORD 73
-#define DT_N_S_soc_S_timers_40007c00_ORD_STR_SORTABLE 00073
+#define DT_N_S_soc_S_timers_40007c00_ORD 79
+#define DT_N_S_soc_S_timers_40007c00_ORD_STR_SORTABLE 00079
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40007c00_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40007c00_SUPPORTS_ORDS /* nothing */
@@ -13032,8 +13836,8 @@
 #define DT_N_S_soc_S_ucpd_4000a000_HASH dz71PmBvjUI3KHlHmLFqfpqTyoYXdlXBj5AwJKyEJlk
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_ucpd_4000a000_ORD 74
-#define DT_N_S_soc_S_ucpd_4000a000_ORD_STR_SORTABLE 00074
+#define DT_N_S_soc_S_ucpd_4000a000_ORD 80
+#define DT_N_S_soc_S_ucpd_4000a000_ORD_STR_SORTABLE 00080
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_ucpd_4000a000_REQUIRES_ORDS \
@@ -13214,8 +14018,8 @@
 #define DT_N_S_usbphy_HASH E_X5Gkg3DeUJ3IGdQ884eo5YhX8B_NNNcL9cTxe39SI
 
 /* Node's dependency ordinal: */
-#define DT_N_S_usbphy_ORD 75
-#define DT_N_S_usbphy_ORD_STR_SORTABLE 00075
+#define DT_N_S_usbphy_ORD 81
+#define DT_N_S_usbphy_ORD_STR_SORTABLE 00081
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_usbphy_REQUIRES_ORDS \
@@ -13223,7 +14027,7 @@
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_usbphy_SUPPORTS_ORDS \
-	76, /* /soc/usb@40005c00 */
+	82, /* /soc/usb@40005c00 */
 #define DT_N_NODELABEL_DT_N_S_usbphy_IDX_0_C_TOKEN usb_fs_phy
 
 /* Existence and alternate IDs: */
@@ -13323,15 +14127,15 @@
 #define DT_N_S_soc_S_usb_40005c00_HASH 80xV1Zo9Nb21_13c9S9_bF8QGZR2Fp7zcRZfGeZahl0
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_usb_40005c00_ORD 76
-#define DT_N_S_soc_S_usb_40005c00_ORD_STR_SORTABLE 00076
+#define DT_N_S_soc_S_usb_40005c00_ORD 82
+#define DT_N_S_soc_S_usb_40005c00_ORD_STR_SORTABLE 00082
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_usb_40005c00_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	75, /* /usbphy */
+	81, /* /usbphy */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_usb_40005c00_SUPPORTS_ORDS /* nothing */
@@ -13578,8 +14382,8 @@
 #define DT_N_S_soc_S_watchdog_40002c00_HASH NKEpaR6mtDKOWUZ_R2tC3uFejChIy267XTRT9LC__CA
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_watchdog_40002c00_ORD 77
-#define DT_N_S_soc_S_watchdog_40002c00_ORD_STR_SORTABLE 00077
+#define DT_N_S_soc_S_watchdog_40002c00_ORD 83
+#define DT_N_S_soc_S_watchdog_40002c00_ORD_STR_SORTABLE 00083
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_watchdog_40002c00_REQUIRES_ORDS \
@@ -13746,8 +14550,8 @@
 #define DT_N_S_soc_S_watchdog_40003000_HASH ZgrqJ_c2LlWOgbyPiYriITNa7e_ieqQvmB0duI6_QGU
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_watchdog_40003000_ORD 78
-#define DT_N_S_soc_S_watchdog_40003000_ORD_STR_SORTABLE 00078
+#define DT_N_S_soc_S_watchdog_40003000_ORD 84
+#define DT_N_S_soc_S_watchdog_40003000_ORD_STR_SORTABLE 00084
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_watchdog_40003000_REQUIRES_ORDS \
@@ -13834,6 +14638,246 @@
 #define DT_N_S_soc_S_watchdog_40003000_P_zephyr_pm_device_runtime_auto_EXISTS 1
 
 /*
+ * Devicetree node: /soc/adc@50000000/adc@50000000/channel@b
+ *
+ * Node identifier: DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b
+ *
+ * (Descriptions have moved to the Devicetree Bindings Index
+ * in the documentation.)
+ */
+
+/* Node's full path: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_PATH "/soc/adc@50000000/adc@50000000/channel@b"
+
+/* Node's name with unit-address: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FULL_NAME "channel@b"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FULL_NAME_UNQUOTED channel@b
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FULL_NAME_TOKEN channel_b
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FULL_NAME_UPPER_TOKEN CHANNEL_B
+
+/* Node parent (/soc/adc@50000000/adc@50000000) identifier: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_PARENT DT_N_S_soc_S_adc_50000000_S_adc_50000000
+
+/* Node's index in its parent's list of children: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_CHILD_IDX 0
+
+/* Helpers for dealing with node labels: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_NODELABEL_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_NODELABEL(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_NODELABEL_VARGS(fn, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000) fn(DT_N_S_soc_S_adc_50000000) fn(DT_N_S_soc) fn(DT_N)
+
+/* Helper macros for child nodes of this node. */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_CHILD_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_CHILD_NUM_STATUS_OKAY 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_CHILD(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_CHILD_SEP(fn, sep) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_CHILD_VARGS(fn, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_CHILD_STATUS_OKAY(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+
+/* Node's hash: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_HASH aZ5MDeKZBIufdTgh4lkF52m2SmTM09Zd8e0ZPEZSNbw
+
+/* Node's dependency ordinal: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_ORD 85
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_ORD_STR_SORTABLE 00085
+
+/* Ordinals for what this node depends on directly: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_REQUIRES_ORDS \
+	15, /* /soc/adc@50000000/adc@50000000 */
+
+/* Ordinals for what depends directly on this node: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_SUPPORTS_ORDS /* nothing */
+
+/* Existence and alternate IDs: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_EXISTS 1
+
+/* Macros for properties that are special in the specification: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_REG_NUM 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_REG_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_REG_IDX_0_VAL_ADDRESS 11 /* 0xb */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_REG(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_REG_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_REG_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_REG_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_RANGES_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_RANGE(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_NUM_DMA_RANGES 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_FOREACH_DMA_RANGE(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_IRQ_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_IRQ_LEVEL 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_STATUS_okay 1
+
+/* Pin control (pinctrl-<i>, pinctrl-names) properties: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_PINCTRL_NUM 0
+
+/* Generic property macros: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_reg {11 /* 0xb */}
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_reg_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_reg_IDX_0 11
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_reg_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain "ADC_GAIN_1"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_STRING_UNQUOTED ADC_GAIN_1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_STRING_TOKEN ADC_GAIN_1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_STRING_UPPER_TOKEN ADC_GAIN_1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_IDX_0 "ADC_GAIN_1"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_IDX_0_ENUM_IDX 9
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_IDX_0_ENUM_VAL_adc_gain_1_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_ENUM_VAL_adc_gain_1_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, zephyr_gain, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, zephyr_gain, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, zephyr_gain, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, zephyr_gain, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_LEN 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_gain_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference "ADC_REF_INTERNAL"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_STRING_UNQUOTED ADC_REF_INTERNAL
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_STRING_TOKEN ADC_REF_INTERNAL
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_STRING_UPPER_TOKEN ADC_REF_INTERNAL
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_IDX_0 "ADC_REF_INTERNAL"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_IDX_0_ENUM_IDX 4
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_IDX_0_ENUM_VAL_adc_ref_internal_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_ENUM_VAL_adc_ref_internal_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, zephyr_reference, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, zephyr_reference, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, zephyr_reference, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, zephyr_reference, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_LEN 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_reference_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_acquisition_time 49400
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_acquisition_time_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_differential 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_differential_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_resolution 12
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b_P_zephyr_resolution_EXISTS 1
+
+/*
+ * Devicetree node: /soc/adc@50000000/adc@50000000/channel@f
+ *
+ * Node identifier: DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f
+ *
+ * (Descriptions have moved to the Devicetree Bindings Index
+ * in the documentation.)
+ */
+
+/* Node's full path: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_PATH "/soc/adc@50000000/adc@50000000/channel@f"
+
+/* Node's name with unit-address: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FULL_NAME "channel@f"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FULL_NAME_UNQUOTED channel@f
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FULL_NAME_TOKEN channel_f
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FULL_NAME_UPPER_TOKEN CHANNEL_F
+
+/* Node parent (/soc/adc@50000000/adc@50000000) identifier: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_PARENT DT_N_S_soc_S_adc_50000000_S_adc_50000000
+
+/* Node's index in its parent's list of children: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_CHILD_IDX 1
+
+/* Helpers for dealing with node labels: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_NODELABEL_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_NODELABEL(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_NODELABEL_VARGS(fn, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000) fn(DT_N_S_soc_S_adc_50000000) fn(DT_N_S_soc) fn(DT_N)
+
+/* Helper macros for child nodes of this node. */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_CHILD_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_CHILD_NUM_STATUS_OKAY 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_CHILD(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_CHILD_SEP(fn, sep) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_CHILD_VARGS(fn, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_CHILD_STATUS_OKAY(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+
+/* Node's hash: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_HASH c95Bl5BUn7yG_RAdcZnZeNa3k454Cxv8cFXY180ydPQ
+
+/* Node's dependency ordinal: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_ORD 86
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_ORD_STR_SORTABLE 00086
+
+/* Ordinals for what this node depends on directly: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_REQUIRES_ORDS \
+	15, /* /soc/adc@50000000/adc@50000000 */
+
+/* Ordinals for what depends directly on this node: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_SUPPORTS_ORDS /* nothing */
+
+/* Existence and alternate IDs: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_EXISTS 1
+
+/* Macros for properties that are special in the specification: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_REG_NUM 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_REG_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_REG_IDX_0_VAL_ADDRESS 15 /* 0xf */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_REG(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_REG_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_REG_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_REG_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_RANGES_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_RANGE(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_NUM_DMA_RANGES 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_FOREACH_DMA_RANGE(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_IRQ_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_IRQ_LEVEL 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_STATUS_okay 1
+
+/* Pin control (pinctrl-<i>, pinctrl-names) properties: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_PINCTRL_NUM 0
+
+/* Generic property macros: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_reg {15 /* 0xf */}
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_reg_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_reg_IDX_0 15
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_reg_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain "ADC_GAIN_1"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_STRING_UNQUOTED ADC_GAIN_1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_STRING_TOKEN ADC_GAIN_1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_STRING_UPPER_TOKEN ADC_GAIN_1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_IDX_0 "ADC_GAIN_1"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_IDX_0_ENUM_IDX 9
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_IDX_0_ENUM_VAL_adc_gain_1_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_ENUM_VAL_adc_gain_1_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, zephyr_gain, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, zephyr_gain, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, zephyr_gain, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, zephyr_gain, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_LEN 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_gain_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference "ADC_REF_INTERNAL"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_STRING_UNQUOTED ADC_REF_INTERNAL
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_STRING_TOKEN ADC_REF_INTERNAL
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_STRING_UPPER_TOKEN ADC_REF_INTERNAL
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_IDX_0 "ADC_REF_INTERNAL"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_IDX_0_ENUM_IDX 4
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_IDX_0_ENUM_VAL_adc_ref_internal_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_ENUM_VAL_adc_ref_internal_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, zephyr_reference, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, zephyr_reference, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, zephyr_reference, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, zephyr_reference, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_LEN 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_reference_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_acquisition_time 49400
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_acquisition_time_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_differential 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_differential_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_resolution 12
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f_P_zephyr_resolution_EXISTS 1
+
+/*
  * Devicetree node: /soc/adc@50000000/adc@50000100
  *
  * Node identifier: DT_N_S_soc_S_adc_50000000_S_adc_50000100
@@ -13864,31 +14908,37 @@
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc_S_adc_50000000) fn(DT_N_S_soc) fn(DT_N)
 
 /* Helper macros for child nodes of this node. */
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_CHILD_NUM 0
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_CHILD_NUM_STATUS_OKAY 0
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD(fn) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_SEP(fn, sep) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_VARGS(fn, ...) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_STATUS_OKAY(fn) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_CHILD_NUM 2
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_CHILD_NUM_STATUS_OKAY 2
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_CHILD_UNIT_ADDR_INT_4 DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_CHILD_UNIT_ADDR_INT_12 DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_STATUS_OKAY(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, __VA_ARGS__)
 
 /* Node's hash: */
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_HASH jLzJOQnPMo1DOULTSRN__ANQQ_4uoKx8odYV7_2C2DA
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_ORD 79
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_ORD_STR_SORTABLE 00079
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_ORD 87
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_ORD_STR_SORTABLE 00087
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_REQUIRES_ORDS \
 	4, /* /soc/interrupt-controller@e000e100 */ \
-	9, /* /soc/adc@50000000 */
+	12, /* /soc/pin-controller@48000000/adc2_in12_pb2 */ \
+	13, /* /soc/pin-controller@48000000/adc2_in4_pa7 */ \
+	14, /* /soc/adc@50000000 */
 
 /* Ordinals for what depends directly on this node: */
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_SUPPORTS_ORDS /* nothing */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_SUPPORTS_ORDS \
+	88, /* /soc/adc@50000000/adc@50000100/channel@4 */ \
+	89, /* /soc/adc@50000000/adc@50000100/channel@c */
 #define DT_N_NODELABEL_DT_N_S_soc_S_adc_50000000_S_adc_50000100_IDX_0_C_TOKEN adc2
 
 /* Existence and alternate IDs: */
@@ -13923,7 +14973,14 @@
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_STATUS_disabled 1
 
 /* Pin control (pinctrl-<i>, pinctrl-names) properties: */
-#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_PINCTRL_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_PINCTRL_NUM 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_PINCTRL_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_PINCTRL_IDX_0_TOKEN default
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_PINCTRL_IDX_0_UPPER_TOKEN DEFAULT
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_PINCTRL_NAME_default_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_PINCTRL_NAME_default_IDX 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_PINCTRL_NAME_default_IDX_0_PH DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_PINCTRL_NAME_default_IDX_1_PH DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2
 
 /* Generic property macros: */
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_reg {1342177536 /* 0x50000100 */, 256 /* 0x100 */}
@@ -13938,6 +14995,34 @@
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_interrupts_IDX_1_EXISTS 1
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_interrupts_IDX_1 0
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_interrupts_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_0_IDX_0 DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_0_IDX_0_PH DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_0_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_0_IDX_1 DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_0_IDX_1_PH DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_0_IDX_1_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_0_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, pinctrl_0, 0) \
+	fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, pinctrl_0, 1)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_0_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, pinctrl_0, 0) DT_DEBRACKET_INTERNAL sep \
+	fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, pinctrl_0, 1)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_0_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, pinctrl_0, 0, __VA_ARGS__) \
+	fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, pinctrl_0, 1, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_0_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, pinctrl_0, 0, __VA_ARGS__) DT_DEBRACKET_INTERNAL sep \
+	fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, pinctrl_0, 1, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_0_LEN 2
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_names {"default"}
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_names_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_names_IDX_0 "default"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_names_IDX_0_STRING_UNQUOTED default
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_names_IDX_0_STRING_TOKEN default
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_names_IDX_0_STRING_UPPER_TOKEN DEFAULT
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_names_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, pinctrl_names, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_names_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, pinctrl_names, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_names_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, pinctrl_names, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_names_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, pinctrl_names, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_names_LEN 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_pinctrl_names_EXISTS 1
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_status "disabled"
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_status_STRING_UNQUOTED disabled
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_status_STRING_TOKEN disabled
@@ -13961,6 +15046,246 @@
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_wakeup_source_EXISTS 1
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_zephyr_pm_device_runtime_auto 0
 #define DT_N_S_soc_S_adc_50000000_S_adc_50000100_P_zephyr_pm_device_runtime_auto_EXISTS 1
+
+/*
+ * Devicetree node: /soc/adc@50000000/adc@50000100/channel@4
+ *
+ * Node identifier: DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4
+ *
+ * (Descriptions have moved to the Devicetree Bindings Index
+ * in the documentation.)
+ */
+
+/* Node's full path: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_PATH "/soc/adc@50000000/adc@50000100/channel@4"
+
+/* Node's name with unit-address: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FULL_NAME "channel@4"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FULL_NAME_UNQUOTED channel@4
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FULL_NAME_TOKEN channel_4
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FULL_NAME_UPPER_TOKEN CHANNEL_4
+
+/* Node parent (/soc/adc@50000000/adc@50000100) identifier: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_PARENT DT_N_S_soc_S_adc_50000000_S_adc_50000100
+
+/* Node's index in its parent's list of children: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_CHILD_IDX 0
+
+/* Helpers for dealing with node labels: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_NODELABEL_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_NODELABEL(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_NODELABEL_VARGS(fn, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100) fn(DT_N_S_soc_S_adc_50000000) fn(DT_N_S_soc) fn(DT_N)
+
+/* Helper macros for child nodes of this node. */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_CHILD_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_CHILD_NUM_STATUS_OKAY 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_CHILD(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_CHILD_SEP(fn, sep) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_CHILD_VARGS(fn, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_CHILD_STATUS_OKAY(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+
+/* Node's hash: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_HASH H_e2lOUOSAqi8cm_thXjrvUF7ckDe9miGd2mHTeaWoc
+
+/* Node's dependency ordinal: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_ORD 88
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_ORD_STR_SORTABLE 00088
+
+/* Ordinals for what this node depends on directly: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_REQUIRES_ORDS \
+	87, /* /soc/adc@50000000/adc@50000100 */
+
+/* Ordinals for what depends directly on this node: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_SUPPORTS_ORDS /* nothing */
+
+/* Existence and alternate IDs: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_EXISTS 1
+
+/* Macros for properties that are special in the specification: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_REG_NUM 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_REG_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_REG_IDX_0_VAL_ADDRESS 4 /* 0x4 */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_REG(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_REG_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_REG_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_REG_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_RANGES_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_RANGE(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_NUM_DMA_RANGES 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_FOREACH_DMA_RANGE(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_IRQ_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_IRQ_LEVEL 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_STATUS_okay 1
+
+/* Pin control (pinctrl-<i>, pinctrl-names) properties: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_PINCTRL_NUM 0
+
+/* Generic property macros: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_reg {4 /* 0x4 */}
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_reg_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_reg_IDX_0 4
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_reg_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain "ADC_GAIN_1"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_STRING_UNQUOTED ADC_GAIN_1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_STRING_TOKEN ADC_GAIN_1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_STRING_UPPER_TOKEN ADC_GAIN_1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_IDX_0 "ADC_GAIN_1"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_IDX_0_ENUM_IDX 9
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_IDX_0_ENUM_VAL_adc_gain_1_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_ENUM_VAL_adc_gain_1_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, zephyr_gain, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, zephyr_gain, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, zephyr_gain, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, zephyr_gain, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_LEN 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_gain_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference "ADC_REF_INTERNAL"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_STRING_UNQUOTED ADC_REF_INTERNAL
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_STRING_TOKEN ADC_REF_INTERNAL
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_STRING_UPPER_TOKEN ADC_REF_INTERNAL
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_IDX_0 "ADC_REF_INTERNAL"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_IDX_0_ENUM_IDX 4
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_IDX_0_ENUM_VAL_adc_ref_internal_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_ENUM_VAL_adc_ref_internal_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, zephyr_reference, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, zephyr_reference, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, zephyr_reference, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, zephyr_reference, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_LEN 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_reference_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_acquisition_time 49400
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_acquisition_time_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_differential 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_differential_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_resolution 12
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4_P_zephyr_resolution_EXISTS 1
+
+/*
+ * Devicetree node: /soc/adc@50000000/adc@50000100/channel@c
+ *
+ * Node identifier: DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c
+ *
+ * (Descriptions have moved to the Devicetree Bindings Index
+ * in the documentation.)
+ */
+
+/* Node's full path: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_PATH "/soc/adc@50000000/adc@50000100/channel@c"
+
+/* Node's name with unit-address: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FULL_NAME "channel@c"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FULL_NAME_UNQUOTED channel@c
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FULL_NAME_TOKEN channel_c
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FULL_NAME_UPPER_TOKEN CHANNEL_C
+
+/* Node parent (/soc/adc@50000000/adc@50000100) identifier: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_PARENT DT_N_S_soc_S_adc_50000000_S_adc_50000100
+
+/* Node's index in its parent's list of children: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_CHILD_IDX 1
+
+/* Helpers for dealing with node labels: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_NODELABEL_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_NODELABEL(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_NODELABEL_VARGS(fn, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100) fn(DT_N_S_soc_S_adc_50000000) fn(DT_N_S_soc) fn(DT_N)
+
+/* Helper macros for child nodes of this node. */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_CHILD_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_CHILD_NUM_STATUS_OKAY 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_CHILD(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_CHILD_SEP(fn, sep) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_CHILD_VARGS(fn, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_CHILD_STATUS_OKAY(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+
+/* Node's hash: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_HASH zjAFgKwp5LgK8hB7nWSetRm1zh_5Z9B3WJFak_yjpLw
+
+/* Node's dependency ordinal: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_ORD 89
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_ORD_STR_SORTABLE 00089
+
+/* Ordinals for what this node depends on directly: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_REQUIRES_ORDS \
+	87, /* /soc/adc@50000000/adc@50000100 */
+
+/* Ordinals for what depends directly on this node: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_SUPPORTS_ORDS /* nothing */
+
+/* Existence and alternate IDs: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_EXISTS 1
+
+/* Macros for properties that are special in the specification: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_REG_NUM 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_REG_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_REG_IDX_0_VAL_ADDRESS 12 /* 0xc */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_REG(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_REG_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_REG_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_REG_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_RANGES_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_RANGE(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_NUM_DMA_RANGES 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_FOREACH_DMA_RANGE(fn) 
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_IRQ_NUM 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_IRQ_LEVEL 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_STATUS_okay 1
+
+/* Pin control (pinctrl-<i>, pinctrl-names) properties: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_PINCTRL_NUM 0
+
+/* Generic property macros: */
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_reg {12 /* 0xc */}
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_reg_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_reg_IDX_0 12
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_reg_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain "ADC_GAIN_1"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_STRING_UNQUOTED ADC_GAIN_1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_STRING_TOKEN ADC_GAIN_1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_STRING_UPPER_TOKEN ADC_GAIN_1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_IDX_0 "ADC_GAIN_1"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_IDX_0_ENUM_IDX 9
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_IDX_0_ENUM_VAL_adc_gain_1_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_ENUM_VAL_adc_gain_1_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, zephyr_gain, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, zephyr_gain, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, zephyr_gain, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, zephyr_gain, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_LEN 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_gain_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference "ADC_REF_INTERNAL"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_STRING_UNQUOTED ADC_REF_INTERNAL
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_STRING_TOKEN ADC_REF_INTERNAL
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_STRING_UPPER_TOKEN ADC_REF_INTERNAL
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_IDX_0 "ADC_REF_INTERNAL"
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_IDX_0_ENUM_IDX 4
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_IDX_0_ENUM_VAL_adc_ref_internal_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_ENUM_VAL_adc_ref_internal_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, zephyr_reference, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, zephyr_reference, 0)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, zephyr_reference, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, zephyr_reference, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_LEN 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_reference_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_acquisition_time 49400
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_acquisition_time_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_differential 0
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_differential_EXISTS 1
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_resolution 12
+#define DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c_P_zephyr_resolution_EXISTS 1
 
 /*
  * Devicetree node: /soc/flash-controller@40022000/flash@8000000
@@ -14011,12 +15336,12 @@
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000_HASH jS_k3V146QRc4ZjeAWhuWFk9WTzfrFWauJLjP4fPHoc
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000_ORD 80
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000_ORD_STR_SORTABLE 00080
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000_ORD 90
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000_ORD_STR_SORTABLE 00090
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000_REQUIRES_ORDS \
-	11, /* /soc/flash-controller@40022000 */
+	16, /* /soc/flash-controller@40022000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000_SUPPORTS_ORDS /* nothing */
@@ -14153,12 +15478,12 @@
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7000_HASH sts8G9NjmJGhAnV0DhAjkjCpzKJE1fwLSeGkRlUjYnk
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7000_ORD 81
-#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7000_ORD_STR_SORTABLE 00081
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7000_ORD 91
+#define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7000_ORD_STR_SORTABLE 00091
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7000_REQUIRES_ORDS \
-	11, /* /soc/flash-controller@40022000 */
+	16, /* /soc/flash-controller@40022000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7000_SUPPORTS_ORDS /* nothing */
@@ -14241,147 +15566,140 @@
 #define DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7000_P_zephyr_pm_device_runtime_auto_EXISTS 1
 
 /*
- * Devicetree node: /soc/pin-controller@48000000/gpio@48000000
+ * Devicetree node: /soc/i2c@40005400/eeprom@50
  *
- * Node identifier: DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000
+ * Node identifier: DT_N_S_soc_S_i2c_40005400_S_eeprom_50
  *
- * Binding (compatible = st,stm32-gpio):
- *   $ZEPHYR_BASE\dts\bindings\gpio\st,stm32-gpio.yaml
+ * Binding (compatible = atmel,at24):
+ *   $ZEPHYR_BASE\dts\bindings\mtd\atmel,at24.yaml
  *
  * (Descriptions have moved to the Devicetree Bindings Index
  * in the documentation.)
  */
 
 /* Node's full path: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_PATH "/soc/pin-controller@48000000/gpio@48000000"
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_PATH "/soc/i2c@40005400/eeprom@50"
 
 /* Node's name with unit-address: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FULL_NAME "gpio@48000000"
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FULL_NAME_UNQUOTED gpio@48000000
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FULL_NAME_TOKEN gpio_48000000
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FULL_NAME_UPPER_TOKEN GPIO_48000000
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FULL_NAME "eeprom@50"
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FULL_NAME_UNQUOTED eeprom@50
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FULL_NAME_TOKEN eeprom_50
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FULL_NAME_UPPER_TOKEN EEPROM_50
 
-/* Node parent (/soc/pin-controller@48000000) identifier: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_PARENT DT_N_S_soc_S_pin_controller_48000000
+/* Node parent (/soc/i2c@40005400) identifier: */
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_PARENT DT_N_S_soc_S_i2c_40005400
 
 /* Node's index in its parent's list of children: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_CHILD_IDX 0
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_CHILD_IDX 0
 
 /* Helpers for dealing with node labels: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_NODELABEL_NUM 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_NODELABEL(fn) fn(gpioa)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_NODELABEL_VARGS(fn, ...) fn(gpioa, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc_S_pin_controller_48000000) fn(DT_N_S_soc) fn(DT_N)
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_NODELABEL_NUM 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_NODELABEL(fn) fn(eeprom0)
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_NODELABEL_VARGS(fn, ...) fn(eeprom0, __VA_ARGS__)
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_ANCESTOR(fn) fn(DT_N_S_soc_S_i2c_40005400) fn(DT_N_S_soc) fn(DT_N)
 
 /* Helper macros for child nodes of this node. */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_CHILD_NUM 0
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_CHILD_NUM_STATUS_OKAY 0
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD(fn) 
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_SEP(fn, sep) 
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_VARGS(fn, ...) 
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_STATUS_OKAY(fn) 
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_CHILD_NUM 0
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_CHILD_NUM_STATUS_OKAY 0
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_CHILD(fn) 
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_CHILD_SEP(fn, sep) 
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_CHILD_VARGS(fn, ...) 
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_CHILD_SEP_VARGS(fn, sep, ...) 
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_CHILD_STATUS_OKAY(fn) 
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_CHILD_STATUS_OKAY_SEP(fn, sep) 
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_CHILD_STATUS_OKAY_VARGS(fn, ...) 
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_CHILD_STATUS_OKAY_SEP_VARGS(fn, sep, ...) 
 
 /* Node's hash: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_HASH ktVyE2z0pcWLY1c5JP3x222NkMrJWrY5pPGg8ffd9nE
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_HASH dJuj7yi_HafLgr8VaJ3LA7rtgRIeU00OyIqDAa_8GYU
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_ORD 82
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_ORD_STR_SORTABLE 00082
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_ORD 92
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_ORD_STR_SORTABLE 00092
 
 /* Ordinals for what this node depends on directly: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_REQUIRES_ORDS \
-	8, /* /soc/rcc@40021000 */ \
-	18, /* /soc/pin-controller@48000000 */
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_REQUIRES_ORDS \
+	25, /* /soc/i2c@40005400 */
 
 /* Ordinals for what depends directly on this node: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_SUPPORTS_ORDS /* nothing */
-#define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_IDX_0_C_TOKEN gpioa
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_SUPPORTS_ORDS /* nothing */
+#define DT_N_NODELABEL_DT_N_S_soc_S_i2c_40005400_S_eeprom_50_IDX_0_C_TOKEN eeprom0
 
 /* Existence and alternate IDs: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_EXISTS 1
-#define DT_N_INST_0_st_stm32_gpio DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000
-#define DT_N_NODELABEL_gpioa      DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_EXISTS 1
+#define DT_N_ALIAS_eeprom_0    DT_N_S_soc_S_i2c_40005400_S_eeprom_50
+#define DT_N_INST_0_atmel_at24 DT_N_S_soc_S_i2c_40005400_S_eeprom_50
+#define DT_N_NODELABEL_eeprom0 DT_N_S_soc_S_i2c_40005400_S_eeprom_50
+
+/* Bus info (controller: '/soc/i2c@40005400', type: '['i2c']') */
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_BUS_i2c 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_BUS DT_N_S_soc_S_i2c_40005400
+
+/* Device classes (from the node's binding): ['eeprom'] */
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_CLASS_eeprom 1
 
 /* Macros for properties that are special in the specification: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_REG_NUM 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_REG_IDX_0_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_REG_IDX_0_VAL_ADDRESS 1207959552 /* 0x48000000 */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_REG_IDX_0_VAL_SIZE 1024 /* 0x400 */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_REG(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, 0)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_REG_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, 0)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_REG_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, 0, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_REG_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, 0, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_RANGES_NUM 0
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_RANGE(fn) 
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_NUM_DMA_RANGES 0
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_FOREACH_DMA_RANGE(fn) 
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_IRQ_NUM 0
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_IRQ_LEVEL 0
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_BINDING_COMPAT_TOKEN st_stm32_gpio
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_BINDING_COMPAT_UPPER_TOKEN ST_STM32_GPIO
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_BINDING_COMPAT_UNQUOTED st,stm32-gpio
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_COMPAT_MATCHES_st_stm32_gpio 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_COMPAT_VENDOR_IDX_0_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_COMPAT_VENDOR_IDX_0 "STMicroelectronics"
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_COMPAT_MODEL_IDX_0_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_COMPAT_MODEL_IDX_0 "stm32-gpio"
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_STATUS_okay 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_REG_NUM 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_REG_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_REG_IDX_0_VAL_ADDRESS 80 /* 0x50 */
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_REG(fn) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, 0)
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_REG_SEP(fn, sep) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, 0)
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_REG_VARGS(fn, ...) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_REG_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_RANGES_NUM 0
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_RANGE(fn) 
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_NUM_DMA_RANGES 0
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_FOREACH_DMA_RANGE(fn) 
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_IRQ_NUM 0
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_IRQ_LEVEL 0
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_BINDING_COMPAT_TOKEN atmel_at24
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_BINDING_COMPAT_UPPER_TOKEN ATMEL_AT24
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_BINDING_COMPAT_UNQUOTED atmel,at24
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_COMPAT_MATCHES_atmel_at24 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_COMPAT_VENDOR_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_COMPAT_VENDOR_IDX_0 "Atmel Corporation"
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_COMPAT_MODEL_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_COMPAT_MODEL_IDX_0 "at24"
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_STATUS_okay 1
 
 /* Pin control (pinctrl-<i>, pinctrl-names) properties: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_PINCTRL_NUM 0
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_PINCTRL_NUM 0
 
 /* Generic property macros: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_reg {1207959552 /* 0x48000000 */, 1024 /* 0x400 */}
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_reg_IDX_0_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_reg_IDX_0 1207959552
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_reg_IDX_1_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_reg_IDX_1 1024
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_reg_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_PH DT_N_S_soc_S_rcc_40021000
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_VAL_bus 76
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_VAL_bus_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_VAL_bits 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_VAL_bits_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_FOREACH_CELL(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0, bus) \
-	fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0, bits)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_FOREACH_CELL_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0, bus) DT_DEBRACKET_INTERNAL sep \
-	fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0, bits)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_IDX_0_NUM_CELLS 2
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, clocks, 0, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_LEN 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_clocks_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_ngpios 16
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_ngpios_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_gpio_controller 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_gpio_controller_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible {"st,stm32-gpio"}
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_IDX_0_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_IDX_0 "st,stm32-gpio"
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_IDX_0_STRING_UNQUOTED st,stm32-gpio
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_IDX_0_STRING_TOKEN st_stm32_gpio
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_IDX_0_STRING_UPPER_TOKEN ST_STM32_GPIO
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, compatible, 0)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, compatible, 0)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, compatible, 0, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, compatible, 0, __VA_ARGS__)
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_LEN 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_compatible_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_dma_coherent 0
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_dma_coherent_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_zephyr_deferred_init 0
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_zephyr_deferred_init_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_wakeup_source 0
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_wakeup_source_EXISTS 1
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_zephyr_pm_device_runtime_auto 0
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000_P_zephyr_pm_device_runtime_auto_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_size 256
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_size_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_pagesize 16
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_pagesize_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_address_width 8
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_address_width_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_timeout 10
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_timeout_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_read_only 0
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_read_only_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_compatible {"atmel,at24"}
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_compatible_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_compatible_IDX_0 "atmel,at24"
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_compatible_IDX_0_STRING_UNQUOTED atmel,at24
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_compatible_IDX_0_STRING_TOKEN atmel_at24
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_compatible_IDX_0_STRING_UPPER_TOKEN ATMEL_AT24
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_compatible_FOREACH_PROP_ELEM(fn) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, compatible, 0)
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_compatible_FOREACH_PROP_ELEM_SEP(fn, sep) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, compatible, 0)
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_compatible_FOREACH_PROP_ELEM_VARGS(fn, ...) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, compatible, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_compatible_FOREACH_PROP_ELEM_SEP_VARGS(fn, sep, ...) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, compatible, 0, __VA_ARGS__)
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_compatible_LEN 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_compatible_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_reg {80 /* 0x50 */}
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_reg_IDX_0_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_reg_IDX_0 80
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_reg_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_dma_coherent 0
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_dma_coherent_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_zephyr_deferred_init 0
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_zephyr_deferred_init_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_wakeup_source 0
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_wakeup_source_EXISTS 1
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_zephyr_pm_device_runtime_auto 0
+#define DT_N_S_soc_S_i2c_40005400_S_eeprom_50_P_zephyr_pm_device_runtime_auto_EXISTS 1
 
 /*
  * Devicetree node: /soc/pin-controller@48000000/gpio@48000c00
@@ -14432,13 +15750,13 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00_HASH u2DqKzVc8Kgi9iMl9smjExSHInTly4SN9RvuvIXZQe8
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00_ORD 83
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00_ORD_STR_SORTABLE 00083
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00_ORD 93
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00_ORD_STR_SORTABLE 00093
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00_REQUIRES_ORDS \
 	8, /* /soc/rcc@40021000 */ \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00_SUPPORTS_ORDS /* nothing */
@@ -14575,13 +15893,13 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000_HASH f_fCfYEtBkeaIc2VCMEHUuaNoFMeL3PBB4lEAkfQY50
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000_ORD 84
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000_ORD_STR_SORTABLE 00084
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000_ORD 94
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000_ORD_STR_SORTABLE 00094
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000_REQUIRES_ORDS \
 	8, /* /soc/rcc@40021000 */ \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000_SUPPORTS_ORDS /* nothing */
@@ -14718,13 +16036,13 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400_HASH bmSOeZi25YolypCkHDKjLQJ9ODqu57WnBB3t7MFcjqM
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400_ORD 85
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400_ORD_STR_SORTABLE 00085
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400_ORD 95
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400_ORD_STR_SORTABLE 00095
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400_REQUIRES_ORDS \
 	8, /* /soc/rcc@40021000 */ \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400_SUPPORTS_ORDS /* nothing */
@@ -14861,13 +16179,13 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800_HASH fa9JItnpx2_hWd8DAbfvJcEIMTjV8D3ZTeDufB_vqF0
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800_ORD 86
-#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800_ORD_STR_SORTABLE 00086
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800_ORD 96
+#define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800_ORD_STR_SORTABLE 00096
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800_REQUIRES_ORDS \
 	8, /* /soc/rcc@40021000 */ \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800_SUPPORTS_ORDS /* nothing */
@@ -15004,8 +16322,8 @@
 #define DT_N_S_soc_S_dma_40020000_HASH wrD_czGB0R3hBC1Od9iGdfNbQ3BZqmarPsJAc4MBFAs
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_dma_40020000_ORD 87
-#define DT_N_S_soc_S_dma_40020000_ORD_STR_SORTABLE 00087
+#define DT_N_S_soc_S_dma_40020000_ORD 97
+#define DT_N_S_soc_S_dma_40020000_ORD_STR_SORTABLE 00097
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_dma_40020000_REQUIRES_ORDS \
@@ -15015,9 +16333,9 @@
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_dma_40020000_SUPPORTS_ORDS \
-	88, /* /soc/sai1@40015400 */ \
-	89, /* /soc/sai1@40015400/sai1a@40015404 */ \
-	90, /* /soc/sai1@40015400/sai1b@40015424 */
+	98, /* /soc/sai1@40015400 */ \
+	99, /* /soc/sai1@40015400/sai1a@40015404 */ \
+	100, /* /soc/sai1@40015400/sai1b@40015424 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_dma_40020000_IDX_0_C_TOKEN dma1
 
 /* Existence and alternate IDs: */
@@ -15238,19 +16556,19 @@
 #define DT_N_S_soc_S_sai1_40015400_HASH HHNX4B4D1cZonTWk0eIvtxMvW_JsWAz7zoJKzdmA14o
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_sai1_40015400_ORD 88
-#define DT_N_S_soc_S_sai1_40015400_ORD_STR_SORTABLE 00088
+#define DT_N_S_soc_S_sai1_40015400_ORD 98
+#define DT_N_S_soc_S_sai1_40015400_ORD_STR_SORTABLE 00098
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_sai1_40015400_REQUIRES_ORDS \
 	3, /* /soc */ \
 	8, /* /soc/rcc@40021000 */ \
-	87, /* /soc/dma@40020000 */
+	97, /* /soc/dma@40020000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_sai1_40015400_SUPPORTS_ORDS \
-	89, /* /soc/sai1@40015400/sai1a@40015404 */ \
-	90, /* /soc/sai1@40015400/sai1b@40015424 */
+	99, /* /soc/sai1@40015400/sai1a@40015404 */ \
+	100, /* /soc/sai1@40015400/sai1b@40015424 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_sai1_40015400_IDX_0_C_TOKEN sai1
 
 /* Existence and alternate IDs: */
@@ -15420,13 +16738,13 @@
 #define DT_N_S_soc_S_sai1_40015400_S_sai1a_40015404_HASH a6rtIp7xiXrUBE832PnHiDqDwqpGYBCnDagQce7CH4Q
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_sai1_40015400_S_sai1a_40015404_ORD 89
-#define DT_N_S_soc_S_sai1_40015400_S_sai1a_40015404_ORD_STR_SORTABLE 00089
+#define DT_N_S_soc_S_sai1_40015400_S_sai1a_40015404_ORD 99
+#define DT_N_S_soc_S_sai1_40015400_S_sai1a_40015404_ORD_STR_SORTABLE 00099
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_sai1_40015400_S_sai1a_40015404_REQUIRES_ORDS \
-	87, /* /soc/dma@40020000 */ \
-	88, /* /soc/sai1@40015400 */
+	97, /* /soc/dma@40020000 */ \
+	98, /* /soc/sai1@40015400 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_sai1_40015400_S_sai1a_40015404_SUPPORTS_ORDS /* nothing */
@@ -15588,13 +16906,13 @@
 #define DT_N_S_soc_S_sai1_40015400_S_sai1b_40015424_HASH ehRY8gLenQuQlUNqUTH8PEN7KWAFJHdD37jMtHPbccY
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_sai1_40015400_S_sai1b_40015424_ORD 90
-#define DT_N_S_soc_S_sai1_40015400_S_sai1b_40015424_ORD_STR_SORTABLE 00090
+#define DT_N_S_soc_S_sai1_40015400_S_sai1b_40015424_ORD 100
+#define DT_N_S_soc_S_sai1_40015400_S_sai1b_40015424_ORD_STR_SORTABLE 00100
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_sai1_40015400_S_sai1b_40015424_REQUIRES_ORDS \
-	87, /* /soc/dma@40020000 */ \
-	88, /* /soc/sai1@40015400 */
+	97, /* /soc/dma@40020000 */ \
+	98, /* /soc/sai1@40015400 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_sai1_40015400_S_sai1b_40015424_SUPPORTS_ORDS /* nothing */
@@ -15732,7 +17050,7 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4_PARENT DT_N_S_soc_S_pin_controller_48000000
 
 /* Node's index in its parent's list of children: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4_CHILD_IDX 11
+#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4_CHILD_IDX 15
 
 /* Helpers for dealing with node labels: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4_NODELABEL_NUM 1
@@ -15756,16 +17074,16 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4_HASH _cm8uQpl70qAYIGQJuRxv1i_uJJGBxtVJL1KBOR_4Kc
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4_ORD 91
-#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4_ORD_STR_SORTABLE 00091
+#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4_ORD 101
+#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4_ORD_STR_SORTABLE 00101
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4_REQUIRES_ORDS \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4_SUPPORTS_ORDS \
-	94, /* /soc/spi@40013000 */
+	104, /* /soc/spi@40013000 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4_IDX_0_C_TOKEN spi1_miso_pb4
 
 /* Existence and alternate IDs: */
@@ -15844,7 +17162,7 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5_PARENT DT_N_S_soc_S_pin_controller_48000000
 
 /* Node's index in its parent's list of children: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5_CHILD_IDX 12
+#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5_CHILD_IDX 16
 
 /* Helpers for dealing with node labels: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5_NODELABEL_NUM 1
@@ -15868,16 +17186,16 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5_HASH emPNAoFaoHzZTwoNX1lsxdXYJt1nIb3oxv0jlJwm31U
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5_ORD 92
-#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5_ORD_STR_SORTABLE 00092
+#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5_ORD 102
+#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5_ORD_STR_SORTABLE 00102
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5_REQUIRES_ORDS \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5_SUPPORTS_ORDS \
-	94, /* /soc/spi@40013000 */
+	104, /* /soc/spi@40013000 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5_IDX_0_C_TOKEN spi1_mosi_pb5
 
 /* Existence and alternate IDs: */
@@ -15956,7 +17274,7 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3_PARENT DT_N_S_soc_S_pin_controller_48000000
 
 /* Node's index in its parent's list of children: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3_CHILD_IDX 13
+#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3_CHILD_IDX 17
 
 /* Helpers for dealing with node labels: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3_NODELABEL_NUM 1
@@ -15980,16 +17298,16 @@
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3_HASH Dpb3i0NN0IKmZDgOuinFsxfQfSMZvgSN0DjrkVccYsI
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3_ORD 93
-#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3_ORD_STR_SORTABLE 00093
+#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3_ORD 103
+#define DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3_ORD_STR_SORTABLE 00103
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3_REQUIRES_ORDS \
-	18, /* /soc/pin-controller@48000000 */
+	9, /* /soc/pin-controller@48000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3_SUPPORTS_ORDS \
-	94, /* /soc/spi@40013000 */
+	104, /* /soc/spi@40013000 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3_IDX_0_C_TOKEN spi1_sck_pb3
 
 /* Existence and alternate IDs: */
@@ -16096,22 +17414,22 @@
 #define DT_N_S_soc_S_spi_40013000_HASH q04f3jPcynKDa_9eKR_V34RQn5SAL2iX4yHIC7XGkLs
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_spi_40013000_ORD 94
-#define DT_N_S_soc_S_spi_40013000_ORD_STR_SORTABLE 00094
+#define DT_N_S_soc_S_spi_40013000_ORD 104
+#define DT_N_S_soc_S_spi_40013000_ORD_STR_SORTABLE 00104
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_spi_40013000_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	39, /* /soc/pin-controller@48000000/gpio@48000400 */ \
-	91, /* /soc/pin-controller@48000000/spi1_miso_pb4 */ \
-	92, /* /soc/pin-controller@48000000/spi1_mosi_pb5 */ \
-	93, /* /soc/pin-controller@48000000/spi1_sck_pb3 */
+	45, /* /soc/pin-controller@48000000/gpio@48000400 */ \
+	101, /* /soc/pin-controller@48000000/spi1_miso_pb4 */ \
+	102, /* /soc/pin-controller@48000000/spi1_mosi_pb5 */ \
+	103, /* /soc/pin-controller@48000000/spi1_sck_pb3 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_spi_40013000_SUPPORTS_ORDS \
-	95, /* /soc/spi@40013000/as5047d@0 */
+	105, /* /soc/spi@40013000/as5047d@0 */
 #define DT_N_NODELABEL_DT_N_S_soc_S_spi_40013000_IDX_0_C_TOKEN spi1
 
 /* Existence and alternate IDs: */
@@ -16363,12 +17681,12 @@
 #define DT_N_S_soc_S_spi_40013000_S_as5047d_0_HASH Ve3Ld5tHojaLkChitqrgOTpsBOAhk5q3PJ94NStL1fs
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_spi_40013000_S_as5047d_0_ORD 95
-#define DT_N_S_soc_S_spi_40013000_S_as5047d_0_ORD_STR_SORTABLE 00095
+#define DT_N_S_soc_S_spi_40013000_S_as5047d_0_ORD 105
+#define DT_N_S_soc_S_spi_40013000_S_as5047d_0_ORD_STR_SORTABLE 00105
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_spi_40013000_S_as5047d_0_REQUIRES_ORDS \
-	94, /* /soc/spi@40013000 */
+	104, /* /soc/spi@40013000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_spi_40013000_S_as5047d_0_SUPPORTS_ORDS /* nothing */
@@ -16415,7 +17733,7 @@
 #define DT_N_S_soc_S_spi_40013000_S_as5047d_0_P_reg_IDX_0_EXISTS 1
 #define DT_N_S_soc_S_spi_40013000_S_as5047d_0_P_reg_IDX_0 0
 #define DT_N_S_soc_S_spi_40013000_S_as5047d_0_P_reg_EXISTS 1
-#define DT_N_S_soc_S_spi_40013000_S_as5047d_0_P_spi_max_frequency 10000000
+#define DT_N_S_soc_S_spi_40013000_S_as5047d_0_P_spi_max_frequency 5000000
 #define DT_N_S_soc_S_spi_40013000_S_as5047d_0_P_spi_max_frequency_EXISTS 1
 #define DT_N_S_soc_S_spi_40013000_S_as5047d_0_P_duplex 0
 #define DT_N_S_soc_S_spi_40013000_S_as5047d_0_P_duplex_IDX_0_ENUM_IDX 0
@@ -16513,21 +17831,21 @@
 #define DT_N_S_soc_S_timers_40000000_HASH EG81bdVGBcHLEHOWL0pmGPFAUziNY8yKUHEsHXKaWCc
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40000000_ORD 96
-#define DT_N_S_soc_S_timers_40000000_ORD_STR_SORTABLE 00096
+#define DT_N_S_soc_S_timers_40000000_ORD 106
+#define DT_N_S_soc_S_timers_40000000_ORD_STR_SORTABLE 00106
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40000000_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40000000_SUPPORTS_ORDS \
-	97, /* /soc/timers@40000000/counter */ \
-	98, /* /soc/timers@40000000/pwm */ \
-	99, /* /soc/timers@40000000/qdec */
+	107, /* /soc/timers@40000000/counter */ \
+	108, /* /soc/timers@40000000/pwm */ \
+	109, /* /soc/timers@40000000/qdec */
 #define DT_N_NODELABEL_DT_N_S_soc_S_timers_40000000_IDX_0_C_TOKEN timers2
 
 /* Existence and alternate IDs: */
@@ -16781,12 +18099,12 @@
 #define DT_N_S_soc_S_timers_40000000_S_counter_HASH q1HYCxKR_QqakI62hwcbYK3CrWp5E_XbPwXUySU4se8
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40000000_S_counter_ORD 97
-#define DT_N_S_soc_S_timers_40000000_S_counter_ORD_STR_SORTABLE 00097
+#define DT_N_S_soc_S_timers_40000000_S_counter_ORD 107
+#define DT_N_S_soc_S_timers_40000000_S_counter_ORD_STR_SORTABLE 00107
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40000000_S_counter_REQUIRES_ORDS \
-	96, /* /soc/timers@40000000 */
+	106, /* /soc/timers@40000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40000000_S_counter_SUPPORTS_ORDS /* nothing */
@@ -16906,12 +18224,12 @@
 #define DT_N_S_soc_S_timers_40000000_S_pwm_HASH EPAdjmCelZ_p_2x7j2JfW0691g5_Ul9BLhqJG9tnJMk
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40000000_S_pwm_ORD 98
-#define DT_N_S_soc_S_timers_40000000_S_pwm_ORD_STR_SORTABLE 00098
+#define DT_N_S_soc_S_timers_40000000_S_pwm_ORD 108
+#define DT_N_S_soc_S_timers_40000000_S_pwm_ORD_STR_SORTABLE 00108
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40000000_S_pwm_REQUIRES_ORDS \
-	96, /* /soc/timers@40000000 */
+	106, /* /soc/timers@40000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40000000_S_pwm_SUPPORTS_ORDS /* nothing */
@@ -17033,12 +18351,12 @@
 #define DT_N_S_soc_S_timers_40000000_S_qdec_HASH xeDccz_QkMBo6l8_wMCsnsC88OsLpoM_UNpiSWf6rWM
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40000000_S_qdec_ORD 99
-#define DT_N_S_soc_S_timers_40000000_S_qdec_ORD_STR_SORTABLE 00099
+#define DT_N_S_soc_S_timers_40000000_S_qdec_ORD 109
+#define DT_N_S_soc_S_timers_40000000_S_qdec_ORD_STR_SORTABLE 00109
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40000000_S_qdec_REQUIRES_ORDS \
-	96, /* /soc/timers@40000000 */
+	106, /* /soc/timers@40000000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40000000_S_qdec_SUPPORTS_ORDS /* nothing */
@@ -17171,21 +18489,21 @@
 #define DT_N_S_soc_S_timers_40000400_HASH baeUapzy1gNL2E23NOiz9371NQp1G8KhvyeXIcEPqLk
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40000400_ORD 100
-#define DT_N_S_soc_S_timers_40000400_ORD_STR_SORTABLE 00100
+#define DT_N_S_soc_S_timers_40000400_ORD 110
+#define DT_N_S_soc_S_timers_40000400_ORD_STR_SORTABLE 00110
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40000400_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40000400_SUPPORTS_ORDS \
-	101, /* /soc/timers@40000400/counter */ \
-	102, /* /soc/timers@40000400/pwm */ \
-	103, /* /soc/timers@40000400/qdec */
+	111, /* /soc/timers@40000400/counter */ \
+	112, /* /soc/timers@40000400/pwm */ \
+	113, /* /soc/timers@40000400/qdec */
 #define DT_N_NODELABEL_DT_N_S_soc_S_timers_40000400_IDX_0_C_TOKEN timers3
 
 /* Existence and alternate IDs: */
@@ -17439,12 +18757,12 @@
 #define DT_N_S_soc_S_timers_40000400_S_counter_HASH JNkHbJAdpxqum04dZjR7ujFGNxo62pj2eB31ikv0Phc
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40000400_S_counter_ORD 101
-#define DT_N_S_soc_S_timers_40000400_S_counter_ORD_STR_SORTABLE 00101
+#define DT_N_S_soc_S_timers_40000400_S_counter_ORD 111
+#define DT_N_S_soc_S_timers_40000400_S_counter_ORD_STR_SORTABLE 00111
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40000400_S_counter_REQUIRES_ORDS \
-	100, /* /soc/timers@40000400 */
+	110, /* /soc/timers@40000400 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40000400_S_counter_SUPPORTS_ORDS /* nothing */
@@ -17564,12 +18882,12 @@
 #define DT_N_S_soc_S_timers_40000400_S_pwm_HASH 3XEqw4Q0MqUTTpvQ0Yrht2rVkAAPsKyjdgccEVU8gEE
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40000400_S_pwm_ORD 102
-#define DT_N_S_soc_S_timers_40000400_S_pwm_ORD_STR_SORTABLE 00102
+#define DT_N_S_soc_S_timers_40000400_S_pwm_ORD 112
+#define DT_N_S_soc_S_timers_40000400_S_pwm_ORD_STR_SORTABLE 00112
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40000400_S_pwm_REQUIRES_ORDS \
-	100, /* /soc/timers@40000400 */
+	110, /* /soc/timers@40000400 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40000400_S_pwm_SUPPORTS_ORDS /* nothing */
@@ -17691,12 +19009,12 @@
 #define DT_N_S_soc_S_timers_40000400_S_qdec_HASH XoYaEyYM5OKvrXAYNQJb_KuMBHYcObyudHjfcpXT8_Q
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40000400_S_qdec_ORD 103
-#define DT_N_S_soc_S_timers_40000400_S_qdec_ORD_STR_SORTABLE 00103
+#define DT_N_S_soc_S_timers_40000400_S_qdec_ORD 113
+#define DT_N_S_soc_S_timers_40000400_S_qdec_ORD_STR_SORTABLE 00113
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40000400_S_qdec_REQUIRES_ORDS \
-	100, /* /soc/timers@40000400 */
+	110, /* /soc/timers@40000400 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40000400_S_qdec_SUPPORTS_ORDS /* nothing */
@@ -17829,21 +19147,21 @@
 #define DT_N_S_soc_S_timers_40000800_HASH VTBFi6bYiewunKr1vKL59kMmaq2wTI7eroMWbGtK2dw
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40000800_ORD 104
-#define DT_N_S_soc_S_timers_40000800_ORD_STR_SORTABLE 00104
+#define DT_N_S_soc_S_timers_40000800_ORD 114
+#define DT_N_S_soc_S_timers_40000800_ORD_STR_SORTABLE 00114
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40000800_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40000800_SUPPORTS_ORDS \
-	105, /* /soc/timers@40000800/counter */ \
-	106, /* /soc/timers@40000800/pwm */ \
-	107, /* /soc/timers@40000800/qdec */
+	115, /* /soc/timers@40000800/counter */ \
+	116, /* /soc/timers@40000800/pwm */ \
+	117, /* /soc/timers@40000800/qdec */
 #define DT_N_NODELABEL_DT_N_S_soc_S_timers_40000800_IDX_0_C_TOKEN timers4
 
 /* Existence and alternate IDs: */
@@ -18097,12 +19415,12 @@
 #define DT_N_S_soc_S_timers_40000800_S_counter_HASH It81r5Kkjm8b1AfJHPW0z0jZ9dof3VW5417OU_gyZtc
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40000800_S_counter_ORD 105
-#define DT_N_S_soc_S_timers_40000800_S_counter_ORD_STR_SORTABLE 00105
+#define DT_N_S_soc_S_timers_40000800_S_counter_ORD 115
+#define DT_N_S_soc_S_timers_40000800_S_counter_ORD_STR_SORTABLE 00115
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40000800_S_counter_REQUIRES_ORDS \
-	104, /* /soc/timers@40000800 */
+	114, /* /soc/timers@40000800 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40000800_S_counter_SUPPORTS_ORDS /* nothing */
@@ -18222,12 +19540,12 @@
 #define DT_N_S_soc_S_timers_40000800_S_pwm_HASH rmmRd1gBchFTmlpcPkj2kPN2S9h0o7_bVDPViAglyik
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40000800_S_pwm_ORD 106
-#define DT_N_S_soc_S_timers_40000800_S_pwm_ORD_STR_SORTABLE 00106
+#define DT_N_S_soc_S_timers_40000800_S_pwm_ORD 116
+#define DT_N_S_soc_S_timers_40000800_S_pwm_ORD_STR_SORTABLE 00116
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40000800_S_pwm_REQUIRES_ORDS \
-	104, /* /soc/timers@40000800 */
+	114, /* /soc/timers@40000800 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40000800_S_pwm_SUPPORTS_ORDS /* nothing */
@@ -18349,12 +19667,12 @@
 #define DT_N_S_soc_S_timers_40000800_S_qdec_HASH NyJhopD0plir_yCl3bvK19fzvR7T8hmdf4SgsPGbBRs
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40000800_S_qdec_ORD 107
-#define DT_N_S_soc_S_timers_40000800_S_qdec_ORD_STR_SORTABLE 00107
+#define DT_N_S_soc_S_timers_40000800_S_qdec_ORD 117
+#define DT_N_S_soc_S_timers_40000800_S_qdec_ORD_STR_SORTABLE 00117
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40000800_S_qdec_REQUIRES_ORDS \
-	104, /* /soc/timers@40000800 */
+	114, /* /soc/timers@40000800 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40000800_S_qdec_SUPPORTS_ORDS /* nothing */
@@ -18487,19 +19805,19 @@
 #define DT_N_S_soc_S_timers_40001000_HASH Nsz_iy2H8UvqHZMouFTv3bvFrOuL3LyjaTTN24v0eBQ
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40001000_ORD 108
-#define DT_N_S_soc_S_timers_40001000_ORD_STR_SORTABLE 00108
+#define DT_N_S_soc_S_timers_40001000_ORD 118
+#define DT_N_S_soc_S_timers_40001000_ORD_STR_SORTABLE 00118
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40001000_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40001000_SUPPORTS_ORDS \
-	109, /* /soc/timers@40001000/counter */
+	119, /* /soc/timers@40001000/counter */
 #define DT_N_NODELABEL_DT_N_S_soc_S_timers_40001000_IDX_0_C_TOKEN timers6
 
 /* Existence and alternate IDs: */
@@ -18753,12 +20071,12 @@
 #define DT_N_S_soc_S_timers_40001000_S_counter_HASH kRqNwCO_GFQ9B_IU80aWEsZniZ2xLsueygEKHK_oRqE
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40001000_S_counter_ORD 109
-#define DT_N_S_soc_S_timers_40001000_S_counter_ORD_STR_SORTABLE 00109
+#define DT_N_S_soc_S_timers_40001000_S_counter_ORD 119
+#define DT_N_S_soc_S_timers_40001000_S_counter_ORD_STR_SORTABLE 00119
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40001000_S_counter_REQUIRES_ORDS \
-	108, /* /soc/timers@40001000 */
+	118, /* /soc/timers@40001000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40001000_S_counter_SUPPORTS_ORDS /* nothing */
@@ -18878,19 +20196,19 @@
 #define DT_N_S_soc_S_timers_40001400_HASH NWGZgzDJgqZSuO0DPWROIlkjRWjN3_VzkmbGsEAbECw
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40001400_ORD 110
-#define DT_N_S_soc_S_timers_40001400_ORD_STR_SORTABLE 00110
+#define DT_N_S_soc_S_timers_40001400_ORD 120
+#define DT_N_S_soc_S_timers_40001400_ORD_STR_SORTABLE 00120
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40001400_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40001400_SUPPORTS_ORDS \
-	111, /* /soc/timers@40001400/counter */
+	121, /* /soc/timers@40001400/counter */
 #define DT_N_NODELABEL_DT_N_S_soc_S_timers_40001400_IDX_0_C_TOKEN timers7
 
 /* Existence and alternate IDs: */
@@ -19144,12 +20462,12 @@
 #define DT_N_S_soc_S_timers_40001400_S_counter_HASH yUMrsaqgcXElOUnLnHc7vIdLGcToiUBEnmAPHwvJ0BA
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40001400_S_counter_ORD 111
-#define DT_N_S_soc_S_timers_40001400_S_counter_ORD_STR_SORTABLE 00111
+#define DT_N_S_soc_S_timers_40001400_S_counter_ORD 121
+#define DT_N_S_soc_S_timers_40001400_S_counter_ORD_STR_SORTABLE 00121
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40001400_S_counter_REQUIRES_ORDS \
-	110, /* /soc/timers@40001400 */
+	120, /* /soc/timers@40001400 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40001400_S_counter_SUPPORTS_ORDS /* nothing */
@@ -19269,21 +20587,21 @@
 #define DT_N_S_soc_S_timers_40012c00_HASH 3LegaBe_XYAmus4r7JdPqj5bScAsVFzbsAzhohL9Bqc
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40012c00_ORD 112
-#define DT_N_S_soc_S_timers_40012c00_ORD_STR_SORTABLE 00112
+#define DT_N_S_soc_S_timers_40012c00_ORD 122
+#define DT_N_S_soc_S_timers_40012c00_ORD_STR_SORTABLE 00122
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40012c00_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40012c00_SUPPORTS_ORDS \
-	113, /* /soc/timers@40012c00/counter */ \
-	114, /* /soc/timers@40012c00/pwm */ \
-	115, /* /soc/timers@40012c00/qdec */
+	123, /* /soc/timers@40012c00/counter */ \
+	124, /* /soc/timers@40012c00/pwm */ \
+	125, /* /soc/timers@40012c00/qdec */
 #define DT_N_NODELABEL_DT_N_S_soc_S_timers_40012c00_IDX_0_C_TOKEN timers1
 
 /* Existence and alternate IDs: */
@@ -19612,12 +20930,12 @@
 #define DT_N_S_soc_S_timers_40012c00_S_counter_HASH kIF7VDJJsNJuGIIuZ11LPstYbZBQN94NsUPmNZqCzHg
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40012c00_S_counter_ORD 113
-#define DT_N_S_soc_S_timers_40012c00_S_counter_ORD_STR_SORTABLE 00113
+#define DT_N_S_soc_S_timers_40012c00_S_counter_ORD 123
+#define DT_N_S_soc_S_timers_40012c00_S_counter_ORD_STR_SORTABLE 00123
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40012c00_S_counter_REQUIRES_ORDS \
-	112, /* /soc/timers@40012c00 */
+	122, /* /soc/timers@40012c00 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40012c00_S_counter_SUPPORTS_ORDS /* nothing */
@@ -19737,12 +21055,12 @@
 #define DT_N_S_soc_S_timers_40012c00_S_pwm_HASH g97nbdWpfWs0szJYsIofhjyur31j3pJteaFY2J9NhwY
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40012c00_S_pwm_ORD 114
-#define DT_N_S_soc_S_timers_40012c00_S_pwm_ORD_STR_SORTABLE 00114
+#define DT_N_S_soc_S_timers_40012c00_S_pwm_ORD 124
+#define DT_N_S_soc_S_timers_40012c00_S_pwm_ORD_STR_SORTABLE 00124
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40012c00_S_pwm_REQUIRES_ORDS \
-	112, /* /soc/timers@40012c00 */
+	122, /* /soc/timers@40012c00 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40012c00_S_pwm_SUPPORTS_ORDS /* nothing */
@@ -19864,12 +21182,12 @@
 #define DT_N_S_soc_S_timers_40012c00_S_qdec_HASH qMdLUemeDTQeykyd3YiCtvWbzpMdNSnqnGUKo4PFw_0
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40012c00_S_qdec_ORD 115
-#define DT_N_S_soc_S_timers_40012c00_S_qdec_ORD_STR_SORTABLE 00115
+#define DT_N_S_soc_S_timers_40012c00_S_qdec_ORD 125
+#define DT_N_S_soc_S_timers_40012c00_S_qdec_ORD_STR_SORTABLE 00125
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40012c00_S_qdec_REQUIRES_ORDS \
-	112, /* /soc/timers@40012c00 */
+	122, /* /soc/timers@40012c00 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40012c00_S_qdec_SUPPORTS_ORDS /* nothing */
@@ -20002,21 +21320,21 @@
 #define DT_N_S_soc_S_timers_40013400_HASH FF_euBmA_AoGdsnKOZTe7TyZCUD7Zw41dsQG3AFr1KM
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40013400_ORD 116
-#define DT_N_S_soc_S_timers_40013400_ORD_STR_SORTABLE 00116
+#define DT_N_S_soc_S_timers_40013400_ORD 126
+#define DT_N_S_soc_S_timers_40013400_ORD_STR_SORTABLE 00126
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40013400_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40013400_SUPPORTS_ORDS \
-	117, /* /soc/timers@40013400/counter */ \
-	118, /* /soc/timers@40013400/pwm */ \
-	119, /* /soc/timers@40013400/qdec */
+	127, /* /soc/timers@40013400/counter */ \
+	128, /* /soc/timers@40013400/pwm */ \
+	129, /* /soc/timers@40013400/qdec */
 #define DT_N_NODELABEL_DT_N_S_soc_S_timers_40013400_IDX_0_C_TOKEN timers8
 
 /* Existence and alternate IDs: */
@@ -20345,12 +21663,12 @@
 #define DT_N_S_soc_S_timers_40013400_S_counter_HASH Uq1ZlAm_aEQzTHrsxOMDcKgcF4MMnupKoZycdaCT7Oc
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40013400_S_counter_ORD 117
-#define DT_N_S_soc_S_timers_40013400_S_counter_ORD_STR_SORTABLE 00117
+#define DT_N_S_soc_S_timers_40013400_S_counter_ORD 127
+#define DT_N_S_soc_S_timers_40013400_S_counter_ORD_STR_SORTABLE 00127
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40013400_S_counter_REQUIRES_ORDS \
-	116, /* /soc/timers@40013400 */
+	126, /* /soc/timers@40013400 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40013400_S_counter_SUPPORTS_ORDS /* nothing */
@@ -20470,12 +21788,12 @@
 #define DT_N_S_soc_S_timers_40013400_S_pwm_HASH _RxktOOKFZWf2oilmHATi7Qrz3qCO_0xGy1qTQJh3SE
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40013400_S_pwm_ORD 118
-#define DT_N_S_soc_S_timers_40013400_S_pwm_ORD_STR_SORTABLE 00118
+#define DT_N_S_soc_S_timers_40013400_S_pwm_ORD 128
+#define DT_N_S_soc_S_timers_40013400_S_pwm_ORD_STR_SORTABLE 00128
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40013400_S_pwm_REQUIRES_ORDS \
-	116, /* /soc/timers@40013400 */
+	126, /* /soc/timers@40013400 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40013400_S_pwm_SUPPORTS_ORDS /* nothing */
@@ -20597,12 +21915,12 @@
 #define DT_N_S_soc_S_timers_40013400_S_qdec_HASH BFDRq_VhlZoMiQzn4wkHhwfPzJOfS8CeuuJpL42mkT8
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40013400_S_qdec_ORD 119
-#define DT_N_S_soc_S_timers_40013400_S_qdec_ORD_STR_SORTABLE 00119
+#define DT_N_S_soc_S_timers_40013400_S_qdec_ORD 129
+#define DT_N_S_soc_S_timers_40013400_S_qdec_ORD_STR_SORTABLE 00129
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40013400_S_qdec_REQUIRES_ORDS \
-	116, /* /soc/timers@40013400 */
+	126, /* /soc/timers@40013400 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40013400_S_qdec_SUPPORTS_ORDS /* nothing */
@@ -20735,20 +22053,20 @@
 #define DT_N_S_soc_S_timers_40014000_HASH lq5p3vgPpp0Pc1e97jH3shzpysrGZocBMMy1grfenUs
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40014000_ORD 120
-#define DT_N_S_soc_S_timers_40014000_ORD_STR_SORTABLE 00120
+#define DT_N_S_soc_S_timers_40014000_ORD 130
+#define DT_N_S_soc_S_timers_40014000_ORD_STR_SORTABLE 00130
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40014000_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40014000_SUPPORTS_ORDS \
-	121, /* /soc/timers@40014000/counter */ \
-	122, /* /soc/timers@40014000/pwm */
+	131, /* /soc/timers@40014000/counter */ \
+	132, /* /soc/timers@40014000/pwm */
 #define DT_N_NODELABEL_DT_N_S_soc_S_timers_40014000_IDX_0_C_TOKEN timers15
 
 /* Existence and alternate IDs: */
@@ -21002,12 +22320,12 @@
 #define DT_N_S_soc_S_timers_40014000_S_counter_HASH HTxmpxrEMdGrjqKzwYEQ3Db8lHf9V4eSc5b5awosPW0
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40014000_S_counter_ORD 121
-#define DT_N_S_soc_S_timers_40014000_S_counter_ORD_STR_SORTABLE 00121
+#define DT_N_S_soc_S_timers_40014000_S_counter_ORD 131
+#define DT_N_S_soc_S_timers_40014000_S_counter_ORD_STR_SORTABLE 00131
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40014000_S_counter_REQUIRES_ORDS \
-	120, /* /soc/timers@40014000 */
+	130, /* /soc/timers@40014000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40014000_S_counter_SUPPORTS_ORDS /* nothing */
@@ -21127,12 +22445,12 @@
 #define DT_N_S_soc_S_timers_40014000_S_pwm_HASH kSLo0yu1rvkKjWd1KPNaOZTkLqT1fXRh8ItGZQcov88
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40014000_S_pwm_ORD 122
-#define DT_N_S_soc_S_timers_40014000_S_pwm_ORD_STR_SORTABLE 00122
+#define DT_N_S_soc_S_timers_40014000_S_pwm_ORD 132
+#define DT_N_S_soc_S_timers_40014000_S_pwm_ORD_STR_SORTABLE 00132
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40014000_S_pwm_REQUIRES_ORDS \
-	120, /* /soc/timers@40014000 */
+	130, /* /soc/timers@40014000 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40014000_S_pwm_SUPPORTS_ORDS /* nothing */
@@ -21254,20 +22572,20 @@
 #define DT_N_S_soc_S_timers_40014400_HASH LhbzUUvofdpe9RJBdWKw1tw8MqV4XObGHJe29iNM0Lc
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40014400_ORD 123
-#define DT_N_S_soc_S_timers_40014400_ORD_STR_SORTABLE 00123
+#define DT_N_S_soc_S_timers_40014400_ORD 133
+#define DT_N_S_soc_S_timers_40014400_ORD_STR_SORTABLE 00133
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40014400_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40014400_SUPPORTS_ORDS \
-	124, /* /soc/timers@40014400/counter */ \
-	125, /* /soc/timers@40014400/pwm */
+	134, /* /soc/timers@40014400/counter */ \
+	135, /* /soc/timers@40014400/pwm */
 #define DT_N_NODELABEL_DT_N_S_soc_S_timers_40014400_IDX_0_C_TOKEN timers16
 
 /* Existence and alternate IDs: */
@@ -21521,12 +22839,12 @@
 #define DT_N_S_soc_S_timers_40014400_S_counter_HASH p37X7wit0iPn8X9v8y4Gj2t07AN6oeaaeHeLb6OojSE
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40014400_S_counter_ORD 124
-#define DT_N_S_soc_S_timers_40014400_S_counter_ORD_STR_SORTABLE 00124
+#define DT_N_S_soc_S_timers_40014400_S_counter_ORD 134
+#define DT_N_S_soc_S_timers_40014400_S_counter_ORD_STR_SORTABLE 00134
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40014400_S_counter_REQUIRES_ORDS \
-	123, /* /soc/timers@40014400 */
+	133, /* /soc/timers@40014400 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40014400_S_counter_SUPPORTS_ORDS /* nothing */
@@ -21646,12 +22964,12 @@
 #define DT_N_S_soc_S_timers_40014400_S_pwm_HASH qSncIfFrKmBeFCfySGntGi5dvRM62NXtfq0Z60Th_Tw
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40014400_S_pwm_ORD 125
-#define DT_N_S_soc_S_timers_40014400_S_pwm_ORD_STR_SORTABLE 00125
+#define DT_N_S_soc_S_timers_40014400_S_pwm_ORD 135
+#define DT_N_S_soc_S_timers_40014400_S_pwm_ORD_STR_SORTABLE 00135
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40014400_S_pwm_REQUIRES_ORDS \
-	123, /* /soc/timers@40014400 */
+	133, /* /soc/timers@40014400 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40014400_S_pwm_SUPPORTS_ORDS /* nothing */
@@ -21773,20 +23091,20 @@
 #define DT_N_S_soc_S_timers_40014800_HASH HFfK32JNDgTzZmhucfswXs63t4LSBAvBFi__WAnpexw
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40014800_ORD 126
-#define DT_N_S_soc_S_timers_40014800_ORD_STR_SORTABLE 00126
+#define DT_N_S_soc_S_timers_40014800_ORD 136
+#define DT_N_S_soc_S_timers_40014800_ORD_STR_SORTABLE 00136
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40014800_REQUIRES_ORDS \
 	3, /* /soc */ \
 	4, /* /soc/interrupt-controller@e000e100 */ \
 	8, /* /soc/rcc@40021000 */ \
-	51, /* /soc/rcc@40021000/reset-controller */
+	57, /* /soc/rcc@40021000/reset-controller */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40014800_SUPPORTS_ORDS \
-	127, /* /soc/timers@40014800/counter */ \
-	128, /* /soc/timers@40014800/pwm */
+	137, /* /soc/timers@40014800/counter */ \
+	138, /* /soc/timers@40014800/pwm */
 #define DT_N_NODELABEL_DT_N_S_soc_S_timers_40014800_IDX_0_C_TOKEN timers17
 
 /* Existence and alternate IDs: */
@@ -22040,12 +23358,12 @@
 #define DT_N_S_soc_S_timers_40014800_S_counter_HASH S6y2pTOmJHjQSdFjECAm7CIldgBp6UkB1xRx45LXe9E
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40014800_S_counter_ORD 127
-#define DT_N_S_soc_S_timers_40014800_S_counter_ORD_STR_SORTABLE 00127
+#define DT_N_S_soc_S_timers_40014800_S_counter_ORD 137
+#define DT_N_S_soc_S_timers_40014800_S_counter_ORD_STR_SORTABLE 00137
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40014800_S_counter_REQUIRES_ORDS \
-	126, /* /soc/timers@40014800 */
+	136, /* /soc/timers@40014800 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40014800_S_counter_SUPPORTS_ORDS /* nothing */
@@ -22165,12 +23483,12 @@
 #define DT_N_S_soc_S_timers_40014800_S_pwm_HASH pP_vpmBmH6Uc99dxi1iL0vcGxl00Y6rTzAdbQLvVodY
 
 /* Node's dependency ordinal: */
-#define DT_N_S_soc_S_timers_40014800_S_pwm_ORD 128
-#define DT_N_S_soc_S_timers_40014800_S_pwm_ORD_STR_SORTABLE 00128
+#define DT_N_S_soc_S_timers_40014800_S_pwm_ORD 138
+#define DT_N_S_soc_S_timers_40014800_S_pwm_ORD_STR_SORTABLE 00138
 
 /* Ordinals for what this node depends on directly: */
 #define DT_N_S_soc_S_timers_40014800_S_pwm_REQUIRES_ORDS \
-	126, /* /soc/timers@40014800 */
+	136, /* /soc/timers@40014800 */
 
 /* Ordinals for what depends directly on this node: */
 #define DT_N_S_soc_S_timers_40014800_S_pwm_SUPPORTS_ORDS /* nothing */
@@ -22252,6 +23570,8 @@
 #define DT_CHOSEN_zephyr_entropy_EXISTS          1
 #define DT_CHOSEN_zephyr_flash_controller        DT_N_S_soc_S_flash_controller_40022000
 #define DT_CHOSEN_zephyr_flash_controller_EXISTS 1
+#define DT_CHOSEN_zephyr_canbus                  DT_N_S_soc_S_can_40006400
+#define DT_CHOSEN_zephyr_canbus_EXISTS           1
 #define DT_CHOSEN_zephyr_console                 DT_N_S_soc_S_serial_40004800
 #define DT_CHOSEN_zephyr_console_EXISTS          1
 #define DT_CHOSEN_zephyr_shell_uart              DT_N_S_soc_S_serial_40004800
@@ -22262,10 +23582,10 @@
 #define DT_CHOSEN_zephyr_flash_EXISTS            1
 
 /* Macros for iterating over all nodes and enabled nodes */
-#define DT_FOREACH_HELPER(fn) fn(DT_N) fn(DT_N_S_chosen) fn(DT_N_S_aliases) fn(DT_N_S_soc) fn(DT_N_S_soc_S_interrupt_controller_e000e100) fn(DT_N_S_soc_S_timer_e000e010) fn(DT_N_S_soc_S_adc_50000000) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100) fn(DT_N_S_soc_S_dac_50000800) fn(DT_N_S_soc_S_dac_50001000) fn(DT_N_S_soc_S_flash_controller_40022000) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7000) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca) fn(DT_N_S_soc_S_rcc_40021000) fn(DT_N_S_soc_S_rcc_40021000_S_reset_controller) fn(DT_N_S_soc_S_interrupt_controller_40010400) fn(DT_N_S_soc_S_pin_controller_48000000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10) fn(DT_N_S_soc_S_serial_40013800) fn(DT_N_S_soc_S_serial_40004400) fn(DT_N_S_soc_S_serial_40004800) fn(DT_N_S_soc_S_serial_40004c00) fn(DT_N_S_soc_S_serial_40008000) fn(DT_N_S_soc_S_watchdog_40003000) fn(DT_N_S_soc_S_watchdog_40002c00) fn(DT_N_S_soc_S_i2c_40005400) fn(DT_N_S_soc_S_i2c_40005800) fn(DT_N_S_soc_S_i2c_40007800) fn(DT_N_S_soc_S_spi_40013000) fn(DT_N_S_soc_S_spi_40013000_S_as5047d_0) fn(DT_N_S_soc_S_spi_40003800) fn(DT_N_S_soc_S_spi_40003c00) fn(DT_N_S_soc_S_can_40006400) fn(DT_N_S_soc_S_timers_40007c00) fn(DT_N_S_soc_S_timers_40012c00) fn(DT_N_S_soc_S_timers_40012c00_S_pwm) fn(DT_N_S_soc_S_timers_40012c00_S_counter) fn(DT_N_S_soc_S_timers_40012c00_S_qdec) fn(DT_N_S_soc_S_timers_40000000) fn(DT_N_S_soc_S_timers_40000000_S_counter) fn(DT_N_S_soc_S_timers_40000000_S_pwm) fn(DT_N_S_soc_S_timers_40000000_S_qdec) fn(DT_N_S_soc_S_timers_40000400) fn(DT_N_S_soc_S_timers_40000400_S_counter) fn(DT_N_S_soc_S_timers_40000400_S_pwm) fn(DT_N_S_soc_S_timers_40000400_S_qdec) fn(DT_N_S_soc_S_timers_40000800) fn(DT_N_S_soc_S_timers_40000800_S_counter) fn(DT_N_S_soc_S_timers_40000800_S_pwm) fn(DT_N_S_soc_S_timers_40000800_S_qdec) fn(DT_N_S_soc_S_timers_40001000) fn(DT_N_S_soc_S_timers_40001000_S_counter) fn(DT_N_S_soc_S_timers_40001400) fn(DT_N_S_soc_S_timers_40001400_S_counter) fn(DT_N_S_soc_S_timers_40013400) fn(DT_N_S_soc_S_timers_40013400_S_pwm) fn(DT_N_S_soc_S_timers_40013400_S_counter) fn(DT_N_S_soc_S_timers_40013400_S_qdec) fn(DT_N_S_soc_S_timers_40014000) fn(DT_N_S_soc_S_timers_40014000_S_pwm) fn(DT_N_S_soc_S_timers_40014000_S_counter) fn(DT_N_S_soc_S_timers_40014400) fn(DT_N_S_soc_S_timers_40014400_S_pwm) fn(DT_N_S_soc_S_timers_40014400_S_counter) fn(DT_N_S_soc_S_timers_40014800) fn(DT_N_S_soc_S_timers_40014800_S_pwm) fn(DT_N_S_soc_S_timers_40014800_S_counter) fn(DT_N_S_soc_S_rtc_40002800) fn(DT_N_S_soc_S_rng_50060800) fn(DT_N_S_soc_S_usb_40005c00) fn(DT_N_S_soc_S_dma_40020000) fn(DT_N_S_soc_S_dma_40020400) fn(DT_N_S_soc_S_dmamux_40020800) fn(DT_N_S_soc_S_ucpd_4000a000) fn(DT_N_S_soc_S_sai1_40015400) fn(DT_N_S_soc_S_sai1_40015400_S_sai1a_40015404) fn(DT_N_S_soc_S_sai1_40015400_S_sai1b_40015424) fn(DT_N_S_soc_S_opamp1_40010300) fn(DT_N_S_soc_S_opamp2_40010304) fn(DT_N_S_soc_S_opamp3_40010308) fn(DT_N_S_soc_S_comparator_40010200) fn(DT_N_S_soc_S_comparator_40010204) fn(DT_N_S_soc_S_comparator_40010208) fn(DT_N_S_soc_S_comparator_4001020c) fn(DT_N_S_soc_S_crc_40023000) fn(DT_N_S_cpus) fn(DT_N_S_cpus_S_cpu_0) fn(DT_N_S_cpus_S_power_states) fn(DT_N_S_cpus_S_power_states_S_state0) fn(DT_N_S_cpus_S_power_states_S_state1) fn(DT_N_S_memory_20000000) fn(DT_N_S_clocks) fn(DT_N_S_clocks_S_clk_hse) fn(DT_N_S_clocks_S_clk_hsi) fn(DT_N_S_clocks_S_clk_hsi48) fn(DT_N_S_clocks_S_clk_lse) fn(DT_N_S_clocks_S_clk_lsi) fn(DT_N_S_clocks_S_pll) fn(DT_N_S_dietemp) fn(DT_N_S_vref) fn(DT_N_S_vbat) fn(DT_N_S_usbphy) fn(DT_N_S_smbus1) fn(DT_N_S_smbus2) fn(DT_N_S_smbus3) fn(DT_N_S_leds) fn(DT_N_S_leds_S_led_0) fn(DT_N_S_leds_S_led_1)
-#define DT_FOREACH_OKAY_HELPER(fn) fn(DT_N) fn(DT_N_S_chosen) fn(DT_N_S_aliases) fn(DT_N_S_soc) fn(DT_N_S_soc_S_interrupt_controller_e000e100) fn(DT_N_S_soc_S_timer_e000e010) fn(DT_N_S_soc_S_flash_controller_40022000) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca) fn(DT_N_S_soc_S_rcc_40021000) fn(DT_N_S_soc_S_rcc_40021000_S_reset_controller) fn(DT_N_S_soc_S_interrupt_controller_40010400) fn(DT_N_S_soc_S_pin_controller_48000000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10) fn(DT_N_S_soc_S_serial_40004800) fn(DT_N_S_soc_S_spi_40013000) fn(DT_N_S_soc_S_spi_40013000_S_as5047d_0) fn(DT_N_S_cpus) fn(DT_N_S_cpus_S_cpu_0) fn(DT_N_S_cpus_S_power_states) fn(DT_N_S_cpus_S_power_states_S_state0) fn(DT_N_S_cpus_S_power_states_S_state1) fn(DT_N_S_memory_20000000) fn(DT_N_S_clocks) fn(DT_N_S_clocks_S_clk_hse) fn(DT_N_S_clocks_S_pll) fn(DT_N_S_usbphy) fn(DT_N_S_leds) fn(DT_N_S_leds_S_led_0) fn(DT_N_S_leds_S_led_1)
-#define DT_FOREACH_VARGS_HELPER(fn, ...) fn(DT_N, __VA_ARGS__) fn(DT_N_S_chosen, __VA_ARGS__) fn(DT_N_S_aliases, __VA_ARGS__) fn(DT_N_S_soc, __VA_ARGS__) fn(DT_N_S_soc_S_interrupt_controller_e000e100, __VA_ARGS__) fn(DT_N_S_soc_S_timer_e000e010, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, __VA_ARGS__) fn(DT_N_S_soc_S_dac_50000800, __VA_ARGS__) fn(DT_N_S_soc_S_dac_50001000, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7000, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca, __VA_ARGS__) fn(DT_N_S_soc_S_rcc_40021000, __VA_ARGS__) fn(DT_N_S_soc_S_rcc_40021000_S_reset_controller, __VA_ARGS__) fn(DT_N_S_soc_S_interrupt_controller_40010400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40013800, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40004400, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40004800, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40004c00, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40008000, __VA_ARGS__) fn(DT_N_S_soc_S_watchdog_40003000, __VA_ARGS__) fn(DT_N_S_soc_S_watchdog_40002c00, __VA_ARGS__) fn(DT_N_S_soc_S_i2c_40005400, __VA_ARGS__) fn(DT_N_S_soc_S_i2c_40005800, __VA_ARGS__) fn(DT_N_S_soc_S_i2c_40007800, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40013000, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40013000_S_as5047d_0, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40003800, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40003c00, __VA_ARGS__) fn(DT_N_S_soc_S_can_40006400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40007c00, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40012c00, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40012c00_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40012c00_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40012c00_S_qdec, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000000, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000000_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000000_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000000_S_qdec, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000400_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000400_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000400_S_qdec, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000800, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000800_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000800_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000800_S_qdec, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40001000, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40001000_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40001400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40001400_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40013400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40013400_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40013400_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40013400_S_qdec, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014000, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014000_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014000_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014400_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014400_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014800, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014800_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014800_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_rtc_40002800, __VA_ARGS__) fn(DT_N_S_soc_S_rng_50060800, __VA_ARGS__) fn(DT_N_S_soc_S_usb_40005c00, __VA_ARGS__) fn(DT_N_S_soc_S_dma_40020000, __VA_ARGS__) fn(DT_N_S_soc_S_dma_40020400, __VA_ARGS__) fn(DT_N_S_soc_S_dmamux_40020800, __VA_ARGS__) fn(DT_N_S_soc_S_ucpd_4000a000, __VA_ARGS__) fn(DT_N_S_soc_S_sai1_40015400, __VA_ARGS__) fn(DT_N_S_soc_S_sai1_40015400_S_sai1a_40015404, __VA_ARGS__) fn(DT_N_S_soc_S_sai1_40015400_S_sai1b_40015424, __VA_ARGS__) fn(DT_N_S_soc_S_opamp1_40010300, __VA_ARGS__) fn(DT_N_S_soc_S_opamp2_40010304, __VA_ARGS__) fn(DT_N_S_soc_S_opamp3_40010308, __VA_ARGS__) fn(DT_N_S_soc_S_comparator_40010200, __VA_ARGS__) fn(DT_N_S_soc_S_comparator_40010204, __VA_ARGS__) fn(DT_N_S_soc_S_comparator_40010208, __VA_ARGS__) fn(DT_N_S_soc_S_comparator_4001020c, __VA_ARGS__) fn(DT_N_S_soc_S_crc_40023000, __VA_ARGS__) fn(DT_N_S_cpus, __VA_ARGS__) fn(DT_N_S_cpus_S_cpu_0, __VA_ARGS__) fn(DT_N_S_cpus_S_power_states, __VA_ARGS__) fn(DT_N_S_cpus_S_power_states_S_state0, __VA_ARGS__) fn(DT_N_S_cpus_S_power_states_S_state1, __VA_ARGS__) fn(DT_N_S_memory_20000000, __VA_ARGS__) fn(DT_N_S_clocks, __VA_ARGS__) fn(DT_N_S_clocks_S_clk_hse, __VA_ARGS__) fn(DT_N_S_clocks_S_clk_hsi, __VA_ARGS__) fn(DT_N_S_clocks_S_clk_hsi48, __VA_ARGS__) fn(DT_N_S_clocks_S_clk_lse, __VA_ARGS__) fn(DT_N_S_clocks_S_clk_lsi, __VA_ARGS__) fn(DT_N_S_clocks_S_pll, __VA_ARGS__) fn(DT_N_S_dietemp, __VA_ARGS__) fn(DT_N_S_vref, __VA_ARGS__) fn(DT_N_S_vbat, __VA_ARGS__) fn(DT_N_S_usbphy, __VA_ARGS__) fn(DT_N_S_smbus1, __VA_ARGS__) fn(DT_N_S_smbus2, __VA_ARGS__) fn(DT_N_S_smbus3, __VA_ARGS__) fn(DT_N_S_leds, __VA_ARGS__) fn(DT_N_S_leds_S_led_0, __VA_ARGS__) fn(DT_N_S_leds_S_led_1, __VA_ARGS__)
-#define DT_FOREACH_OKAY_VARGS_HELPER(fn, ...) fn(DT_N, __VA_ARGS__) fn(DT_N_S_chosen, __VA_ARGS__) fn(DT_N_S_aliases, __VA_ARGS__) fn(DT_N_S_soc, __VA_ARGS__) fn(DT_N_S_soc_S_interrupt_controller_e000e100, __VA_ARGS__) fn(DT_N_S_soc_S_timer_e000e010, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca, __VA_ARGS__) fn(DT_N_S_soc_S_rcc_40021000, __VA_ARGS__) fn(DT_N_S_soc_S_rcc_40021000_S_reset_controller, __VA_ARGS__) fn(DT_N_S_soc_S_interrupt_controller_40010400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40004800, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40013000, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40013000_S_as5047d_0, __VA_ARGS__) fn(DT_N_S_cpus, __VA_ARGS__) fn(DT_N_S_cpus_S_cpu_0, __VA_ARGS__) fn(DT_N_S_cpus_S_power_states, __VA_ARGS__) fn(DT_N_S_cpus_S_power_states_S_state0, __VA_ARGS__) fn(DT_N_S_cpus_S_power_states_S_state1, __VA_ARGS__) fn(DT_N_S_memory_20000000, __VA_ARGS__) fn(DT_N_S_clocks, __VA_ARGS__) fn(DT_N_S_clocks_S_clk_hse, __VA_ARGS__) fn(DT_N_S_clocks_S_pll, __VA_ARGS__) fn(DT_N_S_usbphy, __VA_ARGS__) fn(DT_N_S_leds, __VA_ARGS__) fn(DT_N_S_leds_S_led_0, __VA_ARGS__) fn(DT_N_S_leds_S_led_1, __VA_ARGS__)
+#define DT_FOREACH_HELPER(fn) fn(DT_N) fn(DT_N_S_chosen) fn(DT_N_S_aliases) fn(DT_N_S_soc) fn(DT_N_S_soc_S_interrupt_controller_e000e100) fn(DT_N_S_soc_S_timer_e000e010) fn(DT_N_S_soc_S_adc_50000000) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c) fn(DT_N_S_soc_S_dac_50000800) fn(DT_N_S_soc_S_dac_50001000) fn(DT_N_S_soc_S_flash_controller_40022000) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7000) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca) fn(DT_N_S_soc_S_rcc_40021000) fn(DT_N_S_soc_S_rcc_40021000_S_reset_controller) fn(DT_N_S_soc_S_interrupt_controller_40010400) fn(DT_N_S_soc_S_pin_controller_48000000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10) fn(DT_N_S_soc_S_serial_40013800) fn(DT_N_S_soc_S_serial_40004400) fn(DT_N_S_soc_S_serial_40004800) fn(DT_N_S_soc_S_serial_40004c00) fn(DT_N_S_soc_S_serial_40008000) fn(DT_N_S_soc_S_watchdog_40003000) fn(DT_N_S_soc_S_watchdog_40002c00) fn(DT_N_S_soc_S_i2c_40005400) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50) fn(DT_N_S_soc_S_i2c_40005800) fn(DT_N_S_soc_S_i2c_40007800) fn(DT_N_S_soc_S_spi_40013000) fn(DT_N_S_soc_S_spi_40013000_S_as5047d_0) fn(DT_N_S_soc_S_spi_40003800) fn(DT_N_S_soc_S_spi_40003c00) fn(DT_N_S_soc_S_can_40006400) fn(DT_N_S_soc_S_timers_40007c00) fn(DT_N_S_soc_S_timers_40012c00) fn(DT_N_S_soc_S_timers_40012c00_S_pwm) fn(DT_N_S_soc_S_timers_40012c00_S_counter) fn(DT_N_S_soc_S_timers_40012c00_S_qdec) fn(DT_N_S_soc_S_timers_40000000) fn(DT_N_S_soc_S_timers_40000000_S_counter) fn(DT_N_S_soc_S_timers_40000000_S_pwm) fn(DT_N_S_soc_S_timers_40000000_S_qdec) fn(DT_N_S_soc_S_timers_40000400) fn(DT_N_S_soc_S_timers_40000400_S_counter) fn(DT_N_S_soc_S_timers_40000400_S_pwm) fn(DT_N_S_soc_S_timers_40000400_S_qdec) fn(DT_N_S_soc_S_timers_40000800) fn(DT_N_S_soc_S_timers_40000800_S_counter) fn(DT_N_S_soc_S_timers_40000800_S_pwm) fn(DT_N_S_soc_S_timers_40000800_S_qdec) fn(DT_N_S_soc_S_timers_40001000) fn(DT_N_S_soc_S_timers_40001000_S_counter) fn(DT_N_S_soc_S_timers_40001400) fn(DT_N_S_soc_S_timers_40001400_S_counter) fn(DT_N_S_soc_S_timers_40013400) fn(DT_N_S_soc_S_timers_40013400_S_pwm) fn(DT_N_S_soc_S_timers_40013400_S_counter) fn(DT_N_S_soc_S_timers_40013400_S_qdec) fn(DT_N_S_soc_S_timers_40014000) fn(DT_N_S_soc_S_timers_40014000_S_pwm) fn(DT_N_S_soc_S_timers_40014000_S_counter) fn(DT_N_S_soc_S_timers_40014400) fn(DT_N_S_soc_S_timers_40014400_S_pwm) fn(DT_N_S_soc_S_timers_40014400_S_counter) fn(DT_N_S_soc_S_timers_40014800) fn(DT_N_S_soc_S_timers_40014800_S_pwm) fn(DT_N_S_soc_S_timers_40014800_S_counter) fn(DT_N_S_soc_S_rtc_40002800) fn(DT_N_S_soc_S_rng_50060800) fn(DT_N_S_soc_S_usb_40005c00) fn(DT_N_S_soc_S_dma_40020000) fn(DT_N_S_soc_S_dma_40020400) fn(DT_N_S_soc_S_dmamux_40020800) fn(DT_N_S_soc_S_ucpd_4000a000) fn(DT_N_S_soc_S_sai1_40015400) fn(DT_N_S_soc_S_sai1_40015400_S_sai1a_40015404) fn(DT_N_S_soc_S_sai1_40015400_S_sai1b_40015424) fn(DT_N_S_soc_S_opamp1_40010300) fn(DT_N_S_soc_S_opamp2_40010304) fn(DT_N_S_soc_S_opamp3_40010308) fn(DT_N_S_soc_S_comparator_40010200) fn(DT_N_S_soc_S_comparator_40010204) fn(DT_N_S_soc_S_comparator_40010208) fn(DT_N_S_soc_S_comparator_4001020c) fn(DT_N_S_soc_S_crc_40023000) fn(DT_N_S_cpus) fn(DT_N_S_cpus_S_cpu_0) fn(DT_N_S_cpus_S_power_states) fn(DT_N_S_cpus_S_power_states_S_state0) fn(DT_N_S_cpus_S_power_states_S_state1) fn(DT_N_S_memory_20000000) fn(DT_N_S_clocks) fn(DT_N_S_clocks_S_clk_hse) fn(DT_N_S_clocks_S_clk_hsi) fn(DT_N_S_clocks_S_clk_hsi48) fn(DT_N_S_clocks_S_clk_lse) fn(DT_N_S_clocks_S_clk_lsi) fn(DT_N_S_clocks_S_pll) fn(DT_N_S_dietemp) fn(DT_N_S_vref) fn(DT_N_S_vbat) fn(DT_N_S_usbphy) fn(DT_N_S_smbus1) fn(DT_N_S_smbus2) fn(DT_N_S_smbus3) fn(DT_N_S_leds) fn(DT_N_S_leds_S_led_0) fn(DT_N_S_leds_S_led_1) fn(DT_N_S_zephyr_user)
+#define DT_FOREACH_OKAY_HELPER(fn) fn(DT_N) fn(DT_N_S_chosen) fn(DT_N_S_aliases) fn(DT_N_S_soc) fn(DT_N_S_soc_S_interrupt_controller_e000e100) fn(DT_N_S_soc_S_timer_e000e010) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c) fn(DT_N_S_soc_S_flash_controller_40022000) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca) fn(DT_N_S_soc_S_rcc_40021000) fn(DT_N_S_soc_S_rcc_40021000_S_reset_controller) fn(DT_N_S_soc_S_interrupt_controller_40010400) fn(DT_N_S_soc_S_pin_controller_48000000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10) fn(DT_N_S_soc_S_serial_40004800) fn(DT_N_S_soc_S_i2c_40005400) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50) fn(DT_N_S_soc_S_spi_40013000) fn(DT_N_S_soc_S_spi_40013000_S_as5047d_0) fn(DT_N_S_soc_S_can_40006400) fn(DT_N_S_cpus) fn(DT_N_S_cpus_S_cpu_0) fn(DT_N_S_cpus_S_power_states) fn(DT_N_S_cpus_S_power_states_S_state0) fn(DT_N_S_cpus_S_power_states_S_state1) fn(DT_N_S_memory_20000000) fn(DT_N_S_clocks) fn(DT_N_S_clocks_S_clk_hse) fn(DT_N_S_clocks_S_pll) fn(DT_N_S_usbphy) fn(DT_N_S_leds) fn(DT_N_S_leds_S_led_0) fn(DT_N_S_leds_S_led_1) fn(DT_N_S_zephyr_user)
+#define DT_FOREACH_VARGS_HELPER(fn, ...) fn(DT_N, __VA_ARGS__) fn(DT_N_S_chosen, __VA_ARGS__) fn(DT_N_S_aliases, __VA_ARGS__) fn(DT_N_S_soc, __VA_ARGS__) fn(DT_N_S_soc_S_interrupt_controller_e000e100, __VA_ARGS__) fn(DT_N_S_soc_S_timer_e000e010, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, __VA_ARGS__) fn(DT_N_S_soc_S_dac_50000800, __VA_ARGS__) fn(DT_N_S_soc_S_dac_50001000, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7000, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca, __VA_ARGS__) fn(DT_N_S_soc_S_rcc_40021000, __VA_ARGS__) fn(DT_N_S_soc_S_rcc_40021000_S_reset_controller, __VA_ARGS__) fn(DT_N_S_soc_S_interrupt_controller_40010400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40013800, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40004400, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40004800, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40004c00, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40008000, __VA_ARGS__) fn(DT_N_S_soc_S_watchdog_40003000, __VA_ARGS__) fn(DT_N_S_soc_S_watchdog_40002c00, __VA_ARGS__) fn(DT_N_S_soc_S_i2c_40005400, __VA_ARGS__) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, __VA_ARGS__) fn(DT_N_S_soc_S_i2c_40005800, __VA_ARGS__) fn(DT_N_S_soc_S_i2c_40007800, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40013000, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40013000_S_as5047d_0, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40003800, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40003c00, __VA_ARGS__) fn(DT_N_S_soc_S_can_40006400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40007c00, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40012c00, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40012c00_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40012c00_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40012c00_S_qdec, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000000, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000000_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000000_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000000_S_qdec, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000400_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000400_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000400_S_qdec, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000800, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000800_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000800_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40000800_S_qdec, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40001000, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40001000_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40001400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40001400_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40013400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40013400_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40013400_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40013400_S_qdec, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014000, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014000_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014000_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014400, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014400_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014400_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014800, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014800_S_pwm, __VA_ARGS__) fn(DT_N_S_soc_S_timers_40014800_S_counter, __VA_ARGS__) fn(DT_N_S_soc_S_rtc_40002800, __VA_ARGS__) fn(DT_N_S_soc_S_rng_50060800, __VA_ARGS__) fn(DT_N_S_soc_S_usb_40005c00, __VA_ARGS__) fn(DT_N_S_soc_S_dma_40020000, __VA_ARGS__) fn(DT_N_S_soc_S_dma_40020400, __VA_ARGS__) fn(DT_N_S_soc_S_dmamux_40020800, __VA_ARGS__) fn(DT_N_S_soc_S_ucpd_4000a000, __VA_ARGS__) fn(DT_N_S_soc_S_sai1_40015400, __VA_ARGS__) fn(DT_N_S_soc_S_sai1_40015400_S_sai1a_40015404, __VA_ARGS__) fn(DT_N_S_soc_S_sai1_40015400_S_sai1b_40015424, __VA_ARGS__) fn(DT_N_S_soc_S_opamp1_40010300, __VA_ARGS__) fn(DT_N_S_soc_S_opamp2_40010304, __VA_ARGS__) fn(DT_N_S_soc_S_opamp3_40010308, __VA_ARGS__) fn(DT_N_S_soc_S_comparator_40010200, __VA_ARGS__) fn(DT_N_S_soc_S_comparator_40010204, __VA_ARGS__) fn(DT_N_S_soc_S_comparator_40010208, __VA_ARGS__) fn(DT_N_S_soc_S_comparator_4001020c, __VA_ARGS__) fn(DT_N_S_soc_S_crc_40023000, __VA_ARGS__) fn(DT_N_S_cpus, __VA_ARGS__) fn(DT_N_S_cpus_S_cpu_0, __VA_ARGS__) fn(DT_N_S_cpus_S_power_states, __VA_ARGS__) fn(DT_N_S_cpus_S_power_states_S_state0, __VA_ARGS__) fn(DT_N_S_cpus_S_power_states_S_state1, __VA_ARGS__) fn(DT_N_S_memory_20000000, __VA_ARGS__) fn(DT_N_S_clocks, __VA_ARGS__) fn(DT_N_S_clocks_S_clk_hse, __VA_ARGS__) fn(DT_N_S_clocks_S_clk_hsi, __VA_ARGS__) fn(DT_N_S_clocks_S_clk_hsi48, __VA_ARGS__) fn(DT_N_S_clocks_S_clk_lse, __VA_ARGS__) fn(DT_N_S_clocks_S_clk_lsi, __VA_ARGS__) fn(DT_N_S_clocks_S_pll, __VA_ARGS__) fn(DT_N_S_dietemp, __VA_ARGS__) fn(DT_N_S_vref, __VA_ARGS__) fn(DT_N_S_vbat, __VA_ARGS__) fn(DT_N_S_usbphy, __VA_ARGS__) fn(DT_N_S_smbus1, __VA_ARGS__) fn(DT_N_S_smbus2, __VA_ARGS__) fn(DT_N_S_smbus3, __VA_ARGS__) fn(DT_N_S_leds, __VA_ARGS__) fn(DT_N_S_leds_S_led_0, __VA_ARGS__) fn(DT_N_S_leds_S_led_1, __VA_ARGS__) fn(DT_N_S_zephyr_user, __VA_ARGS__)
+#define DT_FOREACH_OKAY_VARGS_HELPER(fn, ...) fn(DT_N, __VA_ARGS__) fn(DT_N_S_chosen, __VA_ARGS__) fn(DT_N_S_aliases, __VA_ARGS__) fn(DT_N_S_soc, __VA_ARGS__) fn(DT_N_S_soc_S_interrupt_controller_e000e100, __VA_ARGS__) fn(DT_N_S_soc_S_timer_e000e010, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_b, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000000_S_channel_f, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_4, __VA_ARGS__) fn(DT_N_S_soc_S_adc_50000000_S_adc_50000100_S_channel_c, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_8000000, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal1_a8, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_vrefint_aa, __VA_ARGS__) fn(DT_N_S_soc_S_flash_controller_40022000_S_flash_1fff7500_S_nvmem_layout_S_ts_cal2_ca, __VA_ARGS__) fn(DT_N_S_soc_S_rcc_40021000, __VA_ARGS__) fn(DT_N_S_soc_S_rcc_40021000_S_reset_controller, __VA_ARGS__) fn(DT_N_S_soc_S_interrupt_controller_40010400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48000c00, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001000, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001400, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_gpio_48001800, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in15_pb0, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc1_in11_pb12, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in4_pa7, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_adc2_in12_pb2, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_rx_pa11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_fdcan1_tx_pa12, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_scl_pa15, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_i2c1_sda_pb7, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_miso_pb4, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_mosi_pb5, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_spi1_sck_pb3, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_rx_pb11, __VA_ARGS__) fn(DT_N_S_soc_S_pin_controller_48000000_S_usart3_tx_pb10, __VA_ARGS__) fn(DT_N_S_soc_S_serial_40004800, __VA_ARGS__) fn(DT_N_S_soc_S_i2c_40005400, __VA_ARGS__) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40013000, __VA_ARGS__) fn(DT_N_S_soc_S_spi_40013000_S_as5047d_0, __VA_ARGS__) fn(DT_N_S_soc_S_can_40006400, __VA_ARGS__) fn(DT_N_S_cpus, __VA_ARGS__) fn(DT_N_S_cpus_S_cpu_0, __VA_ARGS__) fn(DT_N_S_cpus_S_power_states, __VA_ARGS__) fn(DT_N_S_cpus_S_power_states_S_state0, __VA_ARGS__) fn(DT_N_S_cpus_S_power_states_S_state1, __VA_ARGS__) fn(DT_N_S_memory_20000000, __VA_ARGS__) fn(DT_N_S_clocks, __VA_ARGS__) fn(DT_N_S_clocks_S_clk_hse, __VA_ARGS__) fn(DT_N_S_clocks_S_pll, __VA_ARGS__) fn(DT_N_S_usbphy, __VA_ARGS__) fn(DT_N_S_leds, __VA_ARGS__) fn(DT_N_S_leds_S_led_0, __VA_ARGS__) fn(DT_N_S_leds_S_led_1, __VA_ARGS__) fn(DT_N_S_zephyr_user, __VA_ARGS__)
 
 /*
  * Macros for compatibles with status "okay" nodes
@@ -22289,9 +23609,12 @@
 #define DT_COMPAT_HAS_OKAY_st_stm32_gpio 1
 #define DT_COMPAT_HAS_OKAY_st_stm32_usart 1
 #define DT_COMPAT_HAS_OKAY_st_stm32_uart 1
+#define DT_COMPAT_HAS_OKAY_st_stm32_i2c_v2 1
+#define DT_COMPAT_HAS_OKAY_atmel_at24 1
 #define DT_COMPAT_HAS_OKAY_st_stm32_spi_fifo 1
 #define DT_COMPAT_HAS_OKAY_st_stm32_spi 1
 #define DT_COMPAT_HAS_OKAY_ams_as5047d 1
+#define DT_COMPAT_HAS_OKAY_st_stm32_fdcan 1
 #define DT_COMPAT_HAS_OKAY_arm_cortex_m4f 1
 #define DT_COMPAT_HAS_OKAY_zephyr_power_state 1
 #define DT_COMPAT_HAS_OKAY_zephyr_memory_region 1
@@ -22323,9 +23646,12 @@
 #define DT_N_INST_st_stm32_gpio_NUM_OKAY 7
 #define DT_N_INST_st_stm32_usart_NUM_OKAY 1
 #define DT_N_INST_st_stm32_uart_NUM_OKAY 1
+#define DT_N_INST_st_stm32_i2c_v2_NUM_OKAY 1
+#define DT_N_INST_atmel_at24_NUM_OKAY 1
 #define DT_N_INST_st_stm32_spi_fifo_NUM_OKAY 1
 #define DT_N_INST_st_stm32_spi_NUM_OKAY 1
 #define DT_N_INST_ams_as5047d_NUM_OKAY 1
+#define DT_N_INST_st_stm32_fdcan_NUM_OKAY 1
 #define DT_N_INST_arm_cortex_m4f_NUM_OKAY 1
 #define DT_N_INST_zephyr_power_state_NUM_OKAY 2
 #define DT_N_INST_zephyr_memory_region_NUM_OKAY 1
@@ -22410,6 +23736,14 @@
 #define DT_FOREACH_OKAY_VARGS_st_stm32_uart(fn, ...) fn(DT_N_S_soc_S_serial_40004800, __VA_ARGS__)
 #define DT_FOREACH_OKAY_INST_st_stm32_uart(fn) fn(0)
 #define DT_FOREACH_OKAY_INST_VARGS_st_stm32_uart(fn, ...) fn(0, __VA_ARGS__)
+#define DT_FOREACH_OKAY_st_stm32_i2c_v2(fn) fn(DT_N_S_soc_S_i2c_40005400)
+#define DT_FOREACH_OKAY_VARGS_st_stm32_i2c_v2(fn, ...) fn(DT_N_S_soc_S_i2c_40005400, __VA_ARGS__)
+#define DT_FOREACH_OKAY_INST_st_stm32_i2c_v2(fn) fn(0)
+#define DT_FOREACH_OKAY_INST_VARGS_st_stm32_i2c_v2(fn, ...) fn(0, __VA_ARGS__)
+#define DT_FOREACH_OKAY_atmel_at24(fn) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50)
+#define DT_FOREACH_OKAY_VARGS_atmel_at24(fn, ...) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, __VA_ARGS__)
+#define DT_FOREACH_OKAY_INST_atmel_at24(fn) fn(0)
+#define DT_FOREACH_OKAY_INST_VARGS_atmel_at24(fn, ...) fn(0, __VA_ARGS__)
 #define DT_FOREACH_OKAY_st_stm32_spi_fifo(fn) fn(DT_N_S_soc_S_spi_40013000)
 #define DT_FOREACH_OKAY_VARGS_st_stm32_spi_fifo(fn, ...) fn(DT_N_S_soc_S_spi_40013000, __VA_ARGS__)
 #define DT_FOREACH_OKAY_INST_st_stm32_spi_fifo(fn) fn(0)
@@ -22422,6 +23756,10 @@
 #define DT_FOREACH_OKAY_VARGS_ams_as5047d(fn, ...) fn(DT_N_S_soc_S_spi_40013000_S_as5047d_0, __VA_ARGS__)
 #define DT_FOREACH_OKAY_INST_ams_as5047d(fn) fn(0)
 #define DT_FOREACH_OKAY_INST_VARGS_ams_as5047d(fn, ...) fn(0, __VA_ARGS__)
+#define DT_FOREACH_OKAY_st_stm32_fdcan(fn) fn(DT_N_S_soc_S_can_40006400)
+#define DT_FOREACH_OKAY_VARGS_st_stm32_fdcan(fn, ...) fn(DT_N_S_soc_S_can_40006400, __VA_ARGS__)
+#define DT_FOREACH_OKAY_INST_st_stm32_fdcan(fn) fn(0)
+#define DT_FOREACH_OKAY_INST_VARGS_st_stm32_fdcan(fn, ...) fn(0, __VA_ARGS__)
 #define DT_FOREACH_OKAY_arm_cortex_m4f(fn) fn(DT_N_S_cpus_S_cpu_0)
 #define DT_FOREACH_OKAY_VARGS_arm_cortex_m4f(fn, ...) fn(DT_N_S_cpus_S_cpu_0, __VA_ARGS__)
 #define DT_FOREACH_OKAY_INST_arm_cortex_m4f(fn) fn(0)
@@ -22458,11 +23796,30 @@
 /*
  * Macros for device classes with status "okay" nodes
  */
+#define DT_CLASS_HAS_OKAY_i2c 1
+#define DT_N_CLASS_i2c_NUM_OKAY 1
+#define DT_FOREACH_OKAY_CLASS_i2c(fn) fn(DT_N_S_soc_S_i2c_40005400)
+#define DT_FOREACH_OKAY_VARGS_CLASS_i2c(fn, ...) fn(DT_N_S_soc_S_i2c_40005400, __VA_ARGS__)
+#define DT_CLASS_HAS_OKAY_eeprom 1
+#define DT_N_CLASS_eeprom_NUM_OKAY 1
+#define DT_FOREACH_OKAY_CLASS_eeprom(fn) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50)
+#define DT_FOREACH_OKAY_VARGS_CLASS_eeprom(fn, ...) fn(DT_N_S_soc_S_i2c_40005400_S_eeprom_50, __VA_ARGS__)
+#define DT_CLASS_HAS_OKAY_can 1
+#define DT_N_CLASS_can_NUM_OKAY 1
+#define DT_FOREACH_OKAY_CLASS_can(fn) fn(DT_N_S_soc_S_can_40006400)
+#define DT_FOREACH_OKAY_VARGS_CLASS_can(fn, ...) fn(DT_N_S_soc_S_can_40006400, __VA_ARGS__)
 
 /*
  * Bus information for status "okay" nodes of each compatible
  */
+#define DT_COMPAT_atmel_at24_BUS_i2c 1
 #define DT_COMPAT_ams_as5047d_BUS_spi 1
+
+/* Bus info (controller: '/soc/i2c@40005400', bus: 'i2c') */
+
+/* Includes descendants on this bus, excludes devices behind child buses */
+#define DT_N_S_soc_S_i2c_40005400_DESCENDANT_NUM_ON_BUS_i2c 1
+#define DT_N_S_soc_S_i2c_40005400_DESCENDANT_NUM_ON_BUS_i2c_STATUS_OKAY 1
 
 /* Bus info (controller: '/soc/spi@40013000', bus: 'spi') */
 

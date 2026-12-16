@@ -1,5 +1,5 @@
  OUTPUT_FORMAT("elf32-littlearm")
-_region_min_align = 32;
+_region_min_align = 128;
 MEMORY
     {
     FLASH (rx) : ORIGIN = (0x8000000 + 0x0), LENGTH = (128 * 1024 - 0x0 - 0x0)
@@ -116,8 +116,18 @@ __device_deps_end = .;
  } > FLASH
 device_api_area : SUBALIGN(4)
 {
+ _can_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._can_driver_api.static.*))); _can_driver_api_list_end = .;;
+ _can_driver_api_ext_end = .;
+ _eeprom_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._eeprom_driver_api.static.*))); _eeprom_driver_api_list_end = .;;
+ _eeprom_driver_api_ext_end = .;
  _gpio_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._gpio_driver_api.static.*))); _gpio_driver_api_list_end = .;;
  _gpio_driver_api_ext_end = .;
+ _i2c_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._i2c_driver_api.static.*))); _i2c_driver_api_list_end = .;;
+ _i3c_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._i3c_driver_api.static.*))); _i3c_driver_api_list_end = .;;
+ _i3c_driver_api_ext_end = .;
+ _i2c_driver_api_ext_end = .;
+ _i2c_target_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._i2c_target_driver_api.static.*))); _i2c_target_driver_api_list_end = .;;
+ _i2c_target_driver_api_ext_end = .;
  _reset_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._reset_driver_api.static.*))); _reset_driver_api_list_end = .;;
  _reset_driver_api_ext_end = .;
  _spi_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._spi_driver_api.static.*))); _spi_driver_api_list_end = .;;
@@ -142,8 +152,6 @@ device_api_area : SUBALIGN(4)
  _bt_hci_driver_api_ext_end = .;
  _buzzer_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._buzzer_driver_api.static.*))); _buzzer_driver_api_list_end = .;;
  _buzzer_driver_api_ext_end = .;
- _can_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._can_driver_api.static.*))); _can_driver_api_list_end = .;;
- _can_driver_api_ext_end = .;
  _cellular_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._cellular_driver_api.static.*))); _cellular_driver_api_list_end = .;;
  _cellular_driver_api_ext_end = .;
  _charger_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._charger_driver_api.static.*))); _charger_driver_api_list_end = .;;
@@ -174,8 +182,6 @@ device_api_area : SUBALIGN(4)
  _dma_driver_api_ext_end = .;
  _edac_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._edac_driver_api.static.*))); _edac_driver_api_list_end = .;;
  _edac_driver_api_ext_end = .;
- _eeprom_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._eeprom_driver_api.static.*))); _eeprom_driver_api_list_end = .;;
- _eeprom_driver_api_ext_end = .;
  _emul_bbram_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._emul_bbram_driver_api.static.*))); _emul_bbram_driver_api_list_end = .;;
  _emul_bbram_driver_api_ext_end = .;
  _fuel_gauge_emul_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._fuel_gauge_emul_driver_api.static.*))); _fuel_gauge_emul_driver_api_list_end = .;;
@@ -202,12 +208,6 @@ device_api_area : SUBALIGN(4)
  _haptics_driver_api_ext_end = .;
  _hwspinlock_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._hwspinlock_driver_api.static.*))); _hwspinlock_driver_api_list_end = .;;
  _hwspinlock_driver_api_ext_end = .;
- _i2c_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._i2c_driver_api.static.*))); _i2c_driver_api_list_end = .;;
- _i3c_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._i3c_driver_api.static.*))); _i3c_driver_api_list_end = .;;
- _i3c_driver_api_ext_end = .;
- _i2c_driver_api_ext_end = .;
- _i2c_target_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._i2c_target_driver_api.static.*))); _i2c_target_driver_api_list_end = .;;
- _i2c_target_driver_api_ext_end = .;
  _i2s_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._i2s_driver_api.static.*))); _i2s_driver_api_list_end = .;;
  _i2s_driver_api_ext_end = .;
  _ipm_driver_api_list_start = .; KEEP(*(SORT_BY_NAME(._ipm_driver_api.static.*))); _ipm_driver_api_list_end = .;;

@@ -8,12 +8,14 @@
 /dts-v1/;
 #include <st/g4/stm32g431Xb.dtsi>
 #include <st/g4/stm32g431c(6-8-b)tx-pinctrl.dtsi>
+#include <zephyr/dt-bindings/adc/adc.h>
 
 / {
 	model = "Gen4 inverter REV3 (STM32G431CBT6)";
 	compatible = "gen4,gen4-inverter-rev3";
 
 	chosen {
+		zephyr,canbus = &fdcan1;
 		zephyr,console = &usart3;
 		zephyr,shell-uart = &usart3;
 		zephyr,sram = &sram0;
@@ -39,16 +41,20 @@
 	aliases {
 		led0 = &heartbeat_led;
 		led1 = &d1_led;
+		eeprom-0 = &eeprom0;
 	};
 };
 
 /*
  * Clock tree: HSE 16 MHz crystal on PF0/PF1.
  * PLL: 16 MHz / M(4) = 4 MHz VCO input
- *      4 MHz  * N(85) = 340 MHz VCO
- *      340 MHz / R(2) = 170 MHz SYSCLK (PLLRCLK)
- * The STM32 clock driver enables Range 1 boost mode (SYSCLK >= 150 MHz)
- * and programs 4 flash wait states from the 170 MHz HCLK below.
+ *      4 MHz  * N(75) = 300 MHz VCO
+ *      300 MHz / R(2) = 150 MHz SYSCLK (PLLRCLK)
+ * 150 MHz (not the 170 MHz maximum) to match MotorCode_rev8: its TIM1
+ * values (prescaler 4, period 1499, dead time 90) give 20 kHz PWM and
+ * 600 ns dead time only at 150 MHz.
+ * The STM32 clock driver sets boost mode (it does so for >= 150 MHz)
+ * and the flash wait states from the HCLK value below.
  */
 &clk_hse {
 	clock-frequency = <DT_FREQ_M(16)>;
@@ -57,7 +63,7 @@
 
 &pll {
 	div-m = <4>;
-	mul-n = <85>;
+	mul-n = <75>;
 	div-r = <2>;
 	clocks = <&clk_hse>;
 	status = "okay";
@@ -65,7 +71,7 @@
 
 &rcc {
 	clocks = <&pll>;
-	clock-frequency = <DT_FREQ_M(170)>;
+	clock-frequency = <DT_FREQ_M(150)>;
 	ahb-prescaler = <1>;
 	apb1-prescaler = <1>;
 	apb2-prescaler = <1>;
@@ -87,29 +93,154 @@
 	status = "okay";
 
 	/*
-	 * AS5047D: SPI mode 1, 10 MHz max (driver picks 170 MHz / 32 = 5.3 MHz).
+	 * AS5047D: SPI mode 1, 10 MHz max (driver picks 150 MHz / 16 = 9.4 MHz).
 	 * tL (CSn low to first CLK) >= 350 ns; the delay is rounded up to 1 us.
 	 */
 	encoder: as5047d@0 {
 		compatible = "ams,as5047d";
 		reg = <0>;
-		spi-max-frequency = <DT_FREQ_M(10)>;
+		/* 5 MHz max -> the driver picks 150 MHz / 32 = 4.69 MHz, the same
+		 * SPI clock as MotorCode_rev8 (prescaler 32). Chip limit: 10 MHz. */
+		spi-max-frequency = <DT_FREQ_M(5)>;
 		spi-cpha;
 		spi-cs-setup-delay-ns = <350>;
 	};
 };
 
-/* M24C02 EEPROM */
+/*
+ * ---------------------------------------------------------------
+ * Analog measurements (schematic REV3)
+ *
+ *  Signal                  Pin   ADC channel  Circuit
+ *  BUS_VOLTAGE_OUT         PB12  ADC1_IN11    100k / (10k||10k), x21
+ *  MOTOR_TEMPERATURE_OUT   PB0   ADC1_IN15    J12 sensor, 10k pull-up (R69)
+ *  CS_OUT                  PA7   ADC2_IN4     6 mOhm shunt, INA180A1 (x20),
+ *                                             100k/100nF filter (~16 Hz)
+ *  MOSFET_TEMPERATURE_OUT  PB2   ADC2_IN12    RT1 to GND, 10k pull-up (R32)
+ *  MCU die temperature     -     ADC1 ch16    internal, factory calibrated
+ *  VREFINT (measures VDDA) -     ADC1 ch18    internal, factory calibrated
+ *
+ * BUS_VOLTAGE_OUT is wired to both PB1 and PB12 on the schematic.
+ * PB12 is used, as in MotorCode_rev8; PB1 stays in its reset state
+ * (analog, high impedance).
+ *
+ * DISABLED for Zephyr: the application runs ADC1 and ADC2 itself with LL
+ * drivers (blinky/src/analog.c), continuously, with the hardware analog
+ * watchdogs for over/under-voltage and over-current (as MotorCode_rev8).
+ * Zephyr's ADC driver only converts on request, so it cannot do that.
+ * The nodes below are kept to document the channels and settings.
+ *
+ * ADC clock: synchronous, HCLK / 4 = 37.5 MHz.
+ * Sampling time: 247.5 ADC cycles (~6.6 us), long enough for the
+ * high-impedance, RC-filtered inputs (the 100 nF caps hold the charge).
+ * ---------------------------------------------------------------
+ */
+&adc12_common {
+	st,adc-clock-source = "SYNC";
+	st,adc-prescaler = <4>;
+	status = "disabled";
+};
+
+&adc1 {
+	pinctrl-0 = <&adc1_in11_pb12 &adc1_in15_pb0>;
+	pinctrl-names = "default";
+	status = "disabled";
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	/* DC bus voltage (PB12) */
+	channel@b {
+		reg = <11>;
+		zephyr,gain = "ADC_GAIN_1";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		zephyr,acquisition-time = <ADC_ACQ_TIME(ADC_ACQ_TIME_TICKS, 248)>;
+		zephyr,resolution = <12>;
+	};
+
+	/* Motor temperature sensor (J12) */
+	channel@f {
+		reg = <15>;
+		zephyr,gain = "ADC_GAIN_1";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		zephyr,acquisition-time = <ADC_ACQ_TIME(ADC_ACQ_TIME_TICKS, 248)>;
+		zephyr,resolution = <12>;
+	};
+};
+
+&adc2 {
+	pinctrl-0 = <&adc2_in4_pa7 &adc2_in12_pb2>;
+	pinctrl-names = "default";
+	status = "disabled";
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	/* DC bus current (INA180 output) */
+	channel@4 {
+		reg = <4>;
+		zephyr,gain = "ADC_GAIN_1";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		zephyr,acquisition-time = <ADC_ACQ_TIME(ADC_ACQ_TIME_TICKS, 248)>;
+		zephyr,resolution = <12>;
+	};
+
+	/* MOSFET thermistor RT1 */
+	channel@c {
+		reg = <12>;
+		zephyr,gain = "ADC_GAIN_1";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		zephyr,acquisition-time = <ADC_ACQ_TIME(ADC_ACQ_TIME_TICKS, 248)>;
+		zephyr,resolution = <12>;
+	};
+};
+
+/* MCU internal temperature sensor (ADC1 channel 16) */
+&die_temp {
+	status = "disabled";
+};
+
+/* Internal reference: lets the ADC driver measure the real VDDA */
+&vref {
+	status = "disabled";
+};
+
+/*
+ * I2C1: M24C02 EEPROM (IC6). External pull-ups R25/R26 3.3k to 3V3.
+ * 400 kHz: the driver computes the timing from the 150 MHz I2C clock.
+ */
 &i2c1 {
 	pinctrl-0 = <&i2c1_scl_pa15 &i2c1_sda_pb7>;
 	pinctrl-names = "default";
 	clock-frequency = <I2C_BITRATE_FAST>;
-	status = "disabled";
+	status = "okay";
+
+	/*
+	 * M24C02-WMN6TP: 256 bytes, 16-byte write page, 8-bit word address.
+	 * E0/E1/E2 tied to GND -> I2C address 0x50.
+	 * Write cycle 5 ms max; the driver polls up to "timeout" ms.
+	 */
+	eeprom0: eeprom@50 {
+		compatible = "atmel,at24";
+		reg = <0x50>;
+		size = <256>;
+		pagesize = <16>;
+		address-width = <8>;
+		timeout = <10>;
+	};
 };
 
 /* Isolated CAN transceiver */
+/* CAN FD to the isolated transceiver, timing as MotorCode_rev8:
+ * kernel clock PCLK1 (150 MHz) / 10 = 15 MHz; 500 kbit/s nominal,
+ * 1 Mbit/s data phase, sample point 80 % in both. */
 &fdcan1 {
+	clocks = <&rcc STM32_CLOCK(APB1, 25)>,
+		 <&rcc STM32_SRC_PCLK FDCAN_SEL(2)>;
+	clk-divider = <10>;
+	bitrate = <500000>;
+	sample-point = <800>;
+	bitrate-data = <1000000>;
+	sample-point-data = <800>;
 	pinctrl-0 = <&fdcan1_rx_pa11 &fdcan1_tx_pa12>;
 	pinctrl-names = "default";
-	status = "disabled";
+	status = "okay";
 };

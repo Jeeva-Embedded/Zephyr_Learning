@@ -29,4 +29,5 @@ empty_file.o: C:/Users/Jeeva/zephyrproject/zephyr/misc/empty_file.c \
  C:/Users/Jeeva/zephyrproject/zephyr/dts/common/mem.h \
  C:/Users/Jeeva/zephyrproject/modules/hal/stm32/dts/st/g4/stm32g431c(6-8-b)tx-pinctrl.dtsi \
  C:/Users/Jeeva/zephyrproject/zephyr/include/zephyr/dt-bindings/pinctrl/stm32-pinctrl.h \
- C:/Users/Jeeva/zephyrproject/zephyr/include/zephyr/dt-bindings/pinctrl/stm32-pinctrl-common.h
+ C:/Users/Jeeva/zephyrproject/zephyr/include/zephyr/dt-bindings/pinctrl/stm32-pinctrl-common.h \
+ C:/Users/Jeeva/Desktop/Zephyr/blinky/boards/gen4_inverter_rev3.overlay

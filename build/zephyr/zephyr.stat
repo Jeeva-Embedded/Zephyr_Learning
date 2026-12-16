@@ -8,48 +8,59 @@ ELF Header:
   Type:                              EXEC (Executable file)
   Machine:                           ARM
   Version:                           0x1
-  Entry point address:               0x8000969
+  Entry point address:               0x8008b25
   Start of program headers:          52 (bytes into file)
-  Start of section headers:          584524 (bytes into file)
-  Flags:                             0x5000200, Version5 EABI, soft-float ABI
+  Start of section headers:          1656860 (bytes into file)
+  Flags:                             0x5000400, Version5 EABI, hard-float ABI
   Size of this header:               52 (bytes)
   Size of program headers:           32 (bytes)
-  Number of program headers:         6
+  Number of program headers:         7
   Size of section headers:           40 (bytes)
-  Number of section headers:         29
-  Section header string table index: 28
+  Number of section headers:         40
+  Section header string table index: 39
 
 Section Headers:
   [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
   [ 0]                   NULL            00000000 000000 000000 00      0   0  0
-  [ 1] rom_start         PROGBITS        08000000 0000f4 0000e4 00  AX  0   0  4
-  [ 2] text              PROGBITS        080000e4 0001d8 003fc8 00  AX  0   0  4
-  [ 3] initlevel         PROGBITS        080040ac 0041a0 000090 00   A  0   0  4
-  [ 4] device_area       PROGBITS        0800413c 004230 000150 00   A  0   0  4
-  [ 5] sw_isr_table      PROGBITS        0800428c 004380 000148 00   A  0   0  4
-  [ 6] device_api_area   PROGBITS        080043d4 0044c8 00006c 00   A  0   0  4
-  [ 7] tbss              NOBITS          08004440 004534 000004 00 WAT  0   0  4
-  [ 8] rodata            PROGBITS        08004440 004534 000970 00   A  0   0  4
-  [ 9] .ramfunc          PROGBITS        20000000 004f74 000000 00   W  0   0  1
-  [10] datas             PROGBITS        20000000 004ea8 0000b0 00  WA  0   0  8
-  [11] device_states     PROGBITS        200000b0 004f58 000018 00  WA  0   0  1
-  [12] .comment          PROGBITS        00000000 004f74 00001f 01  MS  0   0  1
-  [13] .debug_aranges    PROGBITS        00000000 004f98 001058 00      0   0  8
-  [14] .debug_info       PROGBITS        00000000 005ff0 035ec0 00      0   0  1
-  [15] .debug_abbrev     PROGBITS        00000000 03beb0 00b15e 00      0   0  1
-  [16] .debug_line       PROGBITS        00000000 04700e 01c1fb 00      0   0  1
-  [17] .debug_frame      PROGBITS        00000000 06320c 002224 00      0   0  4
-  [18] .debug_str        PROGBITS        00000000 065430 009ab5 01  MS  0   0  1
-  [19] .debug_line_str   PROGBITS        00000000 06eee5 0000d0 01  MS  0   0  1
-  [20] .debug_loclists   PROGBITS        00000000 06efb5 00f718 00      0   0  1
-  [21] .debug_rnglists   PROGBITS        00000000 07e6cd 002581 00      0   0  1
-  [22] .ARM.attributes   ARM_ATTRIBUTES  00000000 080c4e 000032 00      0   0  1
-  [23] .last_section     PROGBITS        08004e78 004f70 000004 00  WA  0   0  4
-  [24] bss               NOBITS          200000c8 004f88 00033c 00  WA  0   0  8
-  [25] noinit            NOBITS          20000440 004f88 000a00 00  WA  0   0 64
-  [26] .symtab           SYMTAB          00000000 080c80 006ca0 10     27 764  4
-  [27] .strtab           STRTAB          00000000 087920 0070f9 00      0   0  1
-  [28] .shstrtab         STRTAB          00000000 08ea19 000131 00      0   0  1
+  [ 1] rom_start         PROGBITS        08000000 000118 0000e4 00  AX  0   0  4
+  [ 2] text              PROGBITS        080000e8 000200 01360c 00  AX  0   0  8
+  [ 3] .ARM.exidx        ARM_EXIDX       080136f4 01380c 000008 00  AL  2   0  4
+  [ 4] initlevel         PROGBITS        080136fc 013814 0000b8 00   A  0   0  4
+  [ 5] device_area       PROGBITS        080137b4 0138cc 0001e0 00   A  0   0  4
+  [ 6] sw_isr_table      PROGBITS        08013994 013aac 000148 00   A  0   0  4
+  [ 7] _static_thre[...] PROGBITS        08013ae0 013bf8 000090 00   A  0   0  8
+  [ 8] device_api_area   PROGBITS        08013b70 013c88 000124 00   A  0   0  4
+  [ 9] shell_area        PROGBITS        08013c94 013dac 00002c 00   A  0   0  4
+  [10] shell_root_c[...] PROGBITS        08013cc0 013dd8 00005c 00   A  0   0  4
+  [11] shell_subcmd[...] PROGBITS        08013d1c 013e34 000118 00   A  0   0  4
+  [12] shell_dynami[...] PROGBITS        08013e34 013f4c 00000c 00   A  0   0  4
+  [13] tbss              NOBITS          08013e40 013f58 000008 00 WAT  0   0  4
+  [14] rodata            PROGBITS        08013e40 013f58 005788 00   A  0   0  8
+  [15] .ramfunc          PROGBITS        20000000 019978 000000 00   W  0   0  1
+  [16] datas             PROGBITS        20000000 0196e0 00017d 00  WA  0   0  8
+  [17] device_states     PROGBITS        2000017d 01985d 000023 00  WA  0   0  1
+  [18] k_timer_area      PROGBITS        200001a0 019880 000070 00  WA  0   0  8
+  [19] k_heap_area       PROGBITS        20000210 0198f0 000014 00  WA  0   0  4
+  [20] k_mutex_area      PROGBITS        20000224 019904 000028 00  WA  0   0  4
+  [21] k_msgq_area       PROGBITS        2000024c 01992c 000028 00  WA  0   0  4
+  [22] k_sem_area        PROGBITS        20000274 019954 000020 00  WA  0   0  4
+  [23] .comment          PROGBITS        00000000 019978 00001f 01  MS  0   0  1
+  [24] .debug_aranges    PROGBITS        00000000 019998 0027e0 00      0   0  8
+  [25] .debug_info       PROGBITS        00000000 01c178 0af81a 00      0   0  1
+  [26] .debug_abbrev     PROGBITS        00000000 0cb992 01bba7 00      0   0  1
+  [27] .debug_line       PROGBITS        00000000 0e7539 0471fc 00      0   0  1
+  [28] .debug_frame      PROGBITS        00000000 12e738 00672c 00      0   0  4
+  [29] .debug_str        PROGBITS        00000000 134e64 0130f5 01  MS  0   0  1
+  [30] .debug_line_str   PROGBITS        00000000 147f59 0000d0 01  MS  0   0  1
+  [31] .debug_loclists   PROGBITS        00000000 148029 02b28d 00      0   0  1
+  [32] .debug_rnglists   PROGBITS        00000000 1732b6 005731 00      0   0  1
+  [33] .ARM.attributes   ARM_ATTRIBUTES  00000000 1789e7 000038 00      0   0  1
+  [34] .last_section     PROGBITS        0801985c 019974 000004 00  WA  0   0  4
+  [35] bss               NOBITS          20000298 019998 001031 00  WA  0   0  8
+  [36] noinit            NOBITS          20001300 019998 002940 00  WA  0   0 128
+  [37] .symtab           SYMTAB          00000000 178a20 0100a0 10     38 2678  4
+  [38] .strtab           STRTAB          00000000 188ac0 00bb7a 00      0   0  1
+  [39] .shstrtab         STRTAB          00000000 19463a 0001e0 00      0   0  1
 Key to Flags:
   W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
   L (link order), O (extra OS processing required), G (group), T (TLS),
@@ -58,18 +69,20 @@ Key to Flags:
 
 Program Headers:
   Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
-  LOAD           0x0000f4 0x08000000 0x08000000 0x04db0 0x04db0 RWE 0x4
-  LOAD           0x004ea8 0x20000000 0x08004db0 0x000c8 0x000c8 RW  0x8
-  LOAD           0x004f70 0x08004e78 0x08004e78 0x00004 0x00004 RW  0x4
-  LOAD           0x000000 0x200000c8 0x200000c8 0x00000 0x00d78 RW  0x40
-  TLS            0x004534 0x08004440 0x08004440 0x00000 0x00004 R   0x4
+  ARM_EXIDX      0x01380c 0x080136f4 0x080136f4 0x00008 0x00008 R   0x4
+  LOAD           0x000118 0x08000000 0x08000000 0x195c8 0x195c8 RWE 0x8
+  LOAD           0x0196e0 0x20000000 0x080195c8 0x00294 0x00294 RW  0x8
+  LOAD           0x019974 0x0801985c 0x0801985c 0x00004 0x00004 RW  0x4
+  LOAD           0x000000 0x20000298 0x20000298 0x00000 0x039a8 RW  0x80
+  TLS            0x013f58 0x08013e40 0x08013e40 0x00000 0x00008 R   0x4
   GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0x10
 
  Section to Segment mapping:
   Segment Sections...
-   00     rom_start text initlevel device_area sw_isr_table device_api_area rodata 
-   01     datas device_states 
-   02     .last_section 
-   03     bss noinit 
-   04     tbss 
-   05     
+   00     .ARM.exidx 
+   01     rom_start text .ARM.exidx initlevel device_area sw_isr_table _static_thread_data_area device_api_area shell_area shell_root_cmds_area shell_subcmds_area shell_dynamic_subcmds_area rodata 
+   02     datas device_states k_timer_area k_heap_area k_mutex_area k_msgq_area k_sem_area 
+   03     .last_section 
+   04     bss noinit 
+   05     tbss 
+   06     

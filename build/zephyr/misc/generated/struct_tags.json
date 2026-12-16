@@ -11,7 +11,11 @@
         "websocket_context"
     ],
     "__subsystem": [
+        "can_driver_api",
+        "eeprom_driver_api",
         "gpio_driver_api",
+        "i2c_driver_api",
+        "i2c_target_driver_api",
         "reset_driver_api",
         "spi_driver_api",
         "shared_irq_driver_api",
@@ -24,7 +28,6 @@
         "biometric_driver_api",
         "bt_hci_driver_api",
         "buzzer_driver_api",
-        "can_driver_api",
         "cellular_driver_api",
         "charger_driver_api",
         "clock_control_driver_api",
@@ -39,7 +42,6 @@
         "display_driver_api",
         "dma_driver_api",
         "edac_driver_api",
-        "eeprom_driver_api",
         "emul_bbram_driver_api",
         "fuel_gauge_emul_driver_api",
         "emul_sensor_driver_api",
@@ -56,8 +58,6 @@
         "gnss_driver_api",
         "haptics_driver_api",
         "hwspinlock_driver_api",
-        "i2c_driver_api",
-        "i2c_target_driver_api",
         "i2s_driver_api",
         {
             "extends": "i2c_driver_api",

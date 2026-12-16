@@ -40,6 +40,15 @@ static uint16_t read_cmd(uint16_t reg)
 	return cmd;   /* give the finished command back to the caller */
 }
 
+/* Add the even-parity bit (bit 15) to a frame */
+static uint16_t with_parity(uint16_t frame)
+{
+	if (__builtin_parity(frame)) {
+		frame |= AS5047D_PARITY;
+	}
+	return frame;
+}
+
 /* ---------------------------------------------------------------
  * Do ONE 16-bit SPI transfer: send "tx", receive into "*rx".
  * Zephyr pulls CS (PB6) low before and high after each call, which
@@ -108,4 +117,41 @@ int as5047d_read(const struct spi_dt_spec *spi, uint16_t reg, uint16_t *val)
 	 * (raw or diag) receives the value. */
 	*val = rx & AS5047D_DATA_MASK;
 	return 0;   /* 0 = success */
+}
+
+/* ---------------------------------------------------------------
+ * Write one register (3 frames).
+ *   command frame: [15] parity [14] 0 = write [13:0] address
+ *   data frame:    [15] parity [14] 0 (always) [13:0] value
+ * --------------------------------------------------------------- */
+int as5047d_write(const struct spi_dt_spec *spi, uint16_t reg, uint16_t val,
+		  uint16_t *readback)
+{
+	uint16_t rx;
+	int ret;
+
+	/* Frame 1: "write register <reg>" (bit 14 stays 0 = write) */
+	ret = xfer16(spi, with_parity(reg & AS5047D_DATA_MASK), &rx);
+	if (ret < 0) {
+		return ret;
+	}
+
+	/* Frame 2: the value. The answer is the register's OLD content. */
+	ret = xfer16(spi, with_parity(val & AS5047D_DATA_MASK), &rx);
+	if (ret < 0) {
+		return ret;
+	}
+
+	/* Frame 3: NOP. The answer is the register's NEW content. */
+	ret = xfer16(spi, read_cmd(AS5047D_REG_NOP), &rx);
+	if (ret < 0) {
+		return ret;
+	}
+	if (__builtin_parity(rx)) {
+		return -EBADMSG;
+	}
+	if (readback != NULL) {
+		*readback = rx & AS5047D_DATA_MASK;
+	}
+	return 0;
 }

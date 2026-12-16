@@ -1,9 +1,9 @@
 /*
- * Gen4 inverter REV3 bring-up blinky.
+ * Gen4 inverter REV3 bring-up application.
  *
- * led0 (heartbeat, PB9) and led1 (D1, PC13) toggle every 5000 ms in
- * anti-phase; a status line is printed on the console (USART3) every 10 s,
- * followed by the AS5047D encoder angle read over SPI1.
+ * led0 (heartbeat, PB9) and led1 (D1, PC13) blink in anti-phase.
+ * Everything else is done from the UART shell on USART3 (115200 8N1):
+ * type "help" for the command list (see shell_cmds.c).
  *
  * SPDX-License-Identifier: Apache-2.0
  */
@@ -25,210 +25,200 @@
  * --------------------------------------------------------------- */
 #include <zephyr/kernel.h>         /* kernel API: k_msleep(), threads, timing   */
 #include <zephyr/sys/printk.h>     /* printk(): print text to the console UART  */
+#include <zephyr/sys/atomic.h>     /* atomic_t: variables shared between threads */
 #include <zephyr/drivers/gpio.h>   /* GPIO API: configure/toggle pins (LEDs)    */
-#include <zephyr/drivers/spi.h>    /* SPI API: talk to the AS5047D encoder      */
 
-#include "as5047d.h"               /* our own encoder helper (in this folder)   */
+#include "app.h"                   /* blink_set_ms() etc. (used by the shell)   */
+#include "app_config.h"            /* settings saved in the EEPROM              */
+#include "encoder.h"               /* AS5047D encoder (encoder.c)               */
+#include "encoder_tim2.h"          /* TIM2 counting the encoder A/B pulses      */
+#include "motor_pwm.h"             /* TIM1 gate-driver PWM (LL drivers)         */
+#include "monitor.h"               /* voltage / current / temperature readout   */
+#include "analog.h"                /* ADCs + protection (LL drivers)            */
+#include "sixstep.h"
+#include "can_motor.h"               /* six-step commutation + duty ramp          */
 
 /* ---------------------------------------------------------------
  * 2. #define = give a name to a piece of text (a "macro").
  *    Syntax:  #define NAME replacement
- *    Everywhere NAME appears later, the preprocessor pastes in the
- *    replacement text.
- *
- *    DT_ALIAS(led0)        -> the devicetree node whose alias is "led0"
- *                             (aliases { led0 = &heartbeat_led; } in the .dts)
- *    DT_NODELABEL(encoder) -> the devicetree node labelled "encoder:"
- *                             (encoder: as5047d@0 { ... } in the .dts)
- *    These are resolved at COMPILE time: no searching happens at run time.
+ *    DT_ALIAS(led0) -> the devicetree node whose alias is "led0"
+ *                      (aliases { led0 = &heartbeat_led; } in the .dts)
+ *    Resolved at COMPILE time: no searching happens at run time.
  * --------------------------------------------------------------- */
 #define LED0_NODE DT_ALIAS(led0)            /* heartbeat LED, PB9 */
 #define LED1_NODE DT_ALIAS(led1)            /* LED D1, PC13       */
-#define ENCODER_NODE DT_NODELABEL(encoder)  /* AS5047D on SPI1    */
+
+/* Default blink delay at power-up, in milliseconds */
+#define BLINK_MS_DEFAULT 500U
 
 /* ---------------------------------------------------------------
  * 3. Global variables describing the LED pins.
- *    Syntax of a variable declaration:
- *        [qualifiers] type name = initial_value;
- *
  *    static  -> visible only inside this .c file
- *    const   -> read-only: the value can never change after start-up
- *               (so it can live in flash instead of RAM)
- *    struct gpio_dt_spec -> a Zephyr structure (a group of fields):
- *                 .port    = which GPIO port driver (GPIOB / GPIOC)
- *                 .pin     = pin number (9 / 13)
- *                 .dt_flags= GPIO_ACTIVE_HIGH or GPIO_ACTIVE_LOW
- *    GPIO_DT_SPEC_GET(node, gpios) fills these fields from the
- *    "gpios = <&gpiob 9 GPIO_ACTIVE_HIGH>;" property in the .dts.
+ *    const   -> read-only (can live in flash instead of RAM)
+ *    struct gpio_dt_spec -> port driver, pin number and active level,
+ *    filled by GPIO_DT_SPEC_GET from "gpios = <...>" in the .dts.
  * --------------------------------------------------------------- */
 static const struct gpio_dt_spec led0 = GPIO_DT_SPEC_GET(LED0_NODE, gpios);
 static const struct gpio_dt_spec led1 = GPIO_DT_SPEC_GET(LED1_NODE, gpios);
 
 /* ---------------------------------------------------------------
- * 4. Global variable describing the encoder on the SPI bus.
- *    struct spi_dt_spec holds: which SPI bus (SPI1), the chip-select
- *    pin (PB6), the max clock (10 MHz) and the "operation" flags.
- *
- *    SPI_DT_SPEC_GET(node, flags) reads the node from the devicetree
- *    and combines it with the flags given here.
- *    The | symbol is "bitwise OR": it merges several flag bits into one
- *    number, e.g. 0b0001 | 0b0100 = 0b0101.
- *      SPI_OP_MODE_CONTROLLER -> the STM32 drives the clock (master)
- *      SPI_WORD_SET(16)       -> each transfer word is 16 bits
- *      SPI_TRANSFER_MSB       -> send the most significant bit first
- *    SPI mode 1 (CPHA) is NOT written here: it comes from the
- *    "spi-cpha;" line in the devicetree.
- *    The statement continues over 3 lines; it ends at the ';'.
+ * 4. Values shared with the shell thread.
+ *    atomic_t is an integer that two threads can read and write
+ *    safely: atomic_set() / atomic_get() / atomic_inc() can never be
+ *    cut in half by a thread switch.
+ *    ATOMIC_INIT(x) gives the starting value.
  * --------------------------------------------------------------- */
-static const struct spi_dt_spec encoder =
-	SPI_DT_SPEC_GET(ENCODER_NODE, SPI_OP_MODE_CONTROLLER |SPI_WORD_SET(16) |
-				      SPI_TRANSFER_MSB);
+static atomic_t blink_ms = ATOMIC_INIT(BLINK_MS_DEFAULT);
+static atomic_t toggles = ATOMIC_INIT(0);
 
-/* bool = true/false type. A global without "= value" starts as 0 (false).
- * It remembers whether the encoder answered correctly at start-up. */
-static bool encoder_ok;
-
-/* ---------------------------------------------------------------
- * 5. A function definition.
- *    Syntax:  return_type name(parameters) { body }
- *      static -> only used inside this file
- *      void   -> returns nothing
- *      (void) -> takes no parameters
- *    Job: check the SPI bus, read the encoder's diagnostic register
- *    once and print the magnet status.
- * --------------------------------------------------------------- */
-static void encoder_init(void)
+/* Functions declared in app.h (no "static": other files call them). */
+void blink_set_ms(uint32_t ms)
 {
-	uint16_t diag;   /* local variable: unsigned 16-bit number (0..65535) */
-	int ret;         /* local variable: signed integer, holds error codes */
+	atomic_set(&blink_ms, (atomic_val_t)ms);
+}
 
-	/* spi_is_ready_dt() returns true if the SPI1 driver started OK.
-	 * &encoder = "address of encoder" (a pointer), so the function can
-	 * read our struct without copying it.
-	 * !  = logical NOT, so "if NOT ready". */
-	if (!spi_is_ready_dt(&encoder)) {
-		printk("AS5047D: SPI1 not ready\n");   /* \n = new line          */
-		return;                                /* leave the function now */
-	}
+uint32_t blink_get_ms(void)
+{
+	return (uint32_t)atomic_get(&blink_ms);
+}
 
-	/* Read register DIAAGC (0x3FFC). The result is written into "diag"
-	 * through the pointer &diag. "ret" gets 0 on success, or a negative
-	 * error code (Zephyr convention: negative = error). */
-	ret = as5047d_read(&encoder, AS5047D_REG_DIAAGC, &diag);
-	if (ret < 0) {
-		/* printk format codes:
-		 *   %d   -> signed decimal number      (ret, e.g. -5)
-		 *   %04x -> hex, at least 4 digits, pad with 0 (diag, e.g. 0x01a3) */
-		printk("AS5047D: DIAAGC read failed (%d, 0x%04x)\n", ret, diag);
-		return;
-	}
-
-	/* Print each status bit.
-	 *   diag & AS5047D_DIAAGC_LF -> bitwise AND: keeps only that one bit
-	 *   !!(x)                    -> turns any non-zero value into 1, zero
-	 *                               stays 0, so it prints as 0 or 1
-	 *   %u                       -> unsigned decimal number
-	 * The arguments after the text fill the % codes in order. */
-	printk("AS5047D: DIAAGC 0x%04x LF=%d COF=%d MAGH=%d MAGL=%d AGC=%u\n",
-	       diag, !!(diag & AS5047D_DIAAGC_LF), !!(diag & AS5047D_DIAAGC_COF),
-	       !!(diag & AS5047D_DIAAGC_MAGH), !!(diag & AS5047D_DIAAGC_MAGL),
-	       diag & AS5047D_DIAAGC_AGC);
-	encoder_ok = true;   /* remember: the encoder works */
+uint32_t blink_get_toggles(void)
+{
+	return (uint32_t)atomic_get(&toggles);
 }
 
 /* ---------------------------------------------------------------
- * 6. Read the angle once and print it.
+ * 5. main() = where YOUR program starts.
+ *    Zephyr runs its start-up first (clocks 150 MHz, GPIO, UART,
+ *    SPI, ADC drivers, and the shell thread) and then calls main()
+ *    in the "main thread". The shell runs in parallel in its own
+ *    thread, waiting for you to type.
  * --------------------------------------------------------------- */
-static void encoder_print(void)
+/* ---------------------------------------------------------------
+ * Encoder start-up, in the same order as MotorCode_rev8 main():
+ *   1. zero offset from rev8's EEPROM settings (only read, never written)
+ *   2. AS5047D: ABI mode, zero position, magnet errors
+ *   3. averaged SPI angle -> TIM2 start count (x 2048/16384, rounded)
+ * --------------------------------------------------------------- */
+/* rev8 main(): check the EEPROM settings; if invalid, write rev8's
+ * defaults and flag "bad EEPROM values" (motor locked until 'fault clear'
+ * or a reset, which then uses the defaults). */
+static void rev8_boot_check(void)
 {
-	uint16_t raw;   /* raw angle from the sensor: 0..16383 (14 bits) */
-	int ret;
+	struct rev8_settings r;
 
-	/* If start-up failed, do nothing (avoids printing errors forever). */
-	if (!encoder_ok) {
+	if (config_rev8_read(&r) != 0) {
+		printk("REV8: EEPROM read failed\n");
+		analog_raise_fault(FAULT_EE_BAD);
 		return;
 	}
-
-	/* Read ANGLECOM (0x3FFF) = the compensated angle register. */
-	ret = as5047d_read(&encoder, AS5047D_REG_ANGLECOM, &raw);
-	if (ret < 0) {
-		printk("AS5047D: angle read failed (%d, 0x%04x)\n", ret, raw);
-		return;
+	if (!r.motor_ok) {
+		/* rev8: motor ID 2 (RD_CALENDER_ADDRESS), offset 9199. rev8 writes
+		 * CCW but runs CW; CW is written here so both agree. */
+		printk("REV8: motor settings invalid (ID %u, offset %u, dir %u): writing defaults ID 2, offset 9199, CW\n",
+		       r.motor_id, r.zero_offset, r.direction);
+		analog_raise_fault(config_rev8_write_motor(2, 9199, 0) == 0 ? FAULT_EE_BAD :
+								     FAULT_EE_WRITE);
 	}
-
-	/* Convert 0..16383 to hundredths of a degree:
-	 *   one full turn = 16384 steps = 360.00 deg = 36000 hundredths
-	 *   (uint32_t)raw -> "cast": treat raw as a 32-bit number so that
-	 *                    raw * 36000 does not overflow 16 bits
-	 *   U suffix      -> the constant is unsigned
-	 *   /             -> integer division (the remainder is dropped)
-	 * Example: raw 7450 -> 7450*36000/16384 = 16369 -> "163.69 deg".
-	 * Integers are used because CONFIG_CBPRINTF_NANO cannot print floats. */
-	uint32_t cdeg = ((uint32_t)raw * 36000U) / 16384U;
-
-	/*   %5u   -> unsigned number, padded to 5 characters wide
-	 *   %3u   -> whole degrees, 3 characters wide      (cdeg / 100)
-	 *   %02u  -> 2 digits with leading zero            (cdeg % 100)
-	 *   %     -> in C code (not in the text) means "remainder of division" */
-	printk("AS5047D: angle raw %5u = %3u.%02u deg\n", raw, cdeg / 100U,
-	       cdeg % 100U);
+	if (!r.pid_ok) {
+		printk("REV8: PID settings invalid: writing defaults Kp 0.023, Ki 0.001, FF 60 %%, offset 0\n");
+		analog_raise_fault(config_rev8_write_pid(0.023f, 0.001f, 60U, 0U) == 0 ? FAULT_EE_BAD :
+											FAULT_EE_WRITE);
+	}
 }
 
-/* ---------------------------------------------------------------
- * 7. main() = where YOUR program starts.
- *    Zephyr runs its start-up first (clocks 170 MHz, GPIO, UART,
- *    SPI drivers) and then calls main() in the "main thread".
- *    It returns int (an integer); here it never returns in practice.
- * --------------------------------------------------------------- */
+static void encoder_abi_start(void)
+{
+	struct rev8_settings r;
+	struct encoder_setup_result res;
+	uint16_t zpos = 0xFFFFU;   /* > 16383 = "do not change ZPOS" */
+
+	if (!encoder_is_ok()) {
+		printk("ENC: AS5047D not available, TIM2 not started\n");
+		analog_raise_fault(FAULT_ENC_SETUP);   /* rev8 ERR_MES */
+		return;
+	}
+
+	if (config_rev8_read(&r) == 0 && r.motor_ok) {
+		zpos = r.zero_offset;
+	} else {
+		printk("ENC: no valid rev8 zero offset in EEPROM, ZPOS left as is\n");
+	}
+
+	(void)encoder_abi_setup(zpos, &res);
+	printk("ENC: ABI settings %s (S1 0x%04x S2 0x%04x), zero %s, magnet errors %s\n",
+	       res.settings_ok ? "ok" : "FAILED", res.settings1, res.settings2,
+	       zpos > 16383U ? "not set" : res.zero_ok ? "ok" : "FAILED",
+	       res.mag_err_ok ? "on" : "FAILED");
+	if (!res.settings_ok || (zpos <= 16383U && !res.zero_ok) || !res.mag_err_ok) {
+		analog_raise_fault(FAULT_ENC_SETUP);   /* rev8 ERR_MES */
+	}
+
+	int angle = encoder_angle_avg(10);
+	uint32_t start = (angle < 0) ? 0U : ((uint32_t)angle * ENC_COUNTS + 8192U) / 16384U;
+
+	if (enc_tim2_init(start) != 0) {
+		printk("ENC: index pin setup failed\n");
+	}
+	printk("ENC: TIM2 started at count %u (SPI angle %d)\n", start, angle);
+}
+
 int main(void)
 {
-	uint32_t tick = 0;       /* counts printed lines: 1, 2, 3, ...        */
-	bool led_state = true;   /* tracks the LED phase, used to print every
-				  * second toggle                              */
+	/* FIRST: put the gate-driver pins into their safe state (motor_pwm.c).
+	 * Until this line they float and only the IRS2003 input pulls keep
+	 * the MOSFETs off. Outputs stay disabled until "pwm on". */
+	motor_pwm_init();
 
-	/* Check that both GPIO port drivers are ready before using them.
-	 *   ||  = logical OR: true if EITHER side is true
-	 *   so: "if led0 is NOT ready OR led1 is NOT ready". */
+	/* Check that both GPIO port drivers are ready.
+	 *   ||  = logical OR: true if EITHER side is true */
 	if (!gpio_is_ready_dt(&led0) || !gpio_is_ready_dt(&led1)) {
 		printk("LED GPIO not ready\n");
-		return 0;   /* stop: nothing more we can do */
+		return 0;
 	}
 
-	/* Make both pins outputs and set their starting state.
-	 *   GPIO_OUTPUT_ACTIVE   -> output, LED logically ON
-	 *   GPIO_OUTPUT_INACTIVE -> output, LED logically OFF
-	 * "Logically" means Zephyr applies ACTIVE_HIGH / ACTIVE_LOW from the
-	 * devicetree: for D1 (active low) "ON" drives PC13 to 0 V.
-	 * One LED starts ON and the other OFF, so they blink in anti-phase.
-	 * Each call returns 0 on success or a negative error ( < 0 ). */
+	/* Outputs: led0 logically ON, led1 logically OFF -> anti-phase.
+	 * Zephyr applies ACTIVE_HIGH / ACTIVE_LOW from the devicetree. */
 	if (gpio_pin_configure_dt(&led0, GPIO_OUTPUT_ACTIVE) < 0 ||
 	    gpio_pin_configure_dt(&led1, GPIO_OUTPUT_INACTIVE) < 0) {
 		printk("LED GPIO configure failed\n");
 		return 0;
 	}
 
-	encoder_init();   /* call our function from section 5 (runs once) */
+	printk("Gen4 inverter REV3 ready. Type 'help' for commands.\n");
+	encoder_init();   /* SPI check + magnet diagnostics (encoder.c) */
+	analog_init();    /* ADCs + over/under-voltage, over-current,   */
+	                  /* temperature protection (analog.c)          */
+	monitor_init();
+	config_load();    /* saved settings from EEPROM (app_config.c)  */
+	rev8_boot_check();     /* rev8 EEPROM settings valid? else defaults  */
+	encoder_abi_start();   /* AS5047D ABI mode + TIM2 (as MotorCode_rev8) */
+	sixstep_init();        /* commutation from the encoder (sixstep.c)   */
+	(void)can_motor_init(); /* CAN FD, rev8 protocol (can_motor.c)      */
+	if (analog_faults() != 0U) {
+		printk("PROT: fault at boot: ");
+		analog_print_faults(analog_faults());
+		printk(" (motor locked until 'fault clear')\n");
+	}
 
-	/* while (1) = loop forever (1 is always "true").
-	 * Firmware normally never ends: this loop runs until power-off. */
+	/* while (1) = loop forever. Only the LEDs are handled here;
+	 * the shell thread handles everything you type. */
 	while (1) {
-		/* Sleep 5000 ms = 5 s. THIS NUMBER IS THE BLINK DELAY.
-		 * The CPU is not busy here: Zephyr puts the thread to sleep
-		 * and wakes it up when the time is over. */
-		k_msleep(5000);
-
-		gpio_pin_toggle_dt(&led0);   /* flip PB9:  on -> off, off -> on */
-		gpio_pin_toggle_dt(&led1);   /* flip PC13: on -> off, off -> on */
-		led_state = !led_state;      /* flip our variable: true <-> false */
-
-		/* led_state is true on every SECOND toggle, so this prints
-		 * once per 2 x 5 s = every 10 s. */
-		if (led_state) {
-			/* ++tick = add 1 to tick FIRST, then use the new value
-			 * (so the first line prints "tick 1"). */
-			printk("Gen4 inverter REV3 alive, tick %u\n", ++tick);
-			encoder_print();     /* section 6: read and print angle */
+		/* Sleep for the current blink delay (changed with the shell
+		 * command "blink <ms>"). The CPU idles while sleeping. */
+		if (analog_faults() != 0U) {
+			/* rev8 error state: FAULT_LED (PB9) toggles once a second,
+			 * D1 off */
+			k_msleep(1000);
+			gpio_pin_toggle_dt(&led0);
+			gpio_pin_set_dt(&led1, 0);
+			continue;
 		}
+		k_msleep((int32_t)blink_get_ms());
+
+		gpio_pin_toggle_dt(&led0);   /* flip PB9  */
+		gpio_pin_toggle_dt(&led1);   /* flip PC13 */
+		atomic_inc(&toggles);        /* count +1, thread-safe */
 	}
 
 	return 0;   /* never reached, but main() must return an int */

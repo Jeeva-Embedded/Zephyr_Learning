@@ -4,24 +4,26 @@
 / {
 	#address-cells = < 0x1 >;                     /* in zephyr\dts\common\skeleton.dtsi:10 */
 	#size-cells = < 0x1 >;                        /* in zephyr\dts\common\skeleton.dtsi:11 */
-	model = "Gen4 inverter REV3 (STM32G431CBT6)"; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:13 */
-	compatible = "gen4,gen4-inverter-rev3";       /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:14 */
+	model = "Gen4 inverter REV3 (STM32G431CBT6)"; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:14 */
+	compatible = "gen4,gen4-inverter-rev3";       /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:15 */
 
 	/* node '/chosen' defined in zephyr\dts\common\skeleton.dtsi:13 */
 	chosen {
 		zephyr,crc = &crc;                /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:26 */
 		zephyr,entropy = &rng;            /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:27 */
 		zephyr,flash-controller = &flash; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:28 */
-		zephyr,console = &usart3;         /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:17 */
-		zephyr,shell-uart = &usart3;      /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:18 */
-		zephyr,sram = &sram0;             /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:19 */
-		zephyr,flash = &flash0;           /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:20 */
+		zephyr,canbus = &fdcan1;          /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:18 */
+		zephyr,console = &usart3;         /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:19 */
+		zephyr,shell-uart = &usart3;      /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:20 */
+		zephyr,sram = &sram0;             /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:21 */
+		zephyr,flash = &flash0;           /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:22 */
 	};
 
 	/* node '/aliases' defined in zephyr\dts\common\skeleton.dtsi:15 */
 	aliases {
-		led0 = &heartbeat_led; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:40 */
-		led1 = &d1_led;        /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:41 */
+		led0 = &heartbeat_led; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:42 */
+		led1 = &d1_led;        /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:43 */
+		eeprom-0 = &eeprom0;   /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:44 */
 	};
 
 	/* node '/soc' defined in zephyr\dts\arm\armv7-m.dtsi:6 */
@@ -68,23 +70,69 @@
 			st,adc-has-deep-powerdown;                                  /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:124 */
 			st,adc-has-differential-support;                            /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:125 */
 			st,adc-has-injected-support;                                /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:126 */
-			status = "disabled";                                        /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:127 */
+			st,adc-clock-source = "SYNC";                               /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:139 */
+			st,adc-prescaler = < 0x4 >;                                 /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:140 */
+			status = "disabled";                                        /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:141 */
 
 			/* node '/soc/adc@50000000/adc@50000000' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:129 */
 			adc1: adc@50000000 {
-				reg = < 0x50000000 0x100 >;  /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:130 */
-				interrupts = < 0x12 0x0 >;   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:131 */
-				#io-channel-cells = < 0x1 >; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:132 */
-				status = "disabled";         /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:133 */
-				phandle = < 0x16 >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:898 */
+				reg = < 0x50000000 0x100 >;                     /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:130 */
+				interrupts = < 0x12 0x0 >;                      /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:131 */
+				#io-channel-cells = < 0x1 >;                    /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:132 */
+				pinctrl-0 = < &adc1_in11_pb12 &adc1_in15_pb0 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:145 */
+				pinctrl-names = "default";                      /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:146 */
+				status = "disabled";                            /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:147 */
+				#address-cells = < 0x1 >;                       /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:148 */
+				#size-cells = < 0x0 >;                          /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:149 */
+				phandle = < 0x1a >;                             /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:898 */
+
+				/* node '/soc/adc@50000000/adc@50000000/channel@b' defined in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:152 */
+				channel@b {
+					reg = < 0xb >;                         /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:153 */
+					zephyr,gain = "ADC_GAIN_1";            /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:154 */
+					zephyr,reference = "ADC_REF_INTERNAL"; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:155 */
+					zephyr,acquisition-time = < 0xc0f8 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:156 */
+					zephyr,resolution = < 0xc >;           /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:157 */
+				};
+
+				/* node '/soc/adc@50000000/adc@50000000/channel@f' defined in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:161 */
+				channel@f {
+					reg = < 0xf >;                         /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:162 */
+					zephyr,gain = "ADC_GAIN_1";            /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:163 */
+					zephyr,reference = "ADC_REF_INTERNAL"; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:164 */
+					zephyr,acquisition-time = < 0xc0f8 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:165 */
+					zephyr,resolution = < 0xc >;           /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:166 */
+				};
 			};
 
 			/* node '/soc/adc@50000000/adc@50000100' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:136 */
 			adc2: adc@50000100 {
-				reg = < 0x50000100 0x100 >;  /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:137 */
-				interrupts = < 0x12 0x0 >;   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:138 */
-				#io-channel-cells = < 0x1 >; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:139 */
-				status = "disabled";         /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:140 */
+				reg = < 0x50000100 0x100 >;                   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:137 */
+				interrupts = < 0x12 0x0 >;                    /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:138 */
+				#io-channel-cells = < 0x1 >;                  /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:139 */
+				pinctrl-0 = < &adc2_in4_pa7 &adc2_in12_pb2 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:171 */
+				pinctrl-names = "default";                    /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:172 */
+				status = "disabled";                          /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:173 */
+				#address-cells = < 0x1 >;                     /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:174 */
+				#size-cells = < 0x0 >;                        /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:175 */
+
+				/* node '/soc/adc@50000000/adc@50000100/channel@4' defined in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:178 */
+				channel@4 {
+					reg = < 0x4 >;                         /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:179 */
+					zephyr,gain = "ADC_GAIN_1";            /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:180 */
+					zephyr,reference = "ADC_REF_INTERNAL"; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:181 */
+					zephyr,acquisition-time = < 0xc0f8 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:182 */
+					zephyr,resolution = < 0xc >;           /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:183 */
+				};
+
+				/* node '/soc/adc@50000000/adc@50000100/channel@c' defined in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:187 */
+				channel@c {
+					reg = < 0xc >;                         /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:188 */
+					zephyr,gain = "ADC_GAIN_1";            /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:189 */
+					zephyr,reference = "ADC_REF_INTERNAL"; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:190 */
+					zephyr,acquisition-time = < 0xc0f8 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:191 */
+					zephyr,resolution = < 0xc >;           /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:192 */
+				};
 			};
 		};
 
@@ -153,7 +201,7 @@
 						reg = < 0xa8 0x2 >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:197 */
 						#nvmem-cell-cells = < 0x0 >; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:198 */
 						read-only;                   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:199 */
-						phandle = < 0x14 >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:893 */
+						phandle = < 0x18 >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:893 */
 					};
 
 					/* node '/soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/vrefint@aa' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:202 */
@@ -161,7 +209,7 @@
 						reg = < 0xaa 0x2 >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:203 */
 						#nvmem-cell-cells = < 0x0 >; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:204 */
 						read-only;                   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:205 */
-						phandle = < 0x17 >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:904 */
+						phandle = < 0x1b >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:904 */
 					};
 
 					/* node '/soc/flash-controller@40022000/flash@1fff7500/nvmem-layout/ts-cal2@ca' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:208 */
@@ -169,7 +217,7 @@
 						reg = < 0xca 0x2 >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:209 */
 						#nvmem-cell-cells = < 0x0 >; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:210 */
 						read-only;                   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:211 */
-						phandle = < 0x15 >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:893 */
+						phandle = < 0x19 >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:893 */
 					};
 				};
 			};
@@ -181,18 +229,18 @@
 			#clock-cells = < 0x2 >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:219 */
 			reg = < 0x40021000 0x400 >;      /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:220 */
 			undershoot-prevention;           /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:221 */
-			clocks = < &pll >;               /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:67 */
-			clock-frequency = < 0xa21fe80 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:68 */
-			ahb-prescaler = < 0x1 >;         /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:69 */
-			apb1-prescaler = < 0x1 >;        /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:70 */
-			apb2-prescaler = < 0x1 >;        /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:71 */
+			clocks = < &pll >;               /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:73 */
+			clock-frequency = < 0x8f0d180 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:74 */
+			ahb-prescaler = < 0x1 >;         /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:75 */
+			apb1-prescaler = < 0x1 >;        /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:76 */
+			apb2-prescaler = < 0x1 >;        /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:77 */
 			phandle = < 0x2 >;               /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:117 */
 
 			/* node '/soc/rcc@40021000/reset-controller' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:223 */
 			rctl: reset-controller {
 				compatible = "st,stm32-rcc-rctl"; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:224 */
 				#reset-cells = < 0x1 >;           /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:225 */
-				phandle = < 0x4 >;                /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:313 */
+				phandle = < 0x8 >;                /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:313 */
 			};
 		};
 
@@ -243,6 +291,7 @@
 				#gpio-cells = < 0x2 >;        /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:255 */
 				reg = < 0x48000000 0x400 >;   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:256 */
 				clocks = < &rcc 0x4c 0x1 >;   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:257 */
+				phandle = < 0x20 >;           /* in ..\Desktop\Zephyr\blinky\boards\gen4_inverter_rev3.overlay:17 */
 			};
 
 			/* node '/soc/pin-controller@48000000/gpio@48000400' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:260 */
@@ -252,7 +301,7 @@
 				#gpio-cells = < 0x2 >;        /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:263 */
 				reg = < 0x48000400 0x400 >;   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:264 */
 				clocks = < &rcc 0x4c 0x2 >;   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:265 */
-				phandle = < 0xc >;            /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:86 */
+				phandle = < 0x10 >;           /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:92 */
 			};
 
 			/* node '/soc/pin-controller@48000000/gpio@48000800' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:268 */
@@ -262,7 +311,7 @@
 				#gpio-cells = < 0x2 >;        /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:271 */
 				reg = < 0x48000800 0x400 >;   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:272 */
 				clocks = < &rcc 0x4c 0x4 >;   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:273 */
-				phandle = < 0x1b >;           /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:34 */
+				phandle = < 0x1f >;           /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:36 */
 			};
 
 			/* node '/soc/pin-controller@48000000/gpio@48000c00' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:276 */
@@ -301,16 +350,40 @@
 				clocks = < &rcc 0x4c 0x40 >;  /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:305 */
 			};
 
+			/* node '/soc/pin-controller@48000000/adc1_in15_pb0' defined in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:27 */
+			adc1_in15_pb0: adc1_in15_pb0 {
+				pinmux = < 0x210 >; /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:28 */
+				phandle = < 0x4 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:145 */
+			};
+
+			/* node '/soc/pin-controller@48000000/adc1_in11_pb12' defined in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:39 */
+			adc1_in11_pb12: adc1_in11_pb12 {
+				pinmux = < 0x390 >; /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:40 */
+				phandle = < 0x3 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:145 */
+			};
+
+			/* node '/soc/pin-controller@48000000/adc2_in4_pa7' defined in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:71 */
+			adc2_in4_pa7: adc2_in4_pa7 {
+				pinmux = < 0xf0 >; /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:72 */
+				phandle = < 0x5 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:171 */
+			};
+
+			/* node '/soc/pin-controller@48000000/adc2_in12_pb2' defined in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:75 */
+			adc2_in12_pb2: adc2_in12_pb2 {
+				pinmux = < 0x250 >; /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:76 */
+				phandle = < 0x6 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:171 */
+			};
+
 			/* node '/soc/pin-controller@48000000/fdcan1_rx_pa11' defined in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:356 */
 			fdcan1_rx_pa11: fdcan1_rx_pa11 {
 				pinmux = < 0x169 >; /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:357 */
-				phandle = < 0xd >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:112 */
+				phandle = < 0x11 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:243 */
 			};
 
 			/* node '/soc/pin-controller@48000000/fdcan1_tx_pa12' defined in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:365 */
 			fdcan1_tx_pa12: fdcan1_tx_pa12 {
 				pinmux = < 0x189 >; /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:366 */
-				phandle = < 0xe >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:112 */
+				phandle = < 0x12 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:243 */
 			};
 
 			/* node '/soc/pin-controller@48000000/i2c1_scl_pa15' defined in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:380 */
@@ -318,7 +391,7 @@
 				pinmux = < 0x1e4 >; /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:381 */
 				bias-pull-up;       /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:382 */
 				drive-open-drain;   /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:383 */
-				phandle = < 0x7 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:104 */
+				phandle = < 0xb >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:211 */
 			};
 
 			/* node '/soc/pin-controller@48000000/i2c1_sda_pb7' defined in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:411 */
@@ -326,7 +399,7 @@
 				pinmux = < 0x2e4 >; /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:412 */
 				bias-pull-up;       /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:413 */
 				drive-open-drain;   /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:414 */
-				phandle = < 0x8 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:104 */
+				phandle = < 0xc >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:211 */
 			};
 
 			/* node '/soc/pin-controller@48000000/spi1_miso_pb4' defined in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:726 */
@@ -334,7 +407,7 @@
 				pinmux = < 0x285 >;            /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:727 */
 				bias-pull-down;                /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:728 */
 				slew-rate = "very-high-speed"; /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:729 */
-				phandle = < 0xa >;             /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:84 */
+				phandle = < 0xe >;             /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:90 */
 			};
 
 			/* node '/soc/pin-controller@48000000/spi1_mosi_pb5' defined in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:757 */
@@ -342,7 +415,7 @@
 				pinmux = < 0x2a5 >;            /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:758 */
 				bias-pull-down;                /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:759 */
 				slew-rate = "very-high-speed"; /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:760 */
-				phandle = < 0xb >;             /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:84 */
+				phandle = < 0xf >;             /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:90 */
 			};
 
 			/* node '/soc/pin-controller@48000000/spi1_sck_pb3' defined in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:825 */
@@ -350,20 +423,20 @@
 				pinmux = < 0x265 >;            /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:826 */
 				bias-pull-down;                /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:827 */
 				slew-rate = "very-high-speed"; /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:828 */
-				phandle = < 0x9 >;             /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:84 */
+				phandle = < 0xd >;             /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:90 */
 			};
 
 			/* node '/soc/pin-controller@48000000/usart3_rx_pb11' defined in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:1311 */
 			usart3_rx_pb11: usart3_rx_pb11 {
 				pinmux = < 0x367 >; /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:1312 */
-				phandle = < 0x6 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:76 */
+				phandle = < 0xa >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:82 */
 			};
 
 			/* node '/soc/pin-controller@48000000/usart3_tx_pb10' defined in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:1356 */
 			usart3_tx_pb10: usart3_tx_pb10 {
 				pinmux = < 0x347 >; /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:1357 */
 				bias-pull-up;       /* in modules\hal\stm32\dts\st\g4\stm32g431c(6-8-b)tx-pinctrl.dtsi:1358 */
-				phandle = < 0x5 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:76 */
+				phandle = < 0x9 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:82 */
 			};
 		};
 
@@ -397,10 +470,10 @@
 			clocks = < &rcc 0x58 0x40000 >;                  /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:330 */
 			resets = < &rctl 0x712 >;                        /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:331 */
 			interrupts = < 0x27 0x0 >;                       /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:332 */
-			pinctrl-0 = < &usart3_tx_pb10 &usart3_rx_pb11 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:76 */
-			pinctrl-names = "default";                       /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:77 */
-			current-speed = < 0x1c200 >;                     /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:78 */
-			status = "okay";                                 /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:79 */
+			pinctrl-0 = < &usart3_tx_pb10 &usart3_rx_pb11 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:82 */
+			pinctrl-names = "default";                       /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:83 */
+			current-speed = < 0x1c200 >;                     /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:84 */
+			status = "okay";                                 /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:85 */
 		};
 
 		/* node '/soc/serial@40004c00' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:336 */
@@ -451,11 +524,21 @@
 			             < 0x20 0x0 >;                    /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:375 */
 			interrupt-names = "event",
 			                  "error";                    /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:376 */
-			pinctrl-0 = < &i2c1_scl_pa15 &i2c1_sda_pb7 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:104 */
-			pinctrl-names = "default";                    /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:105 */
-			clock-frequency = < 0x61a80 >;                /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:106 */
-			status = "disabled";                          /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:107 */
-			phandle = < 0x18 >;                           /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:926 */
+			pinctrl-0 = < &i2c1_scl_pa15 &i2c1_sda_pb7 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:211 */
+			pinctrl-names = "default";                    /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:212 */
+			clock-frequency = < 0x61a80 >;                /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:213 */
+			status = "okay";                              /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:214 */
+			phandle = < 0x1c >;                           /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:926 */
+
+			/* node '/soc/i2c@40005400/eeprom@50' defined in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:221 */
+			eeprom0: eeprom@50 {
+				compatible = "atmel,at24"; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:222 */
+				reg = < 0x50 >;            /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:223 */
+				size = < 0x100 >;          /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:224 */
+				pagesize = < 0x10 >;       /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:225 */
+				address-width = < 0x8 >;   /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:226 */
+				timeout = < 0xa >;         /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:227 */
+			};
 		};
 
 		/* node '/soc/i2c@40005800' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:380 */
@@ -471,7 +554,7 @@
 			interrupt-names = "event",
 			                  "error";       /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:388 */
 			status = "disabled";             /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:389 */
-			phandle = < 0x19 >;              /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:934 */
+			phandle = < 0x1d >;              /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:934 */
 		};
 
 		/* node '/soc/i2c@40007800' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:392 */
@@ -487,7 +570,7 @@
 			interrupt-names = "event",
 			                  "error";         /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:400 */
 			status = "disabled";               /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:401 */
-			phandle = < 0x1a >;                /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:942 */
+			phandle = < 0x1e >;                /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:942 */
 		};
 
 		/* node '/soc/spi@40013000' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:404 */
@@ -500,18 +583,18 @@
 			interrupts = < 0x23 0x0 >;                                   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:409 */
 			clocks = < &rcc 0x60 0x1000 >;                               /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:410 */
 			st,spi-data-width = "full-4-to-16-bit";                      /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:411 */
-			pinctrl-0 = < &spi1_sck_pb3 &spi1_miso_pb4 &spi1_mosi_pb5 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:84 */
-			pinctrl-names = "default";                                   /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:85 */
-			cs-gpios = < &gpiob 0x6 0x1 >;                               /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:86 */
-			status = "okay";                                             /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:87 */
+			pinctrl-0 = < &spi1_sck_pb3 &spi1_miso_pb4 &spi1_mosi_pb5 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:90 */
+			pinctrl-names = "default";                                   /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:91 */
+			cs-gpios = < &gpiob 0x6 0x1 >;                               /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:92 */
+			status = "okay";                                             /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:93 */
 
-			/* node '/soc/spi@40013000/as5047d@0' defined in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:93 */
+			/* node '/soc/spi@40013000/as5047d@0' defined in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:99 */
 			encoder: as5047d@0 {
-				compatible = "ams,as5047d";        /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:94 */
-				reg = < 0x0 >;                     /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:95 */
-				spi-max-frequency = < 0x989680 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:96 */
-				spi-cpha;                          /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:97 */
-				spi-cs-setup-delay-ns = < 0x15e >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:98 */
+				compatible = "ams,as5047d";        /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:100 */
+				reg = < 0x0 >;                     /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:101 */
+				spi-max-frequency = < 0x4c4b40 >;  /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:104 */
+				spi-cpha;                          /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:105 */
+				spi-cs-setup-delay-ns = < 0x15e >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:106 */
 			};
 		};
 
@@ -552,11 +635,17 @@
 			             < 0x16 0x0 >;                             /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:441 */
 			interrupt-names = "int0",
 			                  "int1";                              /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:442 */
-			clocks = < &rcc 0x58 0x2000000 >;                      /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:443 */
 			bosch,mram-cfg = < 0x0 0x1c 0x8 0x3 0x3 0x0 0x3 0x3 >; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:444 */
-			pinctrl-0 = < &fdcan1_rx_pa11 &fdcan1_tx_pa12 >;       /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:112 */
-			pinctrl-names = "default";                             /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:113 */
-			status = "disabled";                                   /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:114 */
+			clocks = < &rcc 0x58 0x2000000 >,
+			         < &rcc 0x8 0x2380088 >;                       /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:236 */
+			clk-divider = < 0xa >;                                 /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:238 */
+			bitrate = < 0x7a120 >;                                 /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:239 */
+			sample-point = < 0x320 >;                              /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:240 */
+			bitrate-data = < 0xf4240 >;                            /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:241 */
+			sample-point-data = < 0x320 >;                         /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:242 */
+			pinctrl-0 = < &fdcan1_rx_pa11 &fdcan1_tx_pa12 >;       /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:243 */
+			pinctrl-names = "default";                             /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:244 */
+			status = "okay";                                       /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:245 */
 		};
 
 		/* node '/soc/timers@40007c00' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:448 */
@@ -918,7 +1007,7 @@
 			             < 0xf 0x0 >,
 			             < 0x10 0x0 >;      /* in zephyr\dts\arm\st\g4\stm32g431.dtsi:14 */
 			dma-requests = < 0x6 >;         /* in zephyr\dts\arm\st\g4\stm32g431.dtsi:15 */
-			phandle = < 0x10 >;             /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:789 */
+			phandle = < 0x14 >;             /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:789 */
 		};
 
 		/* node '/soc/dma@40020400' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:750 */
@@ -1132,7 +1221,7 @@
 				power-state-name = "suspend-to-idle"; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:45 */
 				substate-id = < 0x1 >;                /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:46 */
 				min-residency-us = < 0x14 >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:47 */
-				phandle = < 0x11 >;                   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:39 */
+				phandle = < 0x15 >;                   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:39 */
 			};
 
 			/* node '/cpus/power-states/state1' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:50 */
@@ -1141,7 +1230,7 @@
 				power-state-name = "suspend-to-idle"; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:52 */
 				substate-id = < 0x2 >;                /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:53 */
 				min-residency-us = < 0x64 >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:54 */
-				phandle = < 0x12 >;                   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:39 */
+				phandle = < 0x16 >;                   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:39 */
 			};
 		};
 	};
@@ -1161,9 +1250,9 @@
 		clk_hse: clk-hse {
 			#clock-cells = < 0x0 >;            /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:66 */
 			compatible = "st,stm32-hse-clock"; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:67 */
-			clock-frequency = < 0xf42400 >;    /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:54 */
-			status = "okay";                   /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:55 */
-			phandle = < 0x13 >;                /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:62 */
+			clock-frequency = < 0xf42400 >;    /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:60 */
+			status = "okay";                   /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:61 */
+			phandle = < 0x17 >;                /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:68 */
 		};
 
 		/* node '/clocks/clk-hsi' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:71 */
@@ -1203,12 +1292,12 @@
 		pll: pll {
 			#clock-cells = < 0x0 >;              /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:101 */
 			compatible = "st,stm32g4-pll-clock"; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:102 */
-			div-m = < 0x4 >;                     /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:59 */
-			mul-n = < 0x55 >;                    /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:60 */
-			div-r = < 0x2 >;                     /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:61 */
-			clocks = < &clk_hse >;               /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:62 */
-			status = "okay";                     /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:63 */
-			phandle = < 0x3 >;                   /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:67 */
+			div-m = < 0x4 >;                     /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:65 */
+			mul-n = < 0x4b >;                    /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:66 */
+			div-r = < 0x2 >;                     /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:67 */
+			clocks = < &clk_hse >;               /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:68 */
+			status = "okay";                     /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:69 */
+			phandle = < 0x7 >;                   /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:73 */
 		};
 	};
 
@@ -1223,7 +1312,7 @@
 		ts-cal2-temp = < 0x82 >;          /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:896 */
 		ts-cal-vrefanalog = < 0xbb8 >;    /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:897 */
 		io-channels = < &adc1 0x10 >;     /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:898 */
-		status = "disabled";              /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:899 */
+		status = "disabled";              /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:198 */
 	};
 
 	/* node '/vref' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:902 */
@@ -1232,7 +1321,7 @@
 		nvmem-cells = < &vrefint_otp >; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:904 */
 		vrefint-cal-mv = < 0xbb8 >;     /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:905 */
 		io-channels = < &adc1 0x12 >;   /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:906 */
-		status = "disabled";            /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:907 */
+		status = "disabled";            /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:203 */
 	};
 
 	/* node '/vbat' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:910 */
@@ -1247,7 +1336,7 @@
 	usb_fs_phy: usbphy {
 		compatible = "usb-nop-xceiv"; /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:918 */
 		#phy-cells = < 0x0 >;         /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:919 */
-		phandle = < 0xf >;            /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:735 */
+		phandle = < 0x13 >;           /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:735 */
 	};
 
 	/* node '/smbus1' defined in zephyr\dts\arm\st\g4\stm32g4.dtsi:922 */
@@ -1277,20 +1366,25 @@
 		status = "disabled";           /* in zephyr\dts\arm\st\g4\stm32g4.dtsi:943 */
 	};
 
-	/* node '/leds' defined in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:23 */
+	/* node '/leds' defined in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:25 */
 	leds: leds {
-		compatible = "gpio-leds"; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:24 */
+		compatible = "gpio-leds"; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:26 */
 
-		/* node '/leds/led_0' defined in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:27 */
+		/* node '/leds/led_0' defined in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:29 */
 		heartbeat_led: led_0 {
-			gpios = < &gpiob 0x9 0x0 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:28 */
-			label = "heartbeat";        /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:29 */
+			gpios = < &gpiob 0x9 0x0 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:30 */
+			label = "heartbeat";        /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:31 */
 		};
 
-		/* node '/leds/led_1' defined in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:33 */
+		/* node '/leds/led_1' defined in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:35 */
 		d1_led: led_1 {
-			gpios = < &gpioc 0xd 0x1 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:34 */
-			label = "D1";               /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:35 */
+			gpios = < &gpioc 0xd 0x1 >; /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:36 */
+			label = "D1";               /* in ..\Desktop\Zephyr\boards\gen4\gen4_inverter_rev3\gen4_inverter_rev3.dts:37 */
 		};
+	};
+
+	/* node '/zephyr,user' defined in ..\Desktop\Zephyr\blinky\boards\gen4_inverter_rev3.overlay:16 */
+	zephyr,user {
+		enc-index-gpios = < &gpioa 0x2 0x0 >; /* in ..\Desktop\Zephyr\blinky\boards\gen4_inverter_rev3.overlay:17 */
 	};
 };

@@ -6314,3 +6314,489 @@ events:
         - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
 ...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/Jeeva/zephyrproject/.venv/Lib/site-packages/cmake/data/share/cmake-4.5/Modules/FindPython/Support.cmake:2655 (find_program)"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Lib/site-packages/cmake/data/share/cmake-4.5/Modules/FindPython3.cmake:727 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/python.cmake:95 (find_package)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:115 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:88 (include_boilerplate)"
+      - "CMakeLists.txt:22 (find_package)"
+    mode: "program"
+    variable: "_Python3_EXECUTABLE_DEBUG"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.13_d"
+      - "python3_d"
+      - "python_d"
+    candidate_directories:
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/"
+    searched_directories:
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3.13_d.com"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3.13_d.exe"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3.13_d"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3_d.com"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3_d.exe"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3_d"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python_d.com"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python_d.exe"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python_d"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\Jeeva\\zephyrproject\\.venv\\Scripts"
+        - "C:\\Users\\Jeeva\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\Jeeva\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Users\\Jeeva\\StudioProjects\\FlutterApp_v8\\Gen4_Spinning-v8\\flyer\\flutter\\bin"
+        - "C:\\Users\\Jeeva\\Desktop\\Gen4\\Flutter_SDK\\flutter\\bin"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\cloudflared"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Users\\Jeeva\\.espressif\\eim_gui"
+        - "C:\\Ruby34-x64\\bin"
+        - "C:\\Ruby34-x64\\msys64\\ucrt64\\bin"
+        - "C:\\Ruby34-x64\\msys64\\usr\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\jre21\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\node"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Launcher"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\tools\\dart-sdk\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Pub\\Cache\\bin"
+        - "C:\\Users\\Jeeva\\.local\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Rclone.Rclone_Microsoft.Winget.Source_8wekyb3d8bbwe\\rclone-v1.75.0-windows-amd64"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/compiler/gcc/target.cmake:8 (find_program)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/FindTargetTools.cmake:129 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/kernel.cmake:68 (find_package)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:88 (include_boilerplate)"
+      - "CMakeLists.txt:22 (find_package)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "C:/Users/Jeeva/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc"
+    candidate_directories:
+      - "C:/Users/Jeeva/zephyr-sdk-1.0.1/gnu/"
+    searched_directories:
+      - "C:/Users/Jeeva/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc.com"
+    found: "C:/Users/Jeeva/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/Jeeva/zephyr-sdk-1.0.1/hosttools/qemu"
+        - "C:/Users/Jeeva/zephyr-sdk-1.0.1/hosttools/qemu-arc"
+        - "C:/Users/Jeeva/zephyr-sdk-1.0.1/hosttools/openocd"
+      ENV{PATH}:
+        - "C:\\Users\\Jeeva\\zephyrproject\\.venv\\Scripts"
+        - "C:\\Users\\Jeeva\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\Jeeva\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Users\\Jeeva\\StudioProjects\\FlutterApp_v8\\Gen4_Spinning-v8\\flyer\\flutter\\bin"
+        - "C:\\Users\\Jeeva\\Desktop\\Gen4\\Flutter_SDK\\flutter\\bin"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\cloudflared"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Users\\Jeeva\\.espressif\\eim_gui"
+        - "C:\\Ruby34-x64\\bin"
+        - "C:\\Ruby34-x64\\msys64\\ucrt64\\bin"
+        - "C:\\Ruby34-x64\\msys64\\usr\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\jre21\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\node"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Launcher"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\tools\\dart-sdk\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Pub\\Cache\\bin"
+        - "C:\\Users\\Jeeva\\.local\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Rclone.Rclone_Microsoft.Winget.Source_8wekyb3d8bbwe\\rclone-v1.75.0-windows-amd64"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
+...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/Jeeva/zephyrproject/.venv/Lib/site-packages/cmake/data/share/cmake-4.5/Modules/FindPython/Support.cmake:2655 (find_program)"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Lib/site-packages/cmake/data/share/cmake-4.5/Modules/FindPython3.cmake:727 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/python.cmake:95 (find_package)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:115 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:88 (include_boilerplate)"
+      - "CMakeLists.txt:22 (find_package)"
+    mode: "program"
+    variable: "_Python3_EXECUTABLE_DEBUG"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.13_d"
+      - "python3_d"
+      - "python_d"
+    candidate_directories:
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/"
+    searched_directories:
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3.13_d.com"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3.13_d.exe"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3.13_d"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3_d.com"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3_d.exe"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3_d"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python_d.com"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python_d.exe"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python_d"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\Jeeva\\zephyrproject\\.venv\\Scripts"
+        - "C:\\Users\\Jeeva\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\Jeeva\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Users\\Jeeva\\StudioProjects\\FlutterApp_v8\\Gen4_Spinning-v8\\flyer\\flutter\\bin"
+        - "C:\\Users\\Jeeva\\Desktop\\Gen4\\Flutter_SDK\\flutter\\bin"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\cloudflared"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Users\\Jeeva\\.espressif\\eim_gui"
+        - "C:\\Ruby34-x64\\bin"
+        - "C:\\Ruby34-x64\\msys64\\ucrt64\\bin"
+        - "C:\\Ruby34-x64\\msys64\\usr\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\jre21\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\node"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Launcher"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\tools\\dart-sdk\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Pub\\Cache\\bin"
+        - "C:\\Users\\Jeeva\\.local\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Rclone.Rclone_Microsoft.Winget.Source_8wekyb3d8bbwe\\rclone-v1.75.0-windows-amd64"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/compiler/gcc/target.cmake:8 (find_program)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/FindTargetTools.cmake:129 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/kernel.cmake:68 (find_package)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:88 (include_boilerplate)"
+      - "CMakeLists.txt:22 (find_package)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "C:/Users/Jeeva/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc"
+    candidate_directories:
+      - "C:/Users/Jeeva/zephyr-sdk-1.0.1/gnu/"
+    searched_directories:
+      - "C:/Users/Jeeva/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc.com"
+    found: "C:/Users/Jeeva/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/Jeeva/zephyr-sdk-1.0.1/hosttools/qemu"
+        - "C:/Users/Jeeva/zephyr-sdk-1.0.1/hosttools/qemu-arc"
+        - "C:/Users/Jeeva/zephyr-sdk-1.0.1/hosttools/openocd"
+      ENV{PATH}:
+        - "C:\\Users\\Jeeva\\zephyrproject\\.venv\\Scripts"
+        - "C:\\Users\\Jeeva\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\Jeeva\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Users\\Jeeva\\StudioProjects\\FlutterApp_v8\\Gen4_Spinning-v8\\flyer\\flutter\\bin"
+        - "C:\\Users\\Jeeva\\Desktop\\Gen4\\Flutter_SDK\\flutter\\bin"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\cloudflared"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Users\\Jeeva\\.espressif\\eim_gui"
+        - "C:\\Ruby34-x64\\bin"
+        - "C:\\Ruby34-x64\\msys64\\ucrt64\\bin"
+        - "C:\\Ruby34-x64\\msys64\\usr\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\jre21\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\node"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Launcher"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\tools\\dart-sdk\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Pub\\Cache\\bin"
+        - "C:\\Users\\Jeeva\\.local\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Rclone.Rclone_Microsoft.Winget.Source_8wekyb3d8bbwe\\rclone-v1.75.0-windows-amd64"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
+...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/Jeeva/zephyrproject/.venv/Lib/site-packages/cmake/data/share/cmake-4.5/Modules/FindPython/Support.cmake:2655 (find_program)"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Lib/site-packages/cmake/data/share/cmake-4.5/Modules/FindPython3.cmake:727 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/python.cmake:95 (find_package)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:115 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:88 (include_boilerplate)"
+      - "CMakeLists.txt:22 (find_package)"
+    mode: "program"
+    variable: "_Python3_EXECUTABLE_DEBUG"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.13_d"
+      - "python3_d"
+      - "python_d"
+    candidate_directories:
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/"
+    searched_directories:
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3.13_d.com"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3.13_d.exe"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3.13_d"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3_d.com"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3_d.exe"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python3_d"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python_d.com"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python_d.exe"
+      - "C:/Users/Jeeva/zephyrproject/.venv/Scripts/python_d"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\Jeeva\\zephyrproject\\.venv\\Scripts"
+        - "C:\\Users\\Jeeva\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\Jeeva\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Users\\Jeeva\\StudioProjects\\FlutterApp_v8\\Gen4_Spinning-v8\\flyer\\flutter\\bin"
+        - "C:\\Users\\Jeeva\\Desktop\\Gen4\\Flutter_SDK\\flutter\\bin"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\cloudflared"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Users\\Jeeva\\.espressif\\eim_gui"
+        - "C:\\Ruby34-x64\\bin"
+        - "C:\\Ruby34-x64\\msys64\\ucrt64\\bin"
+        - "C:\\Ruby34-x64\\msys64\\usr\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\jre21\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\node"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Launcher"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\tools\\dart-sdk\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Pub\\Cache\\bin"
+        - "C:\\Users\\Jeeva\\.local\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Rclone.Rclone_Microsoft.Winget.Source_8wekyb3d8bbwe\\rclone-v1.75.0-windows-amd64"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/compiler/gcc/target.cmake:8 (find_program)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/FindTargetTools.cmake:129 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/kernel.cmake:68 (find_package)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "C:/Users/Jeeva/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:88 (include_boilerplate)"
+      - "CMakeLists.txt:22 (find_package)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "C:/Users/Jeeva/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc"
+    candidate_directories:
+      - "C:/Users/Jeeva/zephyr-sdk-1.0.1/gnu/"
+    searched_directories:
+      - "C:/Users/Jeeva/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc.com"
+    found: "C:/Users/Jeeva/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/Jeeva/zephyr-sdk-1.0.1/hosttools/qemu"
+        - "C:/Users/Jeeva/zephyr-sdk-1.0.1/hosttools/qemu-arc"
+        - "C:/Users/Jeeva/zephyr-sdk-1.0.1/hosttools/openocd"
+      ENV{PATH}:
+        - "C:\\Users\\Jeeva\\zephyrproject\\.venv\\Scripts"
+        - "C:\\Users\\Jeeva\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\Jeeva\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Users\\Jeeva\\StudioProjects\\FlutterApp_v8\\Gen4_Spinning-v8\\flyer\\flutter\\bin"
+        - "C:\\Users\\Jeeva\\Desktop\\Gen4\\Flutter_SDK\\flutter\\bin"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\cloudflared"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Users\\Jeeva\\.espressif\\eim_gui"
+        - "C:\\Ruby34-x64\\bin"
+        - "C:\\Ruby34-x64\\msys64\\ucrt64\\bin"
+        - "C:\\Ruby34-x64\\msys64\\usr\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\jre21\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\node"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Launcher"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\tools\\dart-sdk\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Pub\\Cache\\bin"
+        - "C:\\Users\\Jeeva\\.local\\bin"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Rclone.Rclone_Microsoft.Winget.Source_8wekyb3d8bbwe\\rclone-v1.75.0-windows-amd64"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\Jeeva\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
+...

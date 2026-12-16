@@ -27,4 +27,17 @@ project(blinky)
 # Add our C files to the target "app" (created by Zephyr).
 # PRIVATE = these files are only part of this app.
 # Every new .c file you create must be listed here.
-target_sources(app PRIVATE src/main.c src/as5047d.c)
+target_sources(app PRIVATE
+  src/main.c
+  src/analog.c
+  src/sixstep.c
+  src/app_config.c
+  src/as5047d.c
+  src/encoder.c
+  src/encoder_tim2.c
+    src/encoder_calib.c
+    src/can_motor.c
+  src/monitor.c
+  src/motor_pwm.c
+  src/shell_cmds.c
+)

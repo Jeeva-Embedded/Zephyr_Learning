@@ -1,0 +1,19 @@
+/*
+ * Application overlay for gen4_inverter_rev3.
+ *
+ * An ".overlay" adds to or changes the board's devicetree for THIS app only.
+ * Zephyr picks it up automatically because the file is named after the
+ * board and placed in <app>/boards/.
+ *
+ * "zephyr,user" is a node reserved for applications.
+ * (The ADC channels are no longer listed here: analog.c runs the ADCs.)
+ * enc-index-gpios: the AS5047D index output "I" on PA2 (rev8 ENC_INDEX).
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/ {
+	zephyr,user {
+		enc-index-gpios = <&gpioa 2 GPIO_ACTIVE_HIGH>;
+	};
+};

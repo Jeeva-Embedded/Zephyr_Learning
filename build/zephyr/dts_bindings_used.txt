@@ -33,11 +33,15 @@ C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/watchdog/st,stm32-watchdog.yaml
 C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/watchdog/st,stm32-window-watchdog.yaml
 C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/i2c/st,stm32-i2c-v2.yaml
 C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/i2c/i2c-controller.yaml
+C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/mtd/atmel,at24.yaml
+C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/base/power.yaml
+C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/i2c/i2c-device.yaml
+C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/mtd/atmel,at2x-base.yaml
+C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/mtd/eeprom-base.yaml
 C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/spi/st,stm32-spi-fifo.yaml
 C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/spi/spi-controller.yaml
 C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/spi/st,stm32-spi-common.yaml
 C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/dts/bindings/ams,as5047d.yaml
-C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/base/power.yaml
 C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/spi/spi-device.yaml
 C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/can/st,stm32-fdcan.yaml
 C:/Users/Jeeva/zephyrproject/zephyr/dts/bindings/can/bosch,m_can-base.yaml

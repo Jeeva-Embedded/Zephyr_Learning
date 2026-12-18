@@ -12,6 +12,11 @@ Zephyr RTOS board bring-up for the **Gen4 inverter REV3** motor board
 | MCU | STM32G431CBT6: Cortex-M4F, run at 150 MHz (170 MHz max), 128 KB flash, 32 KB RAM |
 | Probe | STLINK-V3MINIE over SWD |
 
+**New to Zephyr?** Start with
+[docs/ZEPHYR_BRINGUP_GUIDE.md](docs/ZEPHYR_BRINGUP_GUIDE.md): what an RTOS
+and Zephyr are, installation, devicetree, Kconfig, drivers, creating this
+board, the build and linker, and the bring-up procedure, start to end.
+
 ---
 
 ## Status
@@ -74,6 +79,7 @@ Zephyr_Learning/
 │       ├── board.cmake                  flash runners (CubeProgrammer, OpenOCD, J-Link)
 │       ├── support/openocd.cfg          OpenOCD settings (ST-LINK, SWD, STM32G4)
 │       └── dts/bindings/ams,as5047d.yaml devicetree binding for the encoder
+├── docs/ZEPHYR_BRINGUP_GUIDE.md         beginner guide: RTOS, Zephyr, install, board, build, linker
 ├── docs/TIM1_GUIDE.md                   how to write the TIM1 PWM code with LL drivers
 └── blinky/                              bring-up application
     ├── CMakeLists.txt                   build script, adds BOARD_ROOT
@@ -278,6 +284,7 @@ and a command on its own (for example `motor`) lists its sub-commands.
 | `prot uv 40` / `prot ov 50` / `prot oc 12` | Under-voltage, over-voltage (V), over-current (A) limit |
 | `prot fet 110` / `prot mot 125` | MOSFET / motor temperature limit (°C) |
 | `prot regs` | ADC register dump |
+| `prot motntc off` / `on` | Ignore the motor thermistor checks until reset (bench only, e.g. no sensor on J12), then `fault clear` |
 | `fault` / `fault clear` | Show active faults / clear them (they come straight back if the cause is still there) |
 
 `prot` limits are RAM only: rev8's 40 V / 50 V / 12 A / 110 °C / 125 °C load at every reset.

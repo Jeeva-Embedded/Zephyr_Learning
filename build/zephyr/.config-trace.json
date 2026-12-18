@@ -322,17 +322,23 @@
     "CONFIG_INPUT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      36
+    ]
   ],
   [
     "CONFIG_WIFI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      37
+    ]
   ],
   [
     "CONFIG_MAIN_STACK_SIZE",
@@ -341,27 +347,30 @@
     "1024",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      64
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      38
     ]
   ],
   [
     "CONFIG_REGULATOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      39
+    ]
   ],
   [
     "CONFIG_SYSTEM_WORKQUEUE_STACK_SIZE",
     "y",
     "int",
     "1024",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      533
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      40
     ]
   ],
   [
@@ -369,10 +378,10 @@
     "y",
     "int",
     "2048",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      58
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      41
     ]
   ],
   [
@@ -382,8 +391,8 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      25
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      42
     ]
   ],
   [
@@ -400,9 +409,12 @@
     "CONFIG_BT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      44
+    ]
   ],
   [
     "CONFIG_FPU",
@@ -411,8 +423,8 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      30
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      45
     ]
   ],
   [
@@ -439,33 +451,45 @@
     "CONFIG_SENSOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      48
+    ]
   ],
   [
     "CONFIG_MIPI_DSI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      49
+    ]
   ],
   [
     "CONFIG_MEMC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      50
+    ]
   ],
   [
     "CONFIG_MODEM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      51
+    ]
   ],
   [
     "CONFIG_UART_INTERRUPT_DRIVEN",
@@ -482,10 +506,10 @@
     "y",
     "int",
     "500",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\i2c\\Kconfig",
-      41
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      53
     ]
   ],
   [
@@ -493,35 +517,44 @@
     "y",
     "int",
     "50",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\eeprom\\Kconfig",
-      19
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      54
     ]
   ],
   [
     "CONFIG_SPI_STM32_INTERRUPT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      55
+    ]
   ],
   [
     "CONFIG_SPI_STM32_DMA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      56
+    ]
   ],
   [
     "CONFIG_GNSS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      57
+    ]
   ],
   [
     "CONFIG_NUM_IRQS",
@@ -539,10 +572,10 @@
     "y",
     "int",
     "150000000",
-    "default",
+    "assign",
     [
-      "C:/Users/Jeeva/zephyrproject/zephyr/soc/st/stm32/Kconfig.defconfig",
-      100
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      59
     ]
   ],
   [
@@ -550,10 +583,10 @@
     "y",
     "int",
     "128",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\arch\\Kconfig",
-      352
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      60
     ]
   ],
   [
@@ -561,10 +594,10 @@
     "y",
     "hex",
     "0x8000000",
-    "default",
+    "assign",
     [
-      "C:/Users/Jeeva/zephyrproject/zephyr/soc/st/stm32/Kconfig.defconfig",
-      144
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      61
     ]
   ],
   [
@@ -572,10 +605,10 @@
     "y",
     "int",
     "1",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\smp\\Kconfig",
-      15
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      62
     ]
   ],
   [
@@ -583,10 +616,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:/Users/Jeeva/zephyrproject/zephyr/soc/st/stm32/Kconfig.defconfig",
-      18
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      63
     ]
   ],
   [
@@ -594,10 +627,10 @@
     "y",
     "int",
     "320",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      158
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      64
     ]
   ],
   [
@@ -607,8 +640,8 @@
     "1024",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      66
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      65
     ]
   ],
   [
@@ -616,10 +649,10 @@
     "y",
     "int",
     "10000",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      731
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      66
     ]
   ],
   [
@@ -627,10 +660,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      783
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      67
     ]
   ],
   [
@@ -638,10 +671,10 @@
     "y",
     "hex",
     "0",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      169
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      68
     ]
   ],
   [
@@ -649,10 +682,10 @@
     "y",
     "string",
     "__start",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      244
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      69
     ]
   ],
   [
@@ -662,26 +695,30 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/gen4_inverter_rev3_defconfig",
-      12
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      70
     ]
   ],
   [
     "CONFIG_CPU_HAS_CUSTOM_FIXED_SOC_MPU_REGIONS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      71
+    ]
   ],
   [
     "CONFIG_XIP",
     "y",
     "bool",
     "y",
-    "imply",
+    "assign",
     [
-      "CPU_CORTEX_M && ARM"
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      72
     ]
   ],
   [
@@ -698,25 +735,34 @@
     "CONFIG_COUNTER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      74
+    ]
   ],
   [
     "CONFIG_SHARED_INTERRUPTS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      75
+    ]
   ],
   [
     "CONFIG_SRAM_VECTOR_TABLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      76
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_UF2_FAMILY_ID",
@@ -744,45 +790,54 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:/Users/Jeeva/zephyrproject/zephyr/soc/st/stm32/Kconfig",
-      42
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      79
     ]
   ],
   [
     "CONFIG_PM_DEVICE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      80
+    ]
   ],
   [
     "CONFIG_OTP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      81
+    ]
   ],
   [
     "CONFIG_NVMEM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      82
+    ]
   ],
   [
     "CONFIG_TICKLESS_KERNEL",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      1107
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      83
     ]
   ],
   [
@@ -790,10 +845,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\timer\\Kconfig.cortex_m_systick",
-      9
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      84
     ]
   ],
   [
@@ -801,115 +856,142 @@
     "y",
     "int",
     "1",
-    "default",
+    "assign",
     [
-      "C:/Users/Jeeva/zephyrproject/zephyr/soc/st/stm32/Kconfig.defconfig",
-      131
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      85
     ]
   ],
   [
     "CONFIG_USE_DT_CODE_PARTITION",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      86
+    ]
   ],
   [
     "CONFIG_STM32_BACKUP_PROTECTION",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:/Users/Jeeva/zephyrproject/zephyr/soc/st/stm32/Kconfig.defconfig",
-      166
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      87
     ]
   ],
   [
     "CONFIG_DYNAMIC_THREAD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      88
+    ]
   ],
   [
     "CONFIG_MULTI_LEVEL_INTERRUPTS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      89
+    ]
   ],
   [
     "CONFIG_PM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      90
+    ]
   ],
   [
     "CONFIG_ZERO_LATENCY_IRQS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      91
+    ]
   ],
   [
     "CONFIG_NUM_METAIRQ_PRIORITIES",
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      112
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      92
     ]
   ],
   [
     "CONFIG_SRAM_SW_ISR_TABLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      93
+    ]
   ],
   [
     "CONFIG_CODE_DATA_RELOCATION_SRAM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      94
+    ]
   ],
   [
     "CONFIG_SYSTEM_CLOCK_HW_CYCLES_PER_SEC_RUNTIME_UPDATE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      95
+    ]
   ],
   [
     "CONFIG_POWER_DOMAIN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      96
+    ]
   ],
   [
     "CONFIG_NUM_PREEMPT_PRIORITIES",
     "y",
     "int",
     "15",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      54
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      97
     ]
   ],
   [
@@ -927,29 +1009,32 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\arch\\Kconfig",
-      653
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      99
     ]
   ],
   [
     "CONFIG_DYNAMIC_INTERRUPTS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      100
+    ]
   ],
   [
     "CONFIG_GEN_ISR_TABLES",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/cortex_m/Kconfig",
-      329
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      101
     ]
   ],
   [
@@ -959,8 +1044,8 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      53
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      102
     ]
   ],
   [
@@ -968,10 +1053,10 @@
     "y",
     "int",
     "20",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      591
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      103
     ]
   ],
   [
@@ -979,10 +1064,10 @@
     "y",
     "hex",
     "0",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      136
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      104
     ]
   ],
   [
@@ -990,70 +1075,88 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      769
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      105
     ]
   ],
   [
     "CONFIG_INIT_ARCH_HW_AT_BOOT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      106
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_S19",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      107
+    ]
   ],
   [
     "CONFIG_ROMSTART_RELOCATION_ROM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      108
+    ]
   ],
   [
     "CONFIG_RESET_INIT_PRIORITY",
     "y",
     "int",
     "35",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\reset\\Kconfig",
-      21
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      109
     ]
   ],
   [
     "CONFIG_TIMER_READS_ITS_FREQUENCY_AT_RUNTIME",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      110
+    ]
   ],
   [
     "CONFIG_FLASH",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      111
+    ]
   ],
   [
     "CONFIG_CODE_DATA_RELOCATION",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      112
+    ]
   ],
   [
     "CONFIG_HW_STACK_PROTECTION",
@@ -1062,8 +1165,8 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/gen4_inverter_rev3_defconfig",
-      13
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      113
     ]
   ],
   [
@@ -1080,51 +1183,66 @@
     "CONFIG_WUC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      115
+    ]
   ],
   [
     "CONFIG_MFD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      116
+    ]
   ],
   [
     "CONFIG_CACHE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      117
+    ]
   ],
   [
     "CONFIG_LOG",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      118
+    ]
   ],
   [
     "CONFIG_PM_CPU_OPS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      119
+    ]
   ],
   [
     "CONFIG_ARCH_SW_ISR_TABLE_ALIGN",
     "y",
     "int",
     "4",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\arch\\Kconfig",
-      738
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      120
     ]
   ],
   [
@@ -1132,65 +1250,77 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
-      19
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      121
     ]
   ],
   [
     "CONFIG_ASSERT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      122
+    ]
   ],
   [
     "CONFIG_CBPRINTF_CONVERT_CHECK_PTR",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\os\\Kconfig.cbprintf",
-      170
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      123
     ]
   ],
   [
     "CONFIG_DEVICE_DEPS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      124
+    ]
   ],
   [
     "CONFIG_UART_USE_RUNTIME_CONFIGURE",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\serial\\Kconfig",
-      59
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      125
     ]
   ],
   [
     "CONFIG_PINCTRL_KEEP_SLEEP_STATE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      126
+    ]
   ],
   [
     "CONFIG_SYSCON",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      127
+    ]
   ],
   [
     "CONFIG_SOC_EARLY_INIT_HOOK",
@@ -1209,27 +1339,30 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/gen4_inverter_rev3_defconfig",
-      8
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      129
     ]
   ],
   [
     "CONFIG_WINSTREAM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      130
+    ]
   ],
   [
     "CONFIG_COMMON_LIBC_MALLOC_ARENA_SIZE",
     "y",
     "int",
     "-1",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\libc\\common\\Kconfig",
-      64
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      131
     ]
   ],
   [
@@ -1237,10 +1370,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\arch\\Kconfig",
-      700
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      132
     ]
   ],
   [
@@ -1250,8 +1383,8 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      73
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      133
     ]
   ],
   [
@@ -1281,10 +1414,10 @@
     "y",
     "int",
     "4",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\arch\\Kconfig",
-      665
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      136
     ]
   ],
   [
@@ -1302,19 +1435,22 @@
     "CONFIG_BOOTLOADER_MCUBOOT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      138
+    ]
   ],
   [
     "CONFIG_KERNEL_MEM_POOL",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      673
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      139
     ]
   ],
   [
@@ -1322,65 +1458,77 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      14
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      140
     ]
   ],
   [
     "CONFIG_OUTPUT_DISASSEMBLY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      141
+    ]
   ],
   [
     "CONFIG_LINKER_USE_RELAX",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      330
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      142
     ]
   ],
   [
     "CONFIG_WATCHDOG",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      143
+    ]
   ],
   [
     "CONFIG_STATIC_INIT_GNU",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      144
+    ]
   ],
   [
     "CONFIG_BUILD_GAP_FILL_PATTERN",
     "y",
     "hex",
     "0xFF",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      760
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      145
     ]
   ],
   [
     "CONFIG_BUILD_ONLY_NO_BLOBS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      150
+    ]
   ],
   [
     "CONFIG_ZEPHYR_CMSIS_MODULE",
@@ -1429,9 +1577,12 @@
     "CONFIG_CMSIS_M_CHECK_DEVICE_DEFINES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      168
+    ]
   ],
   [
     "CONFIG_ZEPHYR_HAL_STM32_MODULE",
@@ -1448,33 +1599,45 @@
     "CONFIG_LVGL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      172
+    ]
   ],
   [
     "CONFIG_HAS_MEC_HAL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      173
+    ]
   ],
   [
     "CONFIG_HAS_MPFS_HAL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      174
+    ]
   ],
   [
     "CONFIG_HAS_MEC5_HAL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      175
+    ]
   ],
   [
     "CONFIG_HAS_STM32CUBE",
@@ -1500,41 +1663,56 @@
     "CONFIG_MIPI_SYST_LIB",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      178
+    ]
   ],
   [
     "CONFIG_HAS_TELINK_DRIVERS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      179
+    ]
   ],
   [
     "CONFIG_MCUBOOT_BOOTUTIL_LIB",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      180
+    ]
   ],
   [
     "CONFIG_WIFI_NM_WPA_SUPPLICANT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      181
+    ]
   ],
   [
     "CONFIG_ACPI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      262
+    ]
   ],
   [
     "CONFIG_BOARD",
@@ -1669,27 +1847,33 @@
     "CONFIG_HWINFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      286
+    ]
   ],
   [
     "CONFIG_STM32_ENABLE_DEBUG_SLEEP_STOP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      287
+    ]
   ],
   [
     "CONFIG_SWJ_ANALOG_PRIORITY",
     "y",
     "int",
     "49",
-    "default",
+    "assign",
     [
-      "C:/Users/Jeeva/zephyrproject/zephyr/soc/st/stm32/common/Kconfig",
-      37
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      288
     ]
   ],
   [
@@ -1707,9 +1891,12 @@
     "CONFIG_STM32_XSPIM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      290
+    ]
   ],
   [
     "CONFIG_HAS_STM32_FLASH_PREFETCH",
@@ -1725,28 +1912,34 @@
     "CONFIG_BUILD_OUTPUT_INFO_HEADER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      292
+    ]
   ],
   [
     "CONFIG_GPIO_INIT_PRIORITY",
     "y",
     "int",
     "40",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\gpio\\Kconfig",
-      50
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      293
     ]
   ],
   [
     "CONFIG_SHARED_MULTI_HEAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      294
+    ]
   ],
   [
     "CONFIG_ARCH",
@@ -1794,9 +1987,12 @@
     "CONFIG_MPU_ALLOW_FLASH_WRITE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      301
+    ]
   ],
   [
     "CONFIG_CPU_CORTEX_M",
@@ -1812,9 +2008,12 @@
     "CONFIG_ARM_ZIMAGE_HEADER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      307
+    ]
   ],
   [
     "CONFIG_ISA_THUMB2",
@@ -1842,10 +2041,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/Kconfig",
-      168
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      310
     ]
   ],
   [
@@ -1853,29 +2052,32 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/Kconfig",
-      186
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      311
     ]
   ],
   [
     "CONFIG_RUNTIME_NMI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      312
+    ]
   ],
   [
     "CONFIG_FAULT_DUMP",
     "y",
     "int",
     "2",
-    "default",
+    "assign",
     [
-      "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/Kconfig",
-      221
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      313
     ]
   ],
   [
@@ -1905,11 +2107,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/Kconfig",
-      330
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_FP_SOFTABI",
@@ -1924,10 +2123,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/Kconfig",
-      352
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      318
     ]
   ],
   [
@@ -1935,11 +2134,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/Kconfig",
-      360
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_FP16_ALT",
@@ -2033,44 +2229,53 @@
     "CONFIG_SW_VECTOR_RELAY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      333
+    ]
   ],
   [
     "CONFIG_CORTEX_M_DWT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      334
+    ]
   ],
   [
     "CONFIG_CORTEX_M_DEBUG_MONITOR_HOOK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      335
+    ]
   ],
   [
     "CONFIG_TRAP_UNALIGNED_ACCESS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      336
+    ]
   ],
   [
     "CONFIG_NULL_POINTER_EXCEPTION_DETECTION_NONE",
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/cortex_m/Kconfig",
-      423
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_NULL_POINTER_EXCEPTION_DETECTION_DWT",
@@ -2092,9 +2297,12 @@
     "CONFIG_CORTEX_M_ERRATUM_440977_WORKAROUND",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      342
+    ]
   ],
   [
     "CONFIG_MPU_STACK_GUARD",
@@ -2121,44 +2329,56 @@
     "CONFIG_MPU_DISABLE_BACKGROUND_MAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      345
+    ]
   ],
   [
     "CONFIG_CUSTOM_SECTION_ALIGN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      346
+    ]
   ],
   [
     "CONFIG_CUSTOM_SECTION_MIN_ALIGN_SIZE",
     "y",
     "int",
     "32",
-    "default",
+    "assign",
     [
-      "C:/Users/Jeeva/zephyrproject/zephyr/arch/arm/core/mpu/Kconfig",
-      88
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      347
     ]
   ],
   [
     "CONFIG_ARM_MPU_SRAM_WRITE_THROUGH",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      348
+    ]
   ],
   [
     "CONFIG_ARM_MPU_SKIP_ARCH_INIT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      349
+    ]
   ],
   [
     "CONFIG_HAS_SWO",
@@ -2204,25 +2424,34 @@
     "CONFIG_SEMIHOST",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      360
+    ]
   ],
   [
     "CONFIG_ISR_TABLE_SHELL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      361
+    ]
   ],
   [
     "CONFIG_ARCH_HAS_WORD_GRANULAR_ACCESS_INSTR_MEM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      362
+    ]
   ],
   [
     "CONFIG_ARCH_SUPPORTS_ROM_OFFSET",
@@ -2239,19 +2468,22 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\arch\\common\\Kconfig",
-      43
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      364
     ]
   ],
   [
     "CONFIG_EXCEPTION_DUMP_HOOK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      365
+    ]
   ],
   [
     "CONFIG_LITTLE_ENDIAN",
@@ -2269,10 +2501,10 @@
     "y",
     "int",
     "32",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\arch\\Kconfig",
-      310
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      367
     ]
   ],
   [
@@ -2280,27 +2512,33 @@
     "y",
     "hex",
     "0x20000000",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\arch\\Kconfig",
-      319
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      368
     ]
   ],
   [
     "CONFIG_USERSPACE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      369
+    ]
   ],
   [
     "CONFIG_NOINIT_SNIPPET_FIRST",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      370
+    ]
   ],
   [
     "CONFIG_GEN_PRIV_STACKS",
@@ -2316,35 +2554,44 @@
     "CONFIG_STACK_GROWS_UP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      372
+    ]
   ],
   [
     "CONFIG_FRAME_POINTER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      373
+    ]
   ],
   [
     "CONFIG_ISR_TABLES_LOCAL_DECLARATION",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      378
+    ]
   ],
   [
     "CONFIG_ARCH_DEVICE_STATE_ALIGN",
     "y",
     "int",
     "4",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\arch\\Kconfig",
-      675
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      379
     ]
   ],
   [
@@ -2352,11 +2599,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\arch\\Kconfig",
-      683
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_IRQ_VECTOR_TABLE_JUMP_BY_CODE",
@@ -2371,11 +2615,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\arch\\Kconfig",
-      711
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_GEN_SW_ISR_TABLE_SWITCH",
@@ -2390,27 +2631,33 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\arch\\Kconfig",
-      793
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      384
     ]
   ],
   [
     "CONFIG_EXTRA_EXCEPTION_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      385
+    ]
   ],
   [
     "CONFIG_SIMPLIFIED_EXCEPTION_CODES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      386
+    ]
   ],
   [
     "CONFIG_ARCH_MEM_DOMAIN_SUPPORTS_ISOLATED_STACKS",
@@ -2716,9 +2963,12 @@
     "CONFIG_CACHE_DOUBLEMAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      434
+    ]
   ],
   [
     "CONFIG_TOOLCHAIN_HAS_BUILTIN_FFS",
@@ -2746,10 +2996,10 @@
     "y",
     "int",
     "16",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      29
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      443
     ]
   ],
   [
@@ -2757,10 +3007,10 @@
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      72
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      444
     ]
   ],
   [
@@ -2790,19 +3040,22 @@
     "y",
     "int",
     "-128",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      101
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      447
     ]
   ],
   [
     "CONFIG_SCHED_DEADLINE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      448
+    ]
   ],
   [
     "CONFIG_THREAD_STACK_INFO",
@@ -2818,20 +3071,20 @@
     "CONFIG_THREAD_CUSTOM_DATA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      450
+    ]
   ],
   [
     "CONFIG_SCHED_SIMPLE",
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      273
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_SCHED_SCALABLE",
@@ -2862,11 +3115,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      325
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_SEM_LOCK_STRIPES",
@@ -2884,19 +3134,22 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      380
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      461
     ]
   ],
   [
     "CONFIG_NONZERO_SPINLOCK_SIZE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      462
+    ]
   ],
   [
     "CONFIG_THREAD_MONITOR",
@@ -2905,8 +3158,8 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      50
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      468
     ]
   ],
   [
@@ -2916,8 +3169,8 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      51
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      469
     ]
   ],
   [
@@ -2925,72 +3178,87 @@
     "y",
     "int",
     "32",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      428
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      470
     ]
   ],
   [
     "CONFIG_THREAD_RUNTIME_STATS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      471
+    ]
   ],
   [
     "CONFIG_THREAD_RUNTIME_STACK_SAFETY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      472
+    ]
   ],
   [
     "CONFIG_OBJ_CORE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      475
+    ]
   ],
   [
     "CONFIG_WORKQUEUE_WORK_TIMEOUT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      476
+    ]
   ],
   [
     "CONFIG_SYSTEM_WORKQUEUE_PRIORITY",
     "y",
     "int",
     "-1",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      539
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      481
     ]
   ],
   [
     "CONFIG_SYSTEM_WORKQUEUE_NO_YIELD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      482
+    ]
   ],
   [
     "CONFIG_SYSTEM_WORKQUEUE_WORK_TIMEOUT_MS",
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      557
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      483
     ]
   ],
   [
@@ -3008,10 +3276,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      583
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      495
     ]
   ],
   [
@@ -3019,61 +3287,76 @@
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      602
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      496
     ]
   ],
   [
     "CONFIG_TIMESLICE_PER_THREAD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      497
+    ]
   ],
   [
     "CONFIG_TIMER_OBSERVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      498
+    ]
   ],
   [
     "CONFIG_POLL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      504
+    ]
   ],
   [
     "CONFIG_MEM_SLAB_POINTER_VALIDATE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      505
+    ]
   ],
   [
     "CONFIG_MEM_SLAB_TRACE_MAX_UTILIZATION",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      506
+    ]
   ],
   [
     "CONFIG_NUM_MBOX_ASYNC_MSGS",
     "y",
     "int",
     "10",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      651
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      507
     ]
   ],
   [
@@ -3093,17 +3376,20 @@
     "0",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      62
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      509
     ]
   ],
   [
     "CONFIG_HEAP_MEM_POOL_IGNORE_MIN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      510
+    ]
   ],
   [
     "CONFIG_SWAP_NONATOMIC",
@@ -3120,10 +3406,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      779
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      514
     ]
   ],
   [
@@ -3131,11 +3417,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      790
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_TIMEOUT_BACKEND_MINHEAP",
@@ -3174,19 +3457,22 @@
     "y",
     "int",
     "365",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig",
-      902
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      520
     ]
   ],
   [
     "CONFIG_USE_SWITCH",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      527
+    ]
   ],
   [
     "CONFIG_USE_SWITCH_SUPPORTED",
@@ -3233,37 +3519,44 @@
     "CONFIG_DEVICE_MUTABLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      543
+    ]
   ],
   [
     "CONFIG_DEVICE_DT_METADATA",
     "y",
     "bool",
     "y",
-    "imply",
+    "assign",
     [
-      "SHELL_DEVICE_HELPERS && SHELL"
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      544
     ]
   ],
   [
     "CONFIG_DEVICE_DEINIT_SUPPORT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      545
+    ]
   ],
   [
     "CONFIG_KERNEL_INIT_PRIORITY_OBJECTS",
     "y",
     "int",
     "30",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig.device",
-      50
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      551
     ]
   ],
   [
@@ -3271,10 +3564,10 @@
     "y",
     "int",
     "35",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig.device",
-      58
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      552
     ]
   ],
   [
@@ -3282,10 +3575,10 @@
     "y",
     "int",
     "40",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig.device",
-      66
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      553
     ]
   ],
   [
@@ -3293,10 +3586,10 @@
     "y",
     "int",
     "50",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig.device",
-      72
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      554
     ]
   ],
   [
@@ -3304,59 +3597,77 @@
     "y",
     "int",
     "90",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\kernel\\Kconfig.device",
-      80
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      555
     ]
   ],
   [
     "CONFIG_ADC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      576
+    ]
   ],
   [
     "CONFIG_AUDIO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      577
+    ]
   ],
   [
     "CONFIG_AUXDISPLAY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      578
+    ]
   ],
   [
     "CONFIG_BBRAM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      579
+    ]
   ],
   [
     "CONFIG_BIOMETRICS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      580
+    ]
   ],
   [
     "CONFIG_BUZZER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      581
+    ]
   ],
   [
     "CONFIG_CAN",
@@ -3365,8 +3676,8 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      69
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      582
     ]
   ],
   [
@@ -3374,10 +3685,10 @@
     "y",
     "int",
     "80",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig",
-      22
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      583
     ]
   ],
   [
@@ -3385,10 +3696,10 @@
     "y",
     "int",
     "125000",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig",
-      28
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      584
     ]
   ],
   [
@@ -3396,10 +3707,10 @@
     "y",
     "int",
     "1000000",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig",
-      35
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      585
     ]
   ],
   [
@@ -3407,27 +3718,33 @@
     "y",
     "int",
     "50",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig",
-      43
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      586
     ]
   ],
   [
     "CONFIG_CAN_SHELL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      587
+    ]
   ],
   [
     "CONFIG_CAN_ACCEPT_RTR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      588
+    ]
   ],
   [
     "CONFIG_CAN_FD_MODE",
@@ -3436,35 +3753,41 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      70
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      589
     ]
   ],
   [
     "CONFIG_CAN_MANUAL_RECOVERY_MODE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      590
+    ]
   ],
   [
     "CONFIG_CAN_RX_TIMESTAMP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      591
+    ]
   ],
   [
     "CONFIG_CAN_TRANSCEIVER_INIT_PRIORITY",
     "y",
     "int",
     "45",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\transceiver\\Kconfig",
-      10
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      596
     ]
   ],
   [
@@ -3492,10 +3815,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig.stm32",
-      53
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      601
     ]
   ],
   [
@@ -3503,10 +3826,10 @@
     "y",
     "int",
     "28",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig.stm32",
-      63
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      602
     ]
   ],
   [
@@ -3514,45 +3837,54 @@
     "y",
     "int",
     "8",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\can\\Kconfig.stm32",
-      71
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      603
     ]
   ],
   [
     "CONFIG_CHARGER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      604
+    ]
   ],
   [
     "CONFIG_CLOCK_CONTROL_SHELL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      605
+    ]
   ],
   [
     "CONFIG_CLOCK_CONTROL_FIXED_RATE_CLOCK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      606
+    ]
   ],
   [
     "CONFIG_CLOCK_CONTROL_NRF_ONOFF",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\clock_control\\Kconfig.nrf",
-      15
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      607
     ]
   ],
   [
@@ -3560,10 +3892,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\clock_control\\Kconfig.stm32",
-      11
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      608
     ]
   ],
   [
@@ -3581,27 +3913,33 @@
     "CONFIG_CLOCK_MONITOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      610
+    ]
   ],
   [
     "CONFIG_COMPARATOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      611
+    ]
   ],
   [
     "CONFIG_CONSOLE_INPUT_MAX_LINE_LEN",
     "y",
     "int",
     "128",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\console\\Kconfig",
-      16
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      612
     ]
   ],
   [
@@ -3618,19 +3956,22 @@
     "CONFIG_CONSOLE_HANDLER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      614
+    ]
   ],
   [
     "CONFIG_CONSOLE_INIT_PRIORITY",
     "y",
     "int",
     "60",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\console\\Kconfig",
-      37
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      615
     ]
   ],
   [
@@ -3640,161 +3981,218 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/boards/gen4/gen4_inverter_rev3/gen4_inverter_rev3_defconfig",
-      9
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      616
     ]
   ],
   [
     "CONFIG_UART_CONSOLE_DEBUG_SERVER_HOOKS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      617
+    ]
   ],
   [
     "CONFIG_UART_CONSOLE_MCUMGR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      618
+    ]
   ],
   [
     "CONFIG_RAM_CONSOLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      619
+    ]
   ],
   [
     "CONFIG_IPM_CONSOLE_SENDER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      620
+    ]
   ],
   [
     "CONFIG_IPM_CONSOLE_RECEIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      621
+    ]
   ],
   [
     "CONFIG_UART_MCUMGR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      622
+    ]
   ],
   [
     "CONFIG_EFI_CONSOLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      623
+    ]
   ],
   [
     "CONFIG_COREDUMP_DEVICE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      624
+    ]
   ],
   [
     "CONFIG_CRC_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      625
+    ]
   ],
   [
     "CONFIG_CRYPTO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      626
+    ]
   ],
   [
     "CONFIG_DAC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      627
+    ]
   ],
   [
     "CONFIG_DAI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      628
+    ]
   ],
   [
     "CONFIG_DALI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      629
+    ]
   ],
   [
     "CONFIG_DEBUG_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      630
+    ]
   ],
   [
     "CONFIG_DISK_DRIVERS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      631
+    ]
   ],
   [
     "CONFIG_DISPLAY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      632
+    ]
   ],
   [
     "CONFIG_DMA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      633
+    ]
   ],
   [
     "CONFIG_DP_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      634
+    ]
   ],
   [
     "CONFIG_EDAC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      635
+    ]
   ],
   [
     "CONFIG_EEPROM",
@@ -3803,8 +4201,8 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      37
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      636
     ]
   ],
   [
@@ -3814,8 +4212,8 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      39
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      637
     ]
   ],
   [
@@ -3823,10 +4221,10 @@
     "y",
     "int",
     "256",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\eeprom\\Kconfig",
-      33
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      638
     ]
   ],
   [
@@ -3844,10 +4242,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\eeprom\\Kconfig",
-      56
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      640
     ]
   ],
   [
@@ -3855,155 +4253,197 @@
     "y",
     "int",
     "80",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\eeprom\\Kconfig",
-      88
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      641
     ]
   ],
   [
     "CONFIG_ENTROPY_GENERATOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      642
+    ]
   ],
   [
     "CONFIG_ESPI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      643
+    ]
   ],
   [
     "CONFIG_MDIO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      644
+    ]
   ],
   [
     "CONFIG_ARM_SCMI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      649
+    ]
   ],
   [
     "CONFIG_FLASH_FILL_GENERIC_IMPLEMENTATION",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\flash\\Kconfig",
-      72
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      652
     ]
   ],
   [
     "CONFIG_FPGA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      653
+    ]
   ],
   [
     "CONFIG_FUEL_GAUGE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      654
+    ]
   ],
   [
     "CONFIG_GPIO_SHELL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      655
+    ]
   ],
   [
     "CONFIG_GPIO_GET_DIRECTION",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      656
+    ]
   ],
   [
     "CONFIG_GPIO_GET_CONFIG",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      657
+    ]
   ],
   [
     "CONFIG_GPIO_HOGS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      658
+    ]
   ],
   [
     "CONFIG_GPIO_ENABLE_DISABLE_INTERRUPT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      659
+    ]
   ],
   [
     "CONFIG_GPIO_STM32",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\gpio\\Kconfig.stm32",
-      9
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      660
     ]
   ],
   [
     "CONFIG_HAPTICS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      661
+    ]
   ],
   [
     "CONFIG_HWSPINLOCK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      662
+    ]
   ],
   [
     "CONFIG_I2C_SHELL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      663
+    ]
   ],
   [
     "CONFIG_I2C_SHELL_BUFFER_SIZE",
     "y",
     "int",
     "16",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\i2c\\Kconfig",
-      27
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      664
     ]
   ],
   [
@@ -4020,43 +4460,55 @@
     "CONFIG_I2C_CALLBACK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      666
+    ]
   ],
   [
     "CONFIG_I2C_BUS_RECOVERY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      667
+    ]
   ],
   [
     "CONFIG_I2C_RTIO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      668
+    ]
   ],
   [
     "CONFIG_I2C_TARGET",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      669
+    ]
   ],
   [
     "CONFIG_I2C_STM32",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\i2c\\Kconfig.stm32",
-      6
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      670
     ]
   ],
   [
@@ -4075,45 +4527,54 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\i2c\\Kconfig.stm32",
-      34
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      672
     ]
   ],
   [
     "CONFIG_I2C_STM32_BUS_RECOVERY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      673
+    ]
   ],
   [
     "CONFIG_I2C_STM32_V2_TIMING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      674
+    ]
   ],
   [
     "CONFIG_I2C_STM32_V2_DMA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      675
+    ]
   ],
   [
     "CONFIG_I2C_STM32_WAIT_BUS_IDLE_TIMEOUT_USEC",
     "y",
     "int",
     "2000",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\i2c\\Kconfig.stm32",
-      72
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      676
     ]
   ],
   [
@@ -4121,37 +4582,43 @@
     "y",
     "int",
     "50",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\i2c\\Kconfig",
-      209
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      677
     ]
   ],
   [
     "CONFIG_I2S",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      678
+    ]
   ],
   [
     "CONFIG_I3C",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      679
+    ]
   ],
   [
     "CONFIG_INTC_INIT_PRIORITY",
     "y",
     "int",
     "40",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\interrupt_controller\\Kconfig",
-      45
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      684
     ]
   ],
   [
@@ -4159,10 +4626,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\interrupt_controller\\Kconfig.stm32",
-      11
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      685
     ]
   ],
   [
@@ -4170,131 +4637,176 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\interrupt_controller\\Kconfig.stm32",
-      18
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      686
     ]
   ],
   [
     "CONFIG_IPM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      689
+    ]
   ],
   [
     "CONFIG_LED",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      690
+    ]
   ],
   [
     "CONFIG_LED_STRIP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      691
+    ]
   ],
   [
     "CONFIG_LIN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      692
+    ]
   ],
   [
     "CONFIG_LORA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      693
+    ]
   ],
   [
     "CONFIG_MBOX",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      694
+    ]
   ],
   [
     "CONFIG_MIPI_DBI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      695
+    ]
   ],
   [
     "CONFIG_MM_DRV",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      707
+    ]
   ],
   [
     "CONFIG_MSPI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      708
+    ]
   ],
   [
     "CONFIG_MUX",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      709
+    ]
   ],
   [
     "CONFIG_NET_DRIVERS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      710
+    ]
   ],
   [
     "CONFIG_OPAMP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      711
+    ]
   ],
   [
     "CONFIG_PCIE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      712
+    ]
   ],
   [
     "CONFIG_PCIE_ENDPOINT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      713
+    ]
   ],
   [
     "CONFIG_PECI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      714
+    ]
   ],
   [
     "CONFIG_PINCTRL",
@@ -4313,35 +4825,44 @@
     "CONFIG_PINCTRL_DYNAMIC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      716
+    ]
   ],
   [
     "CONFIG_PINCTRL_MCHP_COMMON",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      717
+    ]
   ],
   [
     "CONFIG_PINCTRL_NPCX_EX",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      718
+    ]
   ],
   [
     "CONFIG_PINCTRL_STM32",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\pinctrl\\Kconfig.stm32",
-      6
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      719
     ]
   ],
   [
@@ -4349,94 +4870,121 @@
     "y",
     "int",
     "2",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\pinctrl\\Kconfig.stm32",
-      15
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      720
     ]
   ],
   [
     "CONFIG_PS2",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      721
+    ]
   ],
   [
     "CONFIG_PSI5",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      722
+    ]
   ],
   [
     "CONFIG_PTP_CLOCK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      723
+    ]
   ],
   [
     "CONFIG_PULSE_IO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      724
+    ]
   ],
   [
     "CONFIG_PWM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      725
+    ]
   ],
   [
     "CONFIG_RESET_STM32",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\reset\\Kconfig.stm32",
-      6
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      730
     ]
   ],
   [
     "CONFIG_RETAINED_MEM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      731
+    ]
   ],
   [
     "CONFIG_RTC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      732
+    ]
   ],
   [
     "CONFIG_SDHC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      733
+    ]
   ],
   [
     "CONFIG_SENT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      734
+    ]
   ],
   [
     "CONFIG_SERIAL_HAS_DRIVER",
@@ -4463,144 +5011,186 @@
     "y",
     "int",
     "50",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\serial\\Kconfig",
-      36
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      741
     ]
   ],
   [
     "CONFIG_UART_LINE_CTRL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      742
+    ]
   ],
   [
     "CONFIG_UART_DRV_CMD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      743
+    ]
   ],
   [
     "CONFIG_UART_WIDE_DATA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      744
+    ]
   ],
   [
     "CONFIG_UART_ASYNC_RX_HELPER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      745
+    ]
   ],
   [
     "CONFIG_UART_SHELL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      746
+    ]
   ],
   [
     "CONFIG_UART_NPCX_FIFO_EX",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      751
+    ]
   ],
   [
     "CONFIG_UART_STM32",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\serial\\Kconfig.stm32",
-      8
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      752
     ]
   ],
   [
     "CONFIG_UART_STM32_ABNORMAL_RTS_ERRATUM_WORKAROUND",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      753
+    ]
   ],
   [
     "CONFIG_SMBUS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      754
+    ]
   ],
   [
     "CONFIG_SPI_SHELL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      755
+    ]
   ],
   [
     "CONFIG_SPI_ASYNC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      756
+    ]
   ],
   [
     "CONFIG_SPI_RTIO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      757
+    ]
   ],
   [
     "CONFIG_SPI_PERIPHERAL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      758
+    ]
   ],
   [
     "CONFIG_SPI_SLAVE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      759
+    ]
   ],
   [
     "CONFIG_SPI_EXTENDED_MODES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      760
+    ]
   ],
   [
     "CONFIG_SPI_INIT_PRIORITY",
     "y",
     "int",
     "50",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\spi\\Kconfig",
-      93
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      761
     ]
   ],
   [
@@ -4608,10 +5198,10 @@
     "y",
     "int",
     "200",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\spi\\Kconfig",
-      99
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      762
     ]
   ],
   [
@@ -4619,27 +5209,33 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\spi\\Kconfig.stm32",
-      8
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      763
     ]
   ],
   [
     "CONFIG_STEPPER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      764
+    ]
   ],
   [
     "CONFIG_TIMEAWARE_GPIO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      765
+    ]
   ],
   [
     "CONFIG_TIMER_HAS_64BIT_CYCLE_COUNTER",
@@ -4655,19 +5251,22 @@
     "CONFIG_SYSTEM_CLOCK_SLOPPY_IDLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      771
+    ]
   ],
   [
     "CONFIG_SYSTEM_CLOCK_INIT_PRIORITY",
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\timer\\Kconfig",
-      60
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      772
     ]
   ],
   [
@@ -4705,10 +5304,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\timer\\Kconfig.cortex_m_systick",
-      32
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      776
     ]
   ],
   [
@@ -4716,43 +5315,55 @@
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\drivers\\timer\\Kconfig.cortex_m_systick",
-      47
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      777
     ]
   ],
   [
     "CONFIG_CORTEX_M_SYSTICK_LPM_TIMER_NONE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      778
+    ]
   ],
   [
     "CONFIG_CORTEX_M_SYSTICK_LPM_TIMER_COUNTER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      779
+    ]
   ],
   [
     "CONFIG_CORTEX_M_SYSTICK_LPM_TIMER_HOOKS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      780
+    ]
   ],
   [
     "CONFIG_CORTEX_M_SYSTICK_RESET_BY_LPM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      781
+    ]
   ],
   [
     "CONFIG_SYSTEM_TIMER_HAS_LPM_COMPANION_SUPPORT",
@@ -4769,144 +5380,195 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     null
   ],
   [
     "CONFIG_UAOL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      786
+    ]
   ],
   [
     "CONFIG_USB_BC12",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      787
+    ]
   ],
   [
     "CONFIG_UDC_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      788
+    ]
   ],
   [
     "CONFIG_UHC_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      789
+    ]
   ],
   [
     "CONFIG_UVB",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      790
+    ]
   ],
   [
     "CONFIG_USB_DEVICE_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      791
+    ]
   ],
   [
     "CONFIG_USBC_TCPC_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      798
+    ]
   ],
   [
     "CONFIG_USBC_VBUS_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      799
+    ]
   ],
   [
     "CONFIG_USBC_PPC_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      800
+    ]
   ],
   [
     "CONFIG_VIDEO_DRIVERS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      801
+    ]
   ],
   [
     "CONFIG_VIRTIO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      802
+    ]
   ],
   [
     "CONFIG_VIRTUALIZATION",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      803
+    ]
   ],
   [
     "CONFIG_W1",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      804
+    ]
   ],
   [
     "CONFIG_TEE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      805
+    ]
   ],
   [
     "CONFIG_REQUIRES_FULL_LIBC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      808
+    ]
   ],
   [
     "CONFIG_REQUIRES_FLOAT_PRINTF",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      809
+    ]
   ],
   [
     "CONFIG_LIBC_ALLOW_LESS_THAN_64BIT_TIME",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      810
+    ]
   ],
   [
     "CONFIG_FULL_LIBC_SUPPORTED",
@@ -4953,11 +5615,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\libc\\Kconfig",
-      81
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_EXTERNAL_LIBC",
@@ -4981,17 +5640,23 @@
     "CONFIG_COMMON_LIBC_ASCTIME_R",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      822
+    ]
   ],
   [
     "CONFIG_COMMON_LIBC_CTIME_R",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      823
+    ]
   ],
   [
     "CONFIG_COMMON_LIBC_TIME",
@@ -5008,9 +5673,10 @@
     "y",
     "bool",
     "y",
-    "imply",
+    "assign",
     [
-      "PICOLIBC && PICOLIBC_SUPPORTED && <choice LIBC_IMPLEMENTATION>"
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      825
     ]
   ],
   [
@@ -5018,10 +5684,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\libc\\common\\Kconfig",
-      88
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      826
     ]
   ],
   [
@@ -5029,19 +5695,22 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\libc\\common\\Kconfig",
-      97
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      827
     ]
   ],
   [
     "CONFIG_COMMON_LIBC_REMOVE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      828
+    ]
   ],
   [
     "CONFIG_LIBC_ERRNO",
@@ -5058,10 +5727,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\libc\\common\\Kconfig",
-      132
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      830
     ]
   ],
   [
@@ -5069,18 +5738,15 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\libc\\picolibc\\Kconfig",
-      9
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_PICOLIBC_IO_FLOAT",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     null
   ],
   [
@@ -5088,10 +5754,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\libc\\Kconfig",
-      173
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      833
     ]
   ],
   [
@@ -5109,87 +5775,111 @@
     "CONFIG_CPP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      840
+    ]
   ],
   [
     "CONFIG_SYS_HASH_FUNC32",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      850
+    ]
   ],
   [
     "CONFIG_SYS_HASH_MAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      856
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_VALIDATE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      862
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_STRESS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      863
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      864
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_ALLOC_LOOPS",
     "y",
     "int",
     "3",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\heap\\Kconfig",
-      36
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      865
     ]
   ],
   [
     "CONFIG_SYS_HEAP_RUNTIME_STATS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      866
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_ARRAY_SIZE",
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\heap\\Kconfig",
-      57
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      867
     ]
   ],
   [
     "CONFIG_SYS_HEAP_LISTENER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      868
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_HARDENING_NONE",
@@ -5204,11 +5894,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\heap\\Kconfig",
-      84
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_SYS_HEAP_HARDENING_MODERATE",
@@ -5249,20 +5936,20 @@
     "CONFIG_SYS_HEAP_KASAN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      875
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_SMALL_ONLY",
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\heap\\Kconfig",
-      330
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_SYS_HEAP_BIG_ONLY",
@@ -5284,91 +5971,121 @@
     "CONFIG_MULTI_HEAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      879
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_STATS_LOGGING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      880
+    ]
   ],
   [
     "CONFIG_SYS_MEM_BLOCKS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      886
+    ]
   ],
   [
     "CONFIG_MIDI2_UMP_STREAM_RESPONDER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      892
+    ]
   ],
   [
     "CONFIG_NET_BUF",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      895
+    ]
   ],
   [
     "CONFIG_ZVFS_OPEN_IGNORE_MIN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      900
+    ]
   ],
   [
     "CONFIG_PRINTK_SYNC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      901
+    ]
   ],
   [
     "CONFIG_MPSC_PBUF",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      902
+    ]
   ],
   [
     "CONFIG_SPSC_PBUF",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      903
+    ]
   ],
   [
     "CONFIG_RESET_ON_FATAL_ERROR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      904
+    ]
   ],
   [
     "CONFIG_BOOT_BANNER",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\os\\Kconfig",
-      154
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      905
     ]
   ],
   [
@@ -5376,10 +6093,10 @@
     "y",
     "string",
     "Booting Zephyr OS build",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\os\\Kconfig",
-      162
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      906
     ]
   ],
   [
@@ -5387,35 +6104,44 @@
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\os\\Kconfig",
-      169
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      907
     ]
   ],
   [
     "CONFIG_BOOT_CLEAR_SCREEN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      908
+    ]
   ],
   [
     "CONFIG_BOOTARGS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      909
+    ]
   ],
   [
     "CONFIG_BOOT_FDT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      910
+    ]
   ],
   [
     "CONFIG_ATOMIC_OPERATIONS_BUILTIN",
@@ -5432,11 +6158,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\os\\Kconfig.cbprintf",
-      6
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_CBPRINTF_NANO",
@@ -5451,11 +6174,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\os\\Kconfig.cbprintf",
-      29
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_CBPRINTF_REDUCED_INTEGRAL",
@@ -5470,110 +6190,140 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\os\\Kconfig.cbprintf",
-      68
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      922
     ]
   ],
   [
     "CONFIG_CBPRINTF_FP_A_SUPPORT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      923
+    ]
   ],
   [
     "CONFIG_CBPRINTF_LIBC_SUBSTS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      924
+    ]
   ],
   [
     "CONFIG_CBPRINTF_PACKAGE_LONGDOUBLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      925
+    ]
   ],
   [
     "CONFIG_CBPRINTF_STATIC_PACKAGE_CHECK_ALIGNMENT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      926
+    ]
   ],
   [
     "CONFIG_ZVFS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      927
+    ]
   ],
   [
     "CONFIG_CPU_LOAD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      928
+    ]
   ],
   [
     "CONFIG_CPU_LOAD_METRIC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      929
+    ]
   ],
   [
     "CONFIG_SMF",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      932
+    ]
   ],
   [
     "CONFIG_LIBGCC_RTLIB",
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\runtime\\Kconfig",
-      13
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_JSON_LIBRARY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      938
+    ]
   ],
   [
     "CONFIG_RING_BUFFER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      939
+    ]
   ],
   [
     "CONFIG_RING_BUFFER_LARGE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      940
+    ]
   ],
   [
     "CONFIG_NOTIFY",
@@ -5589,9 +6339,12 @@
     "CONFIG_BASE64",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      942
+    ]
   ],
   [
     "CONFIG_ONOFF",
@@ -5607,17 +6360,23 @@
     "CONFIG_UTF8",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      944
+    ]
   ],
   [
     "CONFIG_COBS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      945
+    ]
   ],
   [
     "CONFIG_GETOPT",
@@ -5634,84 +6393,111 @@
     "CONFIG_GETOPT_LONG",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      947
+    ]
   ],
   [
     "CONFIG_TIMEUTIL_APPLY_SKEW",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\lib\\utils\\Kconfig",
-      132
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      948
     ]
   ],
   [
     "CONFIG_UUID",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      951
+    ]
   ],
   [
     "CONFIG_WORD_GRANULAR_ACCESS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      952
+    ]
   ],
   [
     "CONFIG_MIN_HEAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      953
+    ]
   ],
   [
     "CONFIG_FIDO2",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      963
+    ]
   ],
   [
     "CONFIG_BINDESC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      966
+    ]
   ],
   [
     "CONFIG_ISOTP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      971
+    ]
   ],
   [
     "CONFIG_CONSOLE_SUBSYS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      974
+    ]
   ],
   [
     "CONFIG_CPU_FREQ",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      975
+    ]
   ],
   [
     "CONFIG_CRC",
@@ -5720,73 +6506,97 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      41
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      976
     ]
   ],
   [
     "CONFIG_CRC32_K_4_2_TABLE_256",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      977
+    ]
   ],
   [
     "CONFIG_CRC_SHELL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      978
+    ]
   ],
   [
     "CONFIG_DAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      979
+    ]
   ],
   [
     "CONFIG_THREAD_ANALYZER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      984
+    ]
   ],
   [
     "CONFIG_DEBUG",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      990
+    ]
   ],
   [
     "CONFIG_UBSAN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      991
+    ]
   ],
   [
     "CONFIG_STACK_USAGE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      992
+    ]
   ],
   [
     "CONFIG_CALLGRAPH_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      993
+    ]
   ],
   [
     "CONFIG_PRINTK",
@@ -5803,94 +6613,121 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\debug\\Kconfig",
-      173
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      995
     ]
   ],
   [
     "CONFIG_OVERRIDE_FRAME_POINTER_DEFAULT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      996
+    ]
   ],
   [
     "CONFIG_DEBUG_THREAD_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      997
+    ]
   ],
   [
     "CONFIG_DEBUG_COREDUMP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      998
+    ]
   ],
   [
     "CONFIG_SYMTAB",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      999
+    ]
   ],
   [
     "CONFIG_ASSERT_LEVEL",
     "y",
     "int",
     "2",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\debug\\zassert\\Kconfig",
-      17
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1000
     ]
   ],
   [
     "CONFIG_FORCE_NO_ASSERT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1001
+    ]
   ],
   [
     "CONFIG_ASSERT_VERBOSE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1002
+    ]
   ],
   [
     "CONFIG_ASSERT_NO_FILE_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1003
+    ]
   ],
   [
     "CONFIG_ASSERT_NO_COND_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1004
+    ]
   ],
   [
     "CONFIG_ASSERT_NO_MSG_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1005
+    ]
   ],
   [
     "CONFIG_ASSERT_MODULE_DEFAULT_LEVEL",
@@ -5907,220 +6744,298 @@
     "CONFIG_ASSERT_TEST",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1007
+    ]
   ],
   [
     "CONFIG_MIPI_STP_DECODER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1010
+    ]
   ],
   [
     "CONFIG_CS_TRACE_DEFMT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1011
+    ]
   ],
   [
     "CONFIG_DISK_ACCESS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1012
+    ]
   ],
   [
     "CONFIG_DSP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1013
+    ]
   ],
   [
     "CONFIG_EMUL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1014
+    ]
   ],
   [
     "CONFIG_CHARACTER_FRAMEBUFFER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1015
+    ]
   ],
   [
     "CONFIG_FILE_SYSTEM_LIB_LINK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1020
+    ]
   ],
   [
     "CONFIG_FILE_SYSTEM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1021
+    ]
   ],
   [
     "CONFIG_GNSS_RTK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1024
+    ]
   ],
   [
     "CONFIG_INSTRUMENTATION",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1025
+    ]
   ],
   [
     "CONFIG_RPMSG_SERVICE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1030
+    ]
   ],
   [
     "CONFIG_IPC_SERVICE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1031
+    ]
   ],
   [
     "CONFIG_OPENAMP_RSC_TABLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1032
+    ]
   ],
   [
     "CONFIG_JWT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1035
+    ]
   ],
   [
     "CONFIG_ZMS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1040
+    ]
   ],
   [
     "CONFIG_LLEXT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1043
+    ]
   ],
   [
     "CONFIG_LLEXT_EDK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1044
+    ]
   ],
   [
     "CONFIG_LOG_OUTPUT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1049
+    ]
   ],
   [
     "CONFIG_MEM_ATTR",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\mem_mgmt\\Kconfig",
-      8
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1052
     ]
   ],
   [
     "CONFIG_MEM_ATTR_HEAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1053
+    ]
   ],
   [
     "CONFIG_EC_HOST_CMD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1062
+    ]
   ],
   [
     "CONFIG_OSDP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1065
+    ]
   ],
   [
     "CONFIG_MODBUS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1068
+    ]
   ],
   [
     "CONFIG_MODEM_MODULES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1069
+    ]
   ],
   [
     "CONFIG_MPIPE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1070
+    ]
   ],
   [
     "CONFIG_NETWORKING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1075
+    ]
   ],
   [
     "CONFIG_HAS_PM",
@@ -6146,33 +7061,45 @@
     "CONFIG_PM_POLICY_LATENCY_STANDALONE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1083
+    ]
   ],
   [
     "CONFIG_PM_CPU_SHELL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1084
+    ]
   ],
   [
     "CONFIG_MCTP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1090
+    ]
   ],
   [
     "CONFIG_POSIX_API",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1100
+    ]
   ],
   [
     "CONFIG_POSIX_AEP_CHOICE_NONE",
@@ -6187,11 +7114,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\portability\\posix\\Kconfig.profile",
-      23
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_POSIX_AEP_CHOICE_BASE",
@@ -6268,108 +7192,144 @@
     "CONFIG_POSIX_SYSTEM_INTERFACES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1117
+    ]
   ],
   [
     "CONFIG_EVENTFD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1120
+    ]
   ],
   [
     "CONFIG_PRECISION_TIMING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1123
+    ]
   ],
   [
     "CONFIG_PROFILING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1124
+    ]
   ],
   [
     "CONFIG_TEST_RANDOM_GENERATOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1129
+    ]
   ],
   [
     "CONFIG_TIMER_RANDOM_INITIAL_STATE",
     "y",
     "int",
     "123456789",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\random\\Kconfig",
-      34
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1130
     ]
   ],
   [
     "CONFIG_CSPRNG_NEEDED",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1131
+    ]
   ],
   [
     "CONFIG_RTIO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1134
+    ]
   ],
   [
     "CONFIG_MMC_STACK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1139
+    ]
   ],
   [
     "CONFIG_SDMMC_STACK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1140
+    ]
   ],
   [
     "CONFIG_SDIO_STACK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1141
+    ]
   ],
   [
     "CONFIG_SECURE_STORAGE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1144
+    ]
   ],
   [
     "CONFIG_SETTINGS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1145
+    ]
   ],
   [
     "CONFIG_SHELL",
@@ -6378,8 +7338,8 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      44
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1146
     ]
   ],
   [
@@ -6387,10 +7347,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
-      8
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1147
     ]
   ],
   [
@@ -6398,21 +7358,21 @@
     "y",
     "int",
     "90",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
-      28
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1148
     ]
   ],
   [
     "CONFIG_SHELL_PROMPT_UART",
     "y",
     "string",
-    "gen4:~$ ",
+    "motor:~$ ",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      46
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1149
     ]
   ],
   [
@@ -6420,10 +7380,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
-      43
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1150
     ]
   ],
   [
@@ -6439,29 +7399,29 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
-      56
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_SHELL_BACKEND_SERIAL_FORCE_TX_BLOCKING_MODE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1153
+    ]
   ],
   [
     "CONFIG_SHELL_BACKEND_SERIAL_TX_RING_BUFFER_SIZE",
     "y",
     "int",
     "8",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
-      82
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1154
     ]
   ],
   [
@@ -6469,10 +7429,10 @@
     "y",
     "int",
     "64",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
-      92
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1155
     ]
   ],
   [
@@ -6480,10 +7440,10 @@
     "y",
     "int",
     "100",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig.template.shell_log_queue_timeout",
-      5
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1156
     ]
   ],
   [
@@ -6491,10 +7451,10 @@
     "y",
     "int",
     "512",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig.template.shell_log_queue_size",
-      5
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1157
     ]
   ],
   [
@@ -6502,11 +7462,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\backends\\Kconfig.backends",
-      161
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_SHELL_BACKEND_SERIAL_LOG_LEVEL_DBG",
@@ -6563,9 +7520,12 @@
     "CONFIG_SHELL_BACKEND_DUMMY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1165
+    ]
   ],
   [
     "CONFIG_SHELL_LOCAL",
@@ -6582,38 +7542,44 @@
     "CONFIG_SHELL_MINIMAL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1167
+    ]
   ],
   [
     "CONFIG_SHELL_DEVICE_HELPERS",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      38
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1168
     ]
   ],
   [
     "CONFIG_SHELL_THREAD_PRIORITY_OVERRIDE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1169
+    ]
   ],
   [
     "CONFIG_SHELL_BACKSPACE_MODE_DELETE",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      65
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1170
     ]
   ],
   [
@@ -6621,10 +7587,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      73
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1171
     ]
   ],
   [
@@ -6632,10 +7598,10 @@
     "y",
     "int",
     "20",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      84
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1172
     ]
   ],
   [
@@ -6643,10 +7609,10 @@
     "y",
     "int",
     "256",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      92
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1173
     ]
   ],
   [
@@ -6654,10 +7620,10 @@
     "y",
     "int",
     "30",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      99
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1174
     ]
   ],
   [
@@ -6665,10 +7631,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      107
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1175
     ]
   ],
   [
@@ -6676,10 +7642,10 @@
     "y",
     "int",
     "80",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      115
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1176
     ]
   ],
   [
@@ -6687,10 +7653,10 @@
     "y",
     "int",
     "24",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      121
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1177
     ]
   ],
   [
@@ -6698,10 +7664,10 @@
     "y",
     "int",
     "20",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      128
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1178
     ]
   ],
   [
@@ -6709,10 +7675,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      134
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1179
     ]
   ],
   [
@@ -6720,10 +7686,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      143
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1180
     ]
   ],
   [
@@ -6731,10 +7697,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      150
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1181
     ]
   ],
   [
@@ -6742,10 +7708,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      159
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1182
     ]
   ],
   [
@@ -6753,10 +7719,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      165
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1183
     ]
   ],
   [
@@ -6764,10 +7730,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      171
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1184
     ]
   ],
   [
@@ -6775,29 +7741,32 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      177
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1185
     ]
   ],
   [
     "CONFIG_SHELL_START_OBSCURED",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1186
+    ]
   ],
   [
     "CONFIG_SHELL_VT100_COMMANDS",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      189
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1187
     ]
   ],
   [
@@ -6805,29 +7774,32 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      196
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1188
     ]
   ],
   [
     "CONFIG_SHELL_GETOPT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1189
+    ]
   ],
   [
     "CONFIG_SHELL_METAKEYS",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      211
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1190
     ]
   ],
   [
@@ -6835,10 +7807,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      219
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1191
     ]
   ],
   [
@@ -6846,10 +7818,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      227
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1192
     ]
   ],
   [
@@ -6857,10 +7829,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      236
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1193
     ]
   ],
   [
@@ -6868,10 +7840,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      240
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1194
     ]
   ],
   [
@@ -6879,10 +7851,10 @@
     "y",
     "int",
     "512",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      248
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1195
     ]
   ],
   [
@@ -6890,10 +7862,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      255
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1196
     ]
   ],
   [
@@ -6901,10 +7873,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      259
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1197
     ]
   ],
   [
@@ -6912,45 +7884,54 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      268
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1198
     ]
   ],
   [
     "CONFIG_SHELL_CMDS_SELECT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1199
+    ]
   ],
   [
     "CONFIG_SHELL_CMD_ROOT",
     "y",
     "string",
-    null,
-    "unset",
-    null
+    "",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1200
+    ]
   ],
   [
     "CONFIG_SHELL_LOG_BACKEND_CUSTOM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1201
+    ]
   ],
   [
     "CONFIG_SHELL_AUTOSTART",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      354
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1202
     ]
   ],
   [
@@ -6958,29 +7939,32 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      367
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1203
     ]
   ],
   [
     "CONFIG_SHELL_CUSTOM_HEADER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1204
+    ]
   ],
   [
     "CONFIG_SHELL_TX_TIMEOUT_MS",
     "y",
     "int",
     "50",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      384
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1205
     ]
   ],
   [
@@ -6988,10 +7972,10 @@
     "y",
     "int",
     "16",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      395
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1206
     ]
   ],
   [
@@ -6999,29 +7983,32 @@
     "y",
     "int",
     "5000",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\Kconfig",
-      447
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1207
     ]
   ],
   [
     "CONFIG_SHELL_ALIASES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1208
+    ]
   ],
   [
     "CONFIG_DEVICE_SHELL",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\Kconfig",
-      8
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1209
     ]
   ],
   [
@@ -7029,10 +8016,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\Kconfig",
-      15
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1210
     ]
   ],
   [
@@ -7040,10 +8027,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\Kconfig",
-      25
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1211
     ]
   ],
   [
@@ -7051,19 +8038,22 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\Kconfig",
-      31
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1212
     ]
   ],
   [
     "CONFIG_ZYCLICTEST_SHELL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1213
+    ]
   ],
   [
     "CONFIG_KERNEL_SHELL",
@@ -7072,8 +8062,8 @@
     "y",
     "assign",
     [
-      "C:/Users/Jeeva/Desktop/Zephyr/blinky/prj.conf",
-      48
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1214
     ]
   ],
   [
@@ -7081,10 +8071,10 @@
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\shell\\modules\\kernel_service\\Kconfig",
-      22
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1215
     ]
   ],
   [
@@ -7160,172 +8150,232 @@
     "CONFIG_KERNEL_SHELL_PANIC_CMD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1222
+    ]
   ],
   [
     "CONFIG_STATS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1223
+    ]
   ],
   [
     "CONFIG_STREAM_FLASH",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1228
+    ]
   ],
   [
     "CONFIG_TASK_WDT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1231
+    ]
   ],
   [
     "CONFIG_ZTEST",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1236
+    ]
   ],
   [
     "CONFIG_ZTEST_MOCKING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1237
+    ]
   ],
   [
     "CONFIG_ZTRESS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1238
+    ]
   ],
   [
     "CONFIG_ZTEST_BENCHMARK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1243
+    ]
   ],
   [
     "CONFIG_TEST",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1246
+    ]
   ],
   [
     "CONFIG_TEST_USERSPACE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1247
+    ]
   ],
   [
     "CONFIG_FORCE_COVERAGE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1253
+    ]
   ],
   [
     "CONFIG_COVERAGE_DUMP_PATH_EXCLUDE",
     "y",
     "string",
     "",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\subsys\\testsuite\\Kconfig.coverage",
-      96
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1254
     ]
   ],
   [
     "CONFIG_TIMING_FUNCTIONS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1257
+    ]
   ],
   [
     "CONFIG_TRACING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1258
+    ]
   ],
   [
     "CONFIG_USB_DEVICE_STACK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1259
+    ]
   ],
   [
     "CONFIG_USB_DEVICE_STACK_NEXT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1260
+    ]
   ],
   [
     "CONFIG_USB_HOST_STACK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1261
+    ]
   ],
   [
     "CONFIG_USBC_STACK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1262
+    ]
   ],
   [
     "CONFIG_VIDEO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1263
+    ]
   ],
   [
     "CONFIG_ZBUS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1264
+    ]
   ],
   [
     "CONFIG_MODULES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1265
+    ]
   ],
   [
     "CONFIG_TOOLCHAIN_ZEPHYR_1_0",
@@ -7384,11 +8434,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      62
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_LINKER_ORPHAN_SECTION_ERROR",
@@ -7403,10 +8450,10 @@
     "y",
     "hex",
     "0",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      149
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1283
     ]
   ],
   [
@@ -7414,10 +8461,10 @@
     "y",
     "hex",
     "0",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      185
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1284
     ]
   ],
   [
@@ -7436,11 +8483,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      200
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_CMAKE_LINKER_GENERATOR",
@@ -7454,38 +8498,44 @@
     "CONFIG_HAVE_CUSTOM_LINKER_SCRIPT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1288
+    ]
   ],
   [
     "CONFIG_LINKER_SORT_BY_ALIGNMENT",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      250
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1289
     ]
   ],
   [
     "CONFIG_LINKER_USE_BOOT_SECTION",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1294
+    ]
   ],
   [
     "CONFIG_LINKER_LAST_SECTION_ID",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      298
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1295
     ]
   ],
   [
@@ -7493,10 +8543,10 @@
     "y",
     "hex",
     "0xE015E015",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      314
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1296
     ]
   ],
   [
@@ -7525,20 +8575,20 @@
     "CONFIG_LINKER_DEVNULL_MEMORY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1301
+    ]
   ],
   [
     "CONFIG_STD_C17",
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      384
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_STD_C23",
@@ -7562,25 +8612,34 @@
     "CONFIG_GNU_C_EXTENSIONS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1310
+    ]
   ],
   [
     "CONFIG_CODING_GUIDELINE_CHECK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1311
+    ]
   ],
   [
     "CONFIG_COMPILER_FREESTANDING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1312
+    ]
   ],
   [
     "CONFIG_SIZE_OPTIMIZATIONS",
@@ -7626,43 +8685,55 @@
     "CONFIG_COMPILER_WARNINGS_AS_ERRORS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1318
+    ]
   ],
   [
     "CONFIG_DEPRECATED_KCONFIGS_AS_ERRORS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1319
+    ]
   ],
   [
     "CONFIG_DEPRECATION_TEST",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1320
+    ]
   ],
   [
     "CONFIG_COMPILER_SAVE_TEMPS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1321
+    ]
   ],
   [
     "CONFIG_COMPILER_TRACK_MACRO_EXPANSION",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      549
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1322
     ]
   ],
   [
@@ -7670,10 +8741,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      557
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1323
     ]
   ],
   [
@@ -7689,11 +8760,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      564
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_FORTIFY_SOURCE_RUN_TIME",
@@ -7707,17 +8775,23 @@
     "CONFIG_COMPILER_OPT",
     "y",
     "string",
-    null,
-    "unset",
-    null
+    "",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1327
+    ]
   ],
   [
     "CONFIG_MISRA_SANE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1328
+    ]
   ],
   [
     "CONFIG_TOOLCHAIN_SUPPORTS_VLA_IN_STATEMENTS",
@@ -7745,20 +8819,20 @@
     "CONFIG_SCOPE_CLEANUP_HELPERS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1331
+    ]
   ],
   [
     "CONFIG_COMPILER_CODEGEN_VLIW_AUTO",
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      636
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_COMPILER_CODEGEN_VLIW_ENABLED",
@@ -7797,21 +8871,18 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      667
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_KERNEL_BIN_NAME",
     "y",
     "string",
     "zephyr",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      691
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1349
     ]
   ],
   [
@@ -7819,144 +8890,186 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      697
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1350
     ]
   ],
   [
     "CONFIG_OUTPUT_SYMBOLS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1351
+    ]
   ],
   [
     "CONFIG_OUTPUT_PRINT_MEMORY_USAGE",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      739
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1352
     ]
   ],
   [
     "CONFIG_CLEANUP_INTERMEDIATE_FILES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1353
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_HEX_GAP_FILL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1354
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_EXE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1355
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_S19_GAP_FILL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1356
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_VERILOG",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1357
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_UF2",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1358
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_MOT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1359
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_STRIPPED",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1360
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_COMPRESS_DEBUG_SECTIONS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1361
+    ]
   ],
   [
     "CONFIG_BUILD_ALIGN_LMA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1362
+    ]
   ],
   [
     "CONFIG_APPLICATION_DEFINED_SYSCALL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1363
+    ]
   ],
   [
     "CONFIG_MAKEFILE_EXPORTS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1364
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_META",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1365
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_STRIP_PATHS",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      989
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1366
     ]
   ],
   [
@@ -7964,72 +9077,87 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      1003
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1367
     ]
   ],
   [
     "CONFIG_EMIT_ALL_SYSCALLS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1368
+    ]
   ],
   [
     "CONFIG_WARN_DEPRECATED",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      1035
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1371
     ]
   ],
   [
     "CONFIG_WARN_EXPERIMENTAL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1372
+    ]
   ],
   [
     "CONFIG_ENFORCE_ZEPHYR_STDINT",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "C:\\Users\\Jeeva\\zephyrproject\\zephyr\\Kconfig.zephyr",
-      1071
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1373
     ]
   ],
   [
     "CONFIG_IS_BOOTLOADER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1379
+    ]
   ],
   [
     "CONFIG_BOOTLOADER_BOSSA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1380
+    ]
   ],
   [
     "CONFIG_LEGACY_GENERATED_INCLUDE_PATH",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "C:/Users/Jeeva/Desktop/Zephyr/build/zephyr/.config",
+      1386
+    ]
   ]
 ]

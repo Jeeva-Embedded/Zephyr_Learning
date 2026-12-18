@@ -881,6 +881,25 @@ static int cmd_prot_mot(const struct shell *sh, size_t argc, char **argv)
 	return set_limit(sh, "mot", argv[1]);
 }
 
+static int cmd_prot_motntc(const struct shell *sh, size_t argc, char **argv)
+{
+	if (argc == 2 && strcmp(argv[1], "off") == 0) {
+		analog_set_motor_temp_check(false);
+		shell_warn(sh, "Motor thermistor checks OFF until reset: no motor over-temperature protection.");
+		shell_print(sh, "Now run 'fault clear'.");
+	} else if (argc == 2 && strcmp(argv[1], "on") == 0) {
+		analog_set_motor_temp_check(true);
+		shell_print(sh, "Motor thermistor checks on");
+	} else if (argc == 1) {
+		shell_print(sh, "Motor thermistor checks %s",
+			    analog_motor_temp_check() ? "on" : "OFF (until reset)");
+	} else {
+		shell_error(sh, "Usage: prot motntc [on|off]");
+		return -EINVAL;
+	}
+	return 0;
+}
+
 static int cmd_prot_regs(const struct shell *sh, size_t argc, char **argv)
 {
 	ARG_UNUSED(sh);
@@ -1184,6 +1203,8 @@ SHELL_STATIC_SUBCMD_SET_CREATE(sub_prot,
 	SHELL_CMD_ARG(fet, NULL, "<C> MOSFET over-temperature limit", cmd_prot_fet, 2, 0),
 	SHELL_CMD_ARG(mot, NULL, "<C> motor over-temperature limit", cmd_prot_mot, 2, 0),
 	SHELL_CMD_ARG(regs, NULL, "ADC register dump", cmd_prot_regs, 1, 0),
+	SHELL_CMD_ARG(motntc, NULL, "[on|off]: motor thermistor checks (off = until reset, bench only)",
+		      cmd_prot_motntc, 1, 1),
 	SHELL_SUBCMD_SET_END);
 
 SHELL_STATIC_SUBCMD_SET_CREATE(sub_fault,

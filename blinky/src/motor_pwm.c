@@ -246,8 +246,14 @@ uint32_t motor_pwm_isr_count(void)
 
 uint32_t motor_pwm_read_pins(void)
 {
+	/* Read both ports back to back with interrupts blocked: an interrupt
+	 * between the two reads would make them microseconds apart (longer
+	 * than the 600 ns dead time) and show an overlap that never happened. */
+	unsigned int key = irq_lock();
 	uint32_t a = LL_GPIO_ReadInputPort(GPIOA);
 	uint32_t b = LL_GPIO_ReadInputPort(GPIOB);
+
+	irq_unlock(key);
 	uint32_t bits = 0U;
 
 	for (int p = 0; p < MOTOR_PHASES; p++) {

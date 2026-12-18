@@ -262,6 +262,20 @@ static void check_one(uint16_t raw, uint16_t raw_ot, uint32_t ot_bit,
 	}
 }
 
+/* Temporary bench option: skip the motor thermistor checks (open/short
+ * and over-temperature) until the next reset. Default: checked. */
+static volatile bool mot_check_off;
+
+void analog_set_motor_temp_check(bool on)
+{
+	mot_check_off = !on;
+}
+
+bool analog_motor_temp_check(void)
+{
+	return !mot_check_off;
+}
+
 static void check_timer_fn(struct k_timer *t)
 {
 	static uint8_t fet_ot_n, mot_ot_n, fet_ntc_n, mot_ntc_n;
@@ -269,6 +283,11 @@ static void check_timer_fn(struct k_timer *t)
 	ARG_UNUSED(t);
 	check_one((uint16_t)LL_ADC_INJ_ReadConversionData12(ADC2, LL_ADC_INJ_RANK_1),
 		  raw_fet_ot, FAULT_FET_OT, FAULT_FET_NTC, &fet_ot_n, &fet_ntc_n);
+	if (mot_check_off) {
+		mot_ot_n = 0;
+		mot_ntc_n = 0;
+		return;
+	}
 	check_one((uint16_t)LL_ADC_INJ_ReadConversionData12(ADC1, LL_ADC_INJ_RANK_1),
 		  raw_mot_ot, FAULT_MOT_OT, FAULT_MOT_NTC, &mot_ot_n, &mot_ntc_n);
 }

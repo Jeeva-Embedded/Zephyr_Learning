@@ -67,6 +67,11 @@ uint32_t analog_fault_clear(void);
 /* Raise a fault from elsewhere (e.g. the speed loop): outputs off, latched */
 void analog_raise_fault(uint32_t bits);
 
+/* Bench option: false = ignore the motor thermistor (open/short and
+ * over-temperature) until the next reset. Default true. */
+void analog_set_motor_temp_check(bool on);
+bool analog_motor_temp_check(void);
+
 /* Number of watchdog trips since boot (for diagnostics) */
 uint32_t analog_trip_count(void);
 

@@ -93,7 +93,7 @@
 	status = "okay";
 
 	/*
-	 * AS5047D: SPI mode 1, 10 MHz max (driver picks 150 MHz / 16 = 9.4 MHz).
+	 * AS5047D: SPI mode 1, 10 MHz max (clock set below: 4.69 MHz).
 	 * tL (CSn low to first CLK) >= 350 ns; the delay is rounded up to 1 us.
 	 */
 	encoder: as5047d@0 {
